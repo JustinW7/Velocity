@@ -1,0 +1,196 @@
+VELOCITY — CONSOLIDATED CHANGE REQUIREMENTS
+10 December 2026
+Baseline: Android v4.5 source ZIP. Covers requests from v4.6 through v4.16 and the latest two changes. Earlier requirements are retained unless superseded. This is a requirements checklist, not a source audit or a claim that an APK has been built.
+
+LATEST CHANGES — PRIORITY
+[ ] Timer completion alert must last 20 seconds only (replaces 25 seconds). Applies to Daily Practice and Mock; positive music or vibration according to Settings. This refers to the alert, not the study timer duration.
+[ ] Concepts > Copy: add an instruction to show step-by-step solutions for every generated practice question, not just final answers. Retain question context, difficulty and answers separately.
+Suggested copied prompt:
+Based on this question as reference give me similar 5 questions to practice.
+Exam: [exam]
+Section: [section]
+Chapter: [chapter]
+Sub-topic: [sub-topic]
+Difficulty: [difficulty]
+Question type: [concept/pattern]
+Reference question: [reference]
+Provide all five questions first. Then provide the answer to each question separately, showing the complete step-by-step solution, reasoning, calculations or deductions, and final answer. For DILR include all necessary data and clues; for RC include the passage and explain the evidence for the answer.
+
+01. APPLICATION HEADER AND NAVIGATION
+[ ] Fixed compact Velocity header, visible when scrolling.
+[ ] Retain tagline: Focus Today, Recall Better , Mock it Real
+[ ] Display active timers near Velocity heading across all pages.
+[ ] Use high-visibility white for header timer text, independent of section colors.
+[ ] Retain daily time-left countdown and Settings icon.
+[ ] Bottom tabs: Player, Dashboard, Study Mode, Library.
+
+02. PLAYER
+[ ] Search saved videos at top; + button like Library > Video.
+[ ] Add videos directly from Player.
+[ ] Search Watch History.
+[ ] Save paused/stopped playback position and position when switching videos.
+[ ] Resume embedded videos at saved position rather than beginning.
+[ ] Show saved playback timestamp in Watch History.
+[ ] Preserve existing playback speed, fullscreen, external browser fallback, parts, bookmarks and Quick Notes.
+[ ] Quick Notes links to Error log (renamed from Previous Recall), retaining relevant context.
+
+03. DASHBOARD
+[ ] Add overall syllabus completion progress bar with done/total counts and percentage.
+[ ] Separate QA, DILR, VLRC progress bars, updated from completed Concepts.
+[ ] Restore progress and statistics through backup import.
+[ ] Preserve learning statistics, exam countdown, Recently Added and Calendar.
+
+04. DASHBOARD > CALENDAR
+[ ] Add Day view to existing view dropdown (retain List and Calendar views).
+[ ] Select date and show entries for that day in time order.
+[ ] Add scheduled time, content and selected routine.
+[ ] Edit and delete scheduled entries.
+[ ] Copy individual entry or entire day, including date, time, inputted content and routine name.
+[ ] Routines are name-only entries; do not require a separate routine content field.
+[ ] Retain existing study plans, date range selection, daily marks and calendar import/export.
+
+05. STUDY MODE — DAILY PRACTICE AND MOCK
+[ ] Order Daily Practice timers QA, DILR, VLRC; retain same section structure for Mock.
+[ ] Timer cards compact enough to fit three on one screen where feasible, but slightly larger than the original compact redesign for legibility.
+[ ] Duration choices 2.5, 5, 10, 20 and 40 minutes; default 40 minutes.
+[ ] Reset left; Finish & Log and larger Start right; retain pause/resume.
+[ ] Place Copy beside countdown, not top corner.
+[ ] Copy section, mode, date, selected duration and expected finishing time in 12-hour AM/PM format.
+Example:
+QA Daily Practice, 9 Dec 2026
+40 min timer
+Timer ends at 10:40 PM
+[ ] Place information (i) icon immediately beside section heading; opens section-specific timer checklist.
+[ ] QA card includes CAT-style practice calculator (based on supplied screenshot); basic arithmetic, memory, percentage, reciprocal and square root; timer keeps running.
+[ ] Timer text matches section color.
+[ ] On expiry play positive music or vibration based on Settings, for 20 seconds ONLY.
+[ ] Music should be sufficiently audible subject to device volume; allow test and stop controls.
+[ ] Retain Finish & Log results form at expiry and manual finish.
+[ ] Preserve separate Daily Practice and Mock history, settings and timers.
+
+06. PRACTICE HISTORY AND MOCK HISTORY
+[ ] Date and time displayed; date DD-MM-YYYY, time AM/PM.
+[ ] Default filter This week; retain Today and Yesterday.
+[ ] For QA, DILR and VLRC show Timer (not Time), Total Questions, Correct, Negative and section marks.
+[ ] Calculate combined total marks and percentage (not CAT percentile).
+[ ] Edit button to modify saved results and recalculate marks; Save Changes at TOP of edit form.
+[ ] Validate counts (correct + negatively marked incorrect cannot exceed total questions).
+[ ] Copy reports for both modes include candidate name under EACH section, date/time, timer, questions, correct, negative, section marks, combined marks and percentage.
+[ ] Preserve weekly copy report / 7-day average functionality.
+[ ] Add Error log shortcut beside Practice History heading in BOTH modes; opens general Error log.
+[ ] Each individual section session has an Error log button linked to that session, not merely date or section.
+[ ] Show tick/done indicator and count after errors are logged; Show button reveals errors for that session.
+[ ] Preserve linked errors when editing marks; keep separate sessions identifiable.
+
+07. STUDY MODE — ERROR LOG
+[ ] Rename Previous Recall tab to Error log.
+[ ] Within Error log provide Error log and Recall sub-tabs.
+[ ] Retain Section, Chapter and Question Type/Concept selectors, including existing searchable dependent dropdowns.
+[ ] Retain Question/Mistake, Correction and What you feel fields.
+[ ] Rename Add to Add next: save entry, clear text fields, retain selected section/topic/session context.
+[ ] Session-linked entry from Daily Practice or Mock must preselect correct session and section.
+[ ] Previous mistakes: add unified search across question, correction and feeling; also retain chapter/type and date search.
+[ ] Section filters All, QA, DILR, VLRC; display matching error count and clear search control.
+[ ] Remove Reviewed square checkbox from mistake cards, without deleting recall rating data.
+[ ] Clean compact cards, date and section header, readable question and correction, collapsible feeling, compact Copy button.
+[ ] Search must match feelings even when collapsed.
+[ ] Retain existing copy format for full error entries and shortcuts from Concepts and Player.
+
+08. ERROR LOG > RECALL
+[ ] Flashcard-style review of saved errors; filters All, QA, DILR, VLRC.
+[ ] Display one question/mistake at a time; answer hidden initially.
+[ ] Large Show answer button; reveal correction only when pressed.
+[ ] Feeling hidden by default and revealed ONLY via separate Unhide feeling button; can hide again independently of answer.
+[ ] Copy card copies question and correction/answer ONLY, excluding feeling.
+[ ] Previous and Next icon-only arrows ABOVE card, alongside progress count/Copy; remove large bottom navigation buttons.
+[ ] On changing cards, hide answer and feeling again.
+[ ] After revealing answer show four large easy-to-tap rating buttons: Again, Hard, Good, Easy (Anki-style).
+[ ] Keep feedback controls easily reachable, preferably sticky at bottom; ratings advance to next card.
+[ ] Separate counts for Easy, Good, Hard and Again for QA, DILR, VLRC, rolling last 24 hours.
+[ ] Hide statistics by default behind information (i) button beside Recall heading to maximize flashcard space.
+[ ] Copy stats button copies all three sections' rating counts and totals, regardless of selected filter or hidden stats.
+[ ] Include candidate name, date/time and total rating count in copied report.
+[ ] Older ratings expire from 24-hour totals without deleting original error entries.
+[ ] Feedback interface similar to Anki; full FSRS scheduling was not requested.
+
+09. LIBRARY — THREE TABS
+[ ] Rename existing Question Types tab to Concepts, retaining all existing entries, stars, completion and IDs.
+[ ] Add separate new Question Types tab. Final order: Video | Concepts | Question Types.
+[ ] New Question Types is a distinct library for question patterns/examples; prior preview proposed add/edit/search/copy/delete.
+[ ] Preserve independent search for selected tab and existing add controls.
+[ ] Concepts: copied practice prompt must request five similar self-contained questions and separate answers WITH step-by-step solutions (latest request).
+[ ] Preserve existing section filters, My Focus, Done, All Topics, difficulty filters, resume, stars, Done, Copy, Edit and Error log shortcut.
+[ ] Preserve existing concept dataset rather than recreating it or resetting completion.
+
+10. LIBRARY — COMPACT HIERARCHY
+[ ] More usable horizontal space: minimal outer margins, nested padding and indentation.
+[ ] Long question names wrap naturally; reduce unnecessary vertical gaps.
+[ ] When Categories enabled, each category has a COMPLETE dotted outline on all four sides enclosing its chapters.
+[ ] When Categories disabled, remove category boxes and show flat chapter structure.
+[ ] Chapters such as Time and Work have compact full-outline boxes in section color.
+[ ] Difficulty subgroups retain slim colored indicators; avoid excessive nesting.
+[ ] Retain Exam Mode and Categories toggles, default OFF as previously requested.
+[ ] Preserve weightage estimates, progress bars, stars and all existing chapter/question data.
+
+11. COLOR SYSTEM
+[ ] Change DILR orange to distinctly different cyan #38C5DF across Library headings/borders, timers, history, dashboard and related screens.
+[ ] Keep QA blue #60A5FA and VLRC purple #C084FC.
+[ ] Keep Basic teal #62DCB7, Intermediate gold #F5C363, Advanced pink #FA8294.
+[ ] Do not alter other colors just to change DILR.
+[ ] Header running timer bright white.
+[ ] Recall rating colors: Again red/pink, Hard gold, Good green, Easy blue (preview design).
+
+12. SETTINGS
+[ ] Name of the candidate input; persist name and include in copied marks for EACH section in Daily Practice and Mock, and Recall stats.
+[ ] Timer checklist: QA, DILR, RC (RC maps to VLRC); create multiple entries, edit/delete each, save locally.
+[ ] Section timer information button opens corresponding checklist and allows checking items.
+[ ] Routines: numbered 1, 2, 3...; only Routine name input, NO routine content field.
+[ ] Routines add/edit/delete like timer checklist; selectable in Calendar Day view.
+[ ] Copy checklist button near Routines heading copies all numbered routine names.
+[ ] Timer completion alert setting: choose positive music or vibration. Latest duration 20 seconds, not 25. Retain test/stop if available.
+[ ] Preserve existing speed, browser, exam date/time and section question-total settings.
+[ ] Last Settings section: Made with the grace of god
+    For support: justinvarghesew7@gmail.com
+[ ] No Settings section below support.
+
+13. BACKUP & TRANSFER
+[ ] Settings: Export all data to transferable backup (JSON format in prior preview).
+[ ] Import backup on another phone running Velocity to continue from saved progress.
+[ ] Restore videos, watch history, resume positions, parts, bookmarks, custom hierarchy, Concepts and Question Types, edits, stars, Done status, focus/resume position, daily/mock marks, dashboard stats, error logs and session links, recall ratings, calendar/study plans, routines, checklists, candidate name, exam date and preferences.
+[ ] Validate backup and confirm before replacing existing local data; preserve stable identifiers and relationships.
+[ ] Delete imported data / Reset app: confirmation before clearing personal data and returning to zero.
+[ ] Reset clears study data, marks, custom content, preferences and progress; retains built-in CAT syllabus.
+[ ] Previously exported backup files remain available for restoration.
+[ ] Prior preview design exports active timers paused; manual transfer, not live synchronization.
+[ ] Include all newly introduced data fields in backups.
+
+14. SEPARATE CAT STUDY RESOURCE REQUESTS (NOT AUTOMATIC APP FEATURES)
+[ ] Terminology glossary organized by all three CAT sections and individual question types (previous TXT documents).
+[ ] Topic-wise combinations: how concepts/question types are clubbed, how data is presented and hidden conditions across QA, DILR and VARC/VLRC (previous TXT document).
+These resources are preparation classifications, not an exhaustive official CAT taxonomy. Integration into the app is not explicitly requested in the latest message.
+
+15. VERSION-WISE SUMMARY
+v4.5: Previous Android source ZIP baseline.
+v4.6: Wider hierarchy, reduced indentation.
+v4.7: Full dotted category outlines.
+v4.8: Timer copy/checklists/calculator, marks editing, candidate/support, Player search/resume, syllabus progress.
+v4.9: Cyan DILR, fixed header, white running timers, info beside heading, slightly larger timer cards.
+v4.10: Save atop edit form, candidate in each copied section, copy beside countdown, compact chapter boxes, support last.
+v4.11: Full backup/export/import/reset.
+v4.12: Positive alert or vibration, Error log + Recall, session-linked errors, routines and Calendar Day view.
+v4.13: Concepts + new Question Types, 25-second alert (superseded), name-only routines, flashcard ratings and 24-hour counts.
+v4.14: Stats behind info, copy all stats, larger ratings, copy routines.
+v4.15: Arrow icons above card, independent answer and feeling visibility.
+v4.16: History heading Error log shortcut, searchable Previous mistakes, remove reviewed checkbox.
+Latest pending requirements: 20-second completion alert, step-by-step solutions in Concepts copied prompt.
+
+16. RELEASE / VERIFICATION CHECKLIST
+[ ] Preserve existing data when updating Android app (same application identity and signing key).
+[ ] Verify each requested change against actual source, not just UI mockups.
+[ ] Test timer alert duration, volume, vibration, expiry while navigating, and Android background behavior.
+[ ] Test session-linked error counts, edit results, copied reports, 24-hour recall counts and independent visibility.
+[ ] Test routines, calendar Day view, search, resume and backup round-trip/reset on two phones.
+[ ] Verify full library data remains intact and compact UI on small screens.
+[ ] Build updated Android ZIP/APK and test installation separately.
+
+NOTE: This document consolidates requested changes since v4.5. Existing pre-v4.5 functionality is to be preserved. It does not certify implementation, device tests or a new Android release. The 20-second alert and solution prompt are requirements recorded here, not modifications to HTML in this response.

@@ -1,0 +1,1716 @@
+CAT QUESTION COMBINATIONS & DATA PRESENTATION — VELOCITY COMPANION
+Scope: All 154 chapters in CAT_Terminology_By_Question_Type.txt. Chapter and sub-topic names are taken from that file. Combinations, presentation patterns and traps are illustrative study guidance, not an audited official previous-year-question inventory. Some chapters are supporting skills or supplementary practice rather than established standalone CAT formats.
+How to use: For each chapter, practise the base concept alone, then combine with the listed concepts, then change the way the data is presented. In QA the information is usually a word problem, expression or diagram; in DILR it is usually a shared set with several linked questions; in VARC it is a passage or sentence task with textual evidence. MCQ/TITA availability varies by exam year and question family.
+
+==============================================================================
+QA
+==============================================================================
+
+CHAPTER 1: Percentages
+  Clubbed with: Ratio, averages, profit and loss, compound growth
+  Data presentation: Population, salary, votes, marks or price changes; initial value and successive rates
+  Hidden condition / trap: Base changes after each step; percentage points differ from percent change
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Concepts of Percentages [BASIC]
+    - Percentage Increase and Decrease [INTERMEDIATE]
+    - Successive Percentage Changes [INTERMEDIATE]
+    - Income, Expenditure and Savings [INTERMEDIATE]
+    - Price, Consumption and Expenditure [INTERMEDIATE]
+    - Population Growth and Depreciation [INTERMEDIATE]
+    - Election and Voting Problems [INTERMEDIATE]
+    - Marks and Examination Problems [INTERMEDIATE]
+    - Advanced Percentage Problems [ADVANCED]
+
+CHAPTER 2: Profit, Loss and Discount
+  Clubbed with: Percentages, ratios, mixtures, linear equations
+  Data presentation: Cost, marked and selling prices; discounts, quantities, dishonest weights
+  Hidden condition / trap: Profit is normally on cost; discount on marked price
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Concepts [BASIC]
+    - Percentage-Based Profit and Loss [INTERMEDIATE]
+    - Marked Price and Discount [INTERMEDIATE]
+    - Markup and Pricing Strategies [INTERMEDIATE]
+    - Dishonest Shopkeeper [INTERMEDIATE]
+    - Successive Transactions [INTERMEDIATE]
+    - Equal SP and Equal CP [INTERMEDIATE]
+    - Mixed Profit and Loss [INTERMEDIATE]
+    - Partnership and Profit Distribution [INTERMEDIATE]
+    - Advanced CAT-Level Problems [ADVANCED]
+    - Special Sales and Inventory Problems [ADVANCED]
+
+CHAPTER 3: Ratio, Proportion and Variation
+  Clubbed with: Percentages, mixtures, partnership, speed
+  Data presentation: Shares, proportional quantities, direct/inverse relationships
+  Hidden condition / trap: Check which quantities remain fixed
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Ratio Concepts [BASIC]
+    - Distribution Using Ratios [INTERMEDIATE]
+    - Combining Ratios [INTERMEDIATE]
+    - Proportion [INTERMEDIATE]
+    - Changing Ratios [INTERMEDIATE]
+    - Variation [INTERMEDIATE]
+    - Advanced Ratio Problems [ADVANCED]
+
+CHAPTER 4: Averages
+  Clubbed with: Weighted averages, ratios, percentages, equations
+  Data presentation: Group sizes and means; additions, removals, replacements
+  Hidden condition / trap: Average of averages needs weights
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Average Concepts [BASIC]
+    - Changes in Average [INTERMEDIATE]
+    - Combined and Weighted Averages [INTERMEDIATE]
+    - Average Age, Marks and Salary [INTERMEDIATE]
+    - Errors and Corrections [INTERMEDIATE]
+    - Advanced Average Problems [ADVANCED]
+
+CHAPTER 5: Mixtures and Alligation
+  Clubbed with: Ratios, percentages, weighted averages
+  Data presentation: Concentrations, volumes, repeated replacement
+  Hidden condition / trap: Track amount of pure substance and total volume
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Mixture Concepts [BASIC]
+    - Alligation Rule [INTERMEDIATE]
+    - Adding and Removing Substances [INTERMEDIATE]
+    - Replacement Problems [INTERMEDIATE]
+    - Multiple Containers [INTERMEDIATE]
+    - Mixtures and Profit [INTERMEDIATE]
+    - Advanced Mixture Problems [ADVANCED]
+
+CHAPTER 6: Simple Interest and Compound Interest
+  Clubbed with: Percentages, GP, equations
+  Data presentation: Principal, annual rate, years, instalments
+  Hidden condition / trap: Compounding period and payment timing
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Simple Interest [BASIC]
+    - Compound Interest [INTERMEDIATE]
+    - Comparing SI and CI [INTERMEDIATE]
+    - Changing Interest Rates [INTERMEDIATE]
+    - Loans and Installments [INTERMEDIATE]
+    - Growth and Depreciation [INTERMEDIATE]
+    - Advanced Interest Problems [ADVANCED]
+
+CHAPTER 7: Time and Work
+  Clubbed with: Ratios, fractions, equations, wages
+  Data presentation: Workers, efficiency, days, alternating schedules
+  Hidden condition / trap: Add rates rather than times; distinguish work from payment
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Work Concepts [BASIC]
+    - Combined Work [INTERMEDIATE]
+    - Efficiency-Based Problems [INTERMEDIATE]
+    - Workers Joining and Leaving [INTERMEDIATE]
+    - Alternate and Cyclic Work [INTERMEDIATE]
+    - Man-Days and Workforce [INTERMEDIATE]
+    - Work and Wages [INTERMEDIATE]
+    - Advanced Time and Work [ADVANCED]
+
+CHAPTER 8: Pipes and Cisterns
+  Clubbed with: Time and work, ratios, equations
+  Data presentation: Inlets, outlets, capacity, opening times
+  Hidden condition / trap: Leak is a negative rate; capacity limits
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Pipe Problems [BASIC]
+    - Combined Pipes [INTERMEDIATE]
+    - Opening and Closing Pipes [INTERMEDIATE]
+    - Leakage and Advanced Problems [ADVANCED]
+
+CHAPTER 9: Time, Speed and Distance
+  Clubbed with: Ratios, averages, linear equations
+  Data presentation: Journeys, distances, speeds, stops and meetings
+  Hidden condition / trap: Average speed is total distance/total time
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Concepts [BASIC]
+    - Average Speed [INTERMEDIATE]
+    - Relative Speed [INTERMEDIATE]
+    - Delayed Departure and Arrival [INTERMEDIATE]
+    - Stoppages and Breaks [INTERMEDIATE]
+    - Meeting and Overtaking [INTERMEDIATE]
+    - Advanced Speed Problems [ADVANCED]
+
+CHAPTER 10: Trains
+  Clubbed with: Relative speed, time-distance, equations
+  Data presentation: Train lengths, platforms, crossing times
+  Hidden condition / trap: Include both lengths when crossing
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Train Problems [BASIC]
+    - Relative Speed of Trains [INTERMEDIATE]
+    - Advanced Train Problems [ADVANCED]
+
+CHAPTER 11: Boats and Streams
+  Clubbed with: Relative speed, ratios, equations
+  Data presentation: Upstream/downstream journeys and current speed
+  Hidden condition / trap: Use ground speed, not still-water speed
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Concepts [BASIC]
+    - Intermediate Problems [INTERMEDIATE]
+    - Advanced Problems [ADVANCED]
+
+CHAPTER 12: Races and Circular Tracks
+  Clubbed with: Relative speed, ratios, LCM
+  Data presentation: Track length, laps, head starts, meetings
+  Hidden condition / trap: Distinguish first meeting from return to start
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Linear Races [BASIC]
+    - Circular Tracks [INTERMEDIATE]
+    - Advanced Circular Track Problems [ADVANCED]
+
+CHAPTER 13: Problems on Ages
+  Clubbed with: Ratios, linear equations, averages
+  Data presentation: Present/past/future ages and family ratios
+  Hidden condition / trap: All ages change by same elapsed time
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Age Problems [BASIC]
+    - Intermediate Age Problems [INTERMEDIATE]
+    - Advanced Age Problems [ADVANCED]
+
+CHAPTER 14: Partnership
+  Clubbed with: Ratios, percentages, time and work
+  Data presentation: Capital, investment duration, profit shares
+  Hidden condition / trap: Weight capital by time
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Partnership [BASIC]
+    - Changing Investments [INTERMEDIATE]
+    - Advanced Partnership [ADVANCED]
+
+CHAPTER 15: Linear Equations
+  Clubbed with: Ratios, ages, work, mixtures
+  Data presentation: Unknown quantities with totals and comparisons
+  Hidden condition / trap: Check independence of equations and domain
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Algebraic Concepts [BASIC]
+    - Linear Equations in One Variable [INTERMEDIATE]
+    - Simultaneous Linear Equations [INTERMEDIATE]
+    - Application-Based Equations [INTERMEDIATE]
+    - Advanced Linear Equations [ADVANCED]
+
+CHAPTER 16: Quadratic Equations
+  Clubbed with: Functions, inequalities, geometry
+  Data presentation: Roots, product/sum, area or parameter conditions
+  Hidden condition / trap: Discriminant and allowed roots
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Quadratic Concepts [BASIC]
+    - Nature of Roots [INTERMEDIATE]
+    - Relationship Between Roots and Coefficients [INTERMEDIATE]
+    - Transformation of Roots [INTERMEDIATE]
+    - Quadratic Graphs and Optimization [INTERMEDIATE]
+    - Advanced Quadratic Equations [ADVANCED]
+
+CHAPTER 17: Polynomials and Algebraic Identities
+  Clubbed with: Quadratics, factorisation, number properties
+  Data presentation: Expressions, roots, identities, divisibility
+  Hidden condition / trap: Avoid division by zero and extraneous roots
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Polynomials [BASIC]
+    - Algebraic Identities [INTERMEDIATE]
+    - Factorization [INTERMEDIATE]
+    - Remainder and Factor Theorems [INTERMEDIATE]
+    - Advanced Polynomials [ADVANCED]
+
+CHAPTER 18: Inequalities
+  Clubbed with: Modulus, functions, quadratics
+  Data presentation: Ranges, bounds and parameter constraints
+  Hidden condition / trap: Reverse sign when multiplying by negative
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Inequalities [BASIC]
+    - Linear Inequalities [INTERMEDIATE]
+    - Quadratic and Polynomial Inequalities [INTERMEDIATE]
+    - Rational Inequalities [INTERMEDIATE]
+    - Standard Mathematical Inequalities [INTERMEDIATE]
+    - Advanced Inequalities [ADVANCED]
+
+CHAPTER 19: Modulus and Absolute Value
+  Clubbed with: Inequalities, distance, graphs
+  Data presentation: Absolute differences, piecewise expressions
+  Hidden condition / trap: Split at sign-change points
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Modulus [BASIC]
+    - Modulus Equations [INTERMEDIATE]
+    - Modulus Inequalities [INTERMEDIATE]
+    - Modulus Graphs and Advanced Problems [ADVANCED]
+
+CHAPTER 20: Exponents and Indices
+  Clubbed with: Logarithms, GP, divisibility
+  Data presentation: Powers, growth, exponent equations
+  Hidden condition / trap: Check base and exponent domains
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Laws of Exponents [BASIC]
+    - Exponential Equations [INTERMEDIATE]
+    - Comparing Powers [INTERMEDIATE]
+    - Advanced Exponents [ADVANCED]
+
+CHAPTER 21: Surds and Radicals
+  Clubbed with: Exponents, identities, geometry
+  Data presentation: Radicals, rationalisation, lengths
+  Hidden condition / trap: Principal roots and nonnegative radicands
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Surds [BASIC]
+    - Rationalization [INTERMEDIATE]
+    - Radical Equations [INTERMEDIATE]
+    - Advanced Surds [ADVANCED]
+
+CHAPTER 22: Logarithms
+  Clubbed with: Exponents, functions, inequalities
+  Data presentation: Log equations, bases, products
+  Hidden condition / trap: Positive arguments; base positive and not one
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Logarithms [BASIC]
+    - Laws of Logarithms [INTERMEDIATE]
+    - Logarithmic Equations [INTERMEDIATE]
+    - Logarithmic Inequalities [INTERMEDIATE]
+    - Advanced Logarithms [ADVANCED]
+
+CHAPTER 23: Functions
+  Clubbed with: Graphs, modulus, equations
+  Data presentation: Mappings, piecewise rules, compositions
+  Hidden condition / trap: Domain and range before manipulating
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Function Concepts [BASIC]
+    - Domain and Range [INTERMEDIATE]
+    - Types and Properties of Functions [INTERMEDIATE]
+    - Composite and Inverse Functions [INTERMEDIATE]
+    - Functional Equations [INTERMEDIATE]
+    - Advanced Functions [ADVANCED]
+
+CHAPTER 24: Graphs and Graph Transformations
+  Clubbed with: Functions, coordinate geometry, inequalities
+  Data presentation: Plots, intercepts, slopes, shifts
+  Hidden condition / trap: Horizontal transformations reverse apparent direction
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Graphs [BASIC]
+    - Graph Properties [INTERMEDIATE]
+    - Graph Transformations [INTERMEDIATE]
+    - Advanced Graph Problems [ADVANCED]
+
+CHAPTER 25: Arithmetic Progression (AP)
+  Clubbed with: Series, linear equations, averages
+  Data presentation: Equal increments, rows, savings, nth term
+  Hidden condition / trap: Count terms correctly
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic AP [BASIC]
+    - Sum of AP [INTERMEDIATE]
+    - Arithmetic Means and Relationships [INTERMEDIATE]
+    - Advanced AP Problems [ADVANCED]
+
+CHAPTER 26: Geometric Progression (GP)
+  Clubbed with: Exponents, compound interest, series
+  Data presentation: Repeated multiplication, geometric growth
+  Hidden condition / trap: Convergence requires absolute ratio below one for infinite series
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic GP [BASIC]
+    - Finite and Infinite GP [INTERMEDIATE]
+    - Geometric Means [INTERMEDIATE]
+    - Advanced GP [ADVANCED]
+
+CHAPTER 27: Sequences and Series
+  Clubbed with: AP, GP, telescoping, number patterns
+  Data presentation: Indexed terms, sums and recurrences
+  Hidden condition / trap: Do not assume a pattern from too few terms
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Sequences [BASIC]
+    - Standard Summations [INTERMEDIATE]
+    - Special Progressions [INTERMEDIATE]
+    - Recursive Sequences [INTERMEDIATE]
+    - Advanced Series [ADVANCED]
+
+CHAPTER 28: Maxima and Minima
+  Clubbed with: Quadratics, inequalities, geometry
+  Data presentation: Optimise product, area or cost under constraints
+  Hidden condition / trap: Check endpoints and integer restrictions
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Optimization [BASIC]
+    - Sum and Product Optimization [INTERMEDIATE]
+    - Integer Optimization [INTERMEDIATE]
+    - Application-Based Optimization [INTERMEDIATE]
+    - Advanced Optimization [ADVANCED]
+
+CHAPTER 29: Number Properties
+  Clubbed with: Divisibility, factors, remainders
+  Data presentation: Parity, primes, consecutive integers
+  Hidden condition / trap: Check zero and negative cases
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Classification of Numbers [BASIC]
+    - Even and Odd Numbers [INTERMEDIATE]
+    - Consecutive Integers [INTERMEDIATE]
+    - Prime Number Properties [INTERMEDIATE]
+    - Advanced Number Properties [ADVANCED]
+
+CHAPTER 30: Divisibility
+  Clubbed with: Digits, modular arithmetic, factors
+  Data presentation: Unknown digits, divisibility conditions
+  Hidden condition / trap: Multiple divisibility rules may overlap
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Divisibility Rules [BASIC]
+    - Missing Digit Problems [INTERMEDIATE]
+    - Counting Divisible Numbers [INTERMEDIATE]
+    - Advanced Divisibility [ADVANCED]
+
+CHAPTER 31: Factors and Multiples
+  Clubbed with: Prime factorisation, HCF/LCM, factorials
+  Data presentation: Factor counts, products, common multiples
+  Hidden condition / trap: Distinguish distinct factors and multiplicities
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Factors [BASIC]
+    - Number of Factors [INTERMEDIATE]
+    - Sum and Product of Factors [INTERMEDIATE]
+    - Reverse Factor Problems [INTERMEDIATE]
+    - Advanced Factor Problems [ADVANCED]
+
+CHAPTER 32: HCF and LCM
+  Clubbed with: Factors, ratios, time cycles
+  Data presentation: Common periods, greatest group size
+  Hidden condition / trap: HCF-LCM product relation applies to two positive integers
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Concepts [BASIC]
+    - Finding Unknown Numbers [INTERMEDIATE]
+    - Application-Based HCF and LCM [INTERMEDIATE]
+    - Advanced HCF and LCM [ADVANCED]
+
+CHAPTER 33: Remainders and Modular Arithmetic
+  Clubbed with: Divisibility, powers, cyclicity
+  Data presentation: Remainders of expressions or large powers
+  Hidden condition / trap: Normalise residues and check modulus
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Remainders [BASIC]
+    - Remainder Operations [INTERMEDIATE]
+    - Large Powers and Cyclicity [INTERMEDIATE]
+    - Multiple Remainder Conditions [INTERMEDIATE]
+    - Advanced Remainders [ADVANCED]
+
+CHAPTER 34: Unit Digits and Last Digits
+  Clubbed with: Modular arithmetic, exponents
+  Data presentation: Last digit of powers/products
+  Hidden condition / trap: Use cycle length and remainder zero correctly
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Unit Digits [BASIC]
+    - Cyclicity [INTERMEDIATE]
+    - Advanced Last-Digit Problems [ADVANCED]
+
+CHAPTER 35: Factorials and Trailing Zeros
+  Clubbed with: Prime factors, combinations
+  Data presentation: Factorial divisibility and terminal zeros
+  Hidden condition / trap: Count prime powers, not just multiples of ten
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Factorials [BASIC]
+    - Trailing Zeros [INTERMEDIATE]
+    - Highest Power of a Number [INTERMEDIATE]
+    - Advanced Factorials [ADVANCED]
+
+CHAPTER 36: Digits and Number Formation
+  Clubbed with: Divisibility, permutations, equations
+  Data presentation: Unknown digits, reversed numbers, arrangements
+  Hidden condition / trap: Leading zero not allowed unless stated
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Digit Concepts [BASIC]
+    - Digit-Based Equations [INTERMEDIATE]
+    - Number Formation and Counting [INTERMEDIATE]
+    - Advanced Digit Problems [ADVANCED]
+
+CHAPTER 37: Number Bases
+  Clubbed with: Place value, remainders, digit formation
+  Data presentation: Numbers in different bases
+  Hidden condition / trap: Digits must be less than base
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Number Bases [BASIC]
+    - Intermediate Number Bases [INTERMEDIATE]
+    - Advanced Number Bases [ADVANCED]
+
+CHAPTER 38: Fractions and Decimals
+  Clubbed with: Ratios, percentages, number properties
+  Data presentation: Recurring decimals, fractions, comparisons
+  Hidden condition / trap: Check denominator and exact values
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Fractions [BASIC]
+    - Decimal Concepts [INTERMEDIATE]
+    - Intermediate Fraction Problems [INTERMEDIATE]
+    - Advanced Fractions [ADVANCED]
+
+CHAPTER 39: Floor, Ceiling and Fractional Part
+  Clubbed with: Inequalities, functions, integer solutions
+  Data presentation: Bracket functions, intervals, fractional parts
+  Hidden condition / trap: Floor of negative numbers rounds downward
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Concepts [BASIC]
+    - Equations and Inequalities [INTERMEDIATE]
+    - Advanced Floor Functions [ADVANCED]
+
+CHAPTER 40: Integer Solutions
+  Clubbed with: Linear equations, divisibility, inequalities
+  Data presentation: Integer counts under sum/product constraints
+  Hidden condition / trap: Nonnegative versus positive integers
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Integer Solutions [BASIC]
+    - Linear Diophantine Equations [INTERMEDIATE]
+    - Multiple-Variable Integer Problems [INTERMEDIATE]
+    - Advanced Integer Solutions [ADVANCED]
+
+CHAPTER 41: Lines and Angles
+  Clubbed with: Triangles, polygons, parallel lines
+  Data presentation: Diagram with angle relations
+  Hidden condition / trap: Do not assume drawing is to scale
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Angles [BASIC]
+    - Parallel Lines and Transversals [INTERMEDIATE]
+    - Advanced Angle Problems [ADVANCED]
+
+CHAPTER 42: Triangles
+  Clubbed with: Similarity, ratios, circles, mensuration
+  Data presentation: Sides, medians, heights and areas
+  Hidden condition / trap: Similarity area ratio is squared side ratio
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Triangle Concepts [BASIC]
+    - Special Triangles [INTERMEDIATE]
+    - Triangle Area [INTERMEDIATE]
+    - Congruence and Similarity [INTERMEDIATE]
+    - Medians and Centroid [INTERMEDIATE]
+    - Angle Bisectors and Incenter [INTERMEDIATE]
+    - Circumcenter and Circumcircle [INTERMEDIATE]
+    - Altitudes and Orthocenter [INTERMEDIATE]
+    - Advanced Triangle Theorems [ADVANCED]
+    - Advanced CAT Triangle Problems [ADVANCED]
+
+CHAPTER 43: Quadrilaterals
+  Clubbed with: Triangles, coordinate geometry, mensuration
+  Data presentation: Parallelograms, trapezia, diagonals
+  Hidden condition / trap: Special properties require stated shape
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - General Quadrilaterals [BASIC]
+    - Squares [INTERMEDIATE]
+    - Rectangles [INTERMEDIATE]
+    - Parallelograms [INTERMEDIATE]
+    - Rhombus and Kite [INTERMEDIATE]
+    - Trapezium [INTERMEDIATE]
+    - Advanced Quadrilaterals [ADVANCED]
+
+CHAPTER 44: Polygons
+  Clubbed with: Angles, triangles, permutations
+  Data presentation: Regular or irregular polygon diagrams
+  Hidden condition / trap: Regularity cannot be assumed
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Polygon Concepts [BASIC]
+    - Regular Polygons [INTERMEDIATE]
+    - Advanced Polygons [ADVANCED]
+
+CHAPTER 45: Circles
+  Clubbed with: Triangles, tangents, similarity
+  Data presentation: Chords, arcs, sectors, tangency
+  Hidden condition / trap: Radius perpendicular to tangent at contact
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Circle Concepts [BASIC]
+    - Chord Properties [INTERMEDIATE]
+    - Angles in Circles [INTERMEDIATE]
+    - Arc, Sector and Segment [INTERMEDIATE]
+    - Tangents and Secants [INTERMEDIATE]
+    - Multiple Circles [INTERMEDIATE]
+    - Inscribed and Circumscribed Figures [INTERMEDIATE]
+    - Advanced Circle Problems [ADVANCED]
+
+CHAPTER 46: Coordinate Geometry
+  Clubbed with: Lines, triangles, graphs
+  Data presentation: Coordinates, slope, distance and intersections
+  Hidden condition / trap: Vertical lines have undefined slope
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Coordinates [BASIC]
+    - Straight Lines [INTERMEDIATE]
+    - Distance and Intersections [INTERMEDIATE]
+    - Coordinate-Based Areas [INTERMEDIATE]
+    - Coordinate Geometry of Circles [INTERMEDIATE]
+    - Advanced Coordinate Geometry [ADVANCED]
+
+CHAPTER 47: Two-Dimensional Mensuration
+  Clubbed with: Geometry, percentages, ratios
+  Data presentation: Composite areas, paths and cutouts
+  Hidden condition / trap: Distinguish perimeter from area
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Area and Perimeter [BASIC]
+    - Application-Based Mensuration [INTERMEDIATE]
+    - Changes in Dimensions [INTERMEDIATE]
+    - Cutting and Rearranging [INTERMEDIATE]
+    - Advanced Mensuration [ADVANCED]
+
+CHAPTER 48: Three-Dimensional Mensuration
+  Clubbed with: Ratios, geometry, work/rates
+  Data presentation: Volumes, surface areas, melting, filling
+  Hidden condition / trap: Conserve volume only when stated
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Cubes and Cuboids [BASIC]
+    - Cylinders [INTERMEDIATE]
+    - Cones [INTERMEDIATE]
+    - Spheres and Hemispheres [INTERMEDIATE]
+    - Melting and Recasting [INTERMEDIATE]
+    - Water Displacement and Containers [INTERMEDIATE]
+    - Painted Cubes and Cutting [INTERMEDIATE]
+    - Advanced 3D Mensuration [ADVANCED]
+
+CHAPTER 49: Trigonometry
+  Clubbed with: Triangles, coordinate geometry, heights
+  Data presentation: Right triangles and elevation angles
+  Hidden condition / trap: Angle reference and units
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Trigonometry [BASIC]
+    - Heights and Distances [INTERMEDIATE]
+    - Advanced Geometry Applications [ADVANCED]
+
+CHAPTER 50: Permutations
+  Clubbed with: Combinations, digits, probability
+  Data presentation: Arrangements with restrictions
+  Hidden condition / trap: Order matters; handle identical objects
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Counting Principles [BASIC]
+    - Linear Arrangements [INTERMEDIATE]
+    - Repeated and Identical Objects [INTERMEDIATE]
+    - Circular Arrangements [INTERMEDIATE]
+    - Number Formation [INTERMEDIATE]
+    - Advanced Permutations [ADVANCED]
+
+CHAPTER 51: Combinations
+  Clubbed with: Permutations, sets, probability
+  Data presentation: Selection of teams or objects
+  Hidden condition / trap: Order does not matter unless assigned roles
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Combinations [BASIC]
+    - Committee and Team Formation [INTERMEDIATE]
+    - Distribution Problems [INTERMEDIATE]
+    - Geometry-Based Counting [INTERMEDIATE]
+    - Advanced Combinations [ADVANCED]
+
+CHAPTER 52: Probability
+  Clubbed with: Combinations, sets, conditional logic
+  Data presentation: Draws, dice, events and conditions
+  Hidden condition / trap: Replacement and independence must be checked
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Probability Concepts [BASIC]
+    - Coin Problems [INTERMEDIATE]
+    - Dice Problems [INTERMEDIATE]
+    - Cards and Balls [INTERMEDIATE]
+    - Probability Rules [INTERMEDIATE]
+    - Advanced Probability [ADVANCED]
+
+CHAPTER 53: Set Theory and Venn Diagrams
+  Clubbed with: Percentages, counting, probability
+  Data presentation: Overlapping populations, survey counts
+  Hidden condition / trap: Exactly one differs from at least one
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Set Concepts [BASIC]
+    - Set Operations [INTERMEDIATE]
+    - Two-Set Venn Diagrams [INTERMEDIATE]
+    - Three-Set Venn Diagrams [INTERMEDIATE]
+    - Maximum and Minimum Set Problems [INTERMEDIATE]
+    - Advanced Set Theory [ADVANCED]
+
+CHAPTER 54: Binomial Theorem
+  Clubbed with: Combinations, exponents, polynomials
+  Data presentation: Expansion coefficients and terms
+  Hidden condition / trap: Index and exponent restrictions
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Binomial Concepts [BASIC]
+    - Finding Terms and Coefficients [INTERMEDIATE]
+    - Advanced Binomial Applications [ADVANCED]
+
+CHAPTER 55: Statistics
+  Clubbed with: Averages, ratios, data interpretation
+  Data presentation: Mean, median, range, distributions
+  Hidden condition / trap: Weighted mean and missing frequencies
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Basic Statistics [BASIC]
+    - Changes in Statistical Measures [INTERMEDIATE]
+    - Dispersion [INTERMEDIATE]
+    - Advanced Statistics [ADVANCED]
+
+CHAPTER 56: Mixed-concept CAT questions
+  Clubbed with: Arithmetic, algebra, geometry, number systems
+  Data presentation: Multi-stage word problems and symbolic constraints
+  Hidden condition / trap: Translate each condition before choosing method
+  Common asks: Find an unknown value, count feasible solutions, compare quantities, or optimise under the stated constraints. Select only those applicable to the pattern.
+  Existing sub-topics to practise using these variations:
+    - Mixed concepts [ADVANCED]
+
+==============================================================================
+DILR
+==============================================================================
+
+CHAPTER 1: Tables and Tabular Data
+  Clubbed with: Percentages, averages, missing data
+  Data presentation: Rows/columns, totals and blanks
+  Hidden condition / trap: Check units and row versus column denominators
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Table Interpretation [BASIC]
+    - Percentage-Based Tables [INTERMEDIATE]
+    - Business and Financial Tables [INTERMEDIATE]
+    - Missing Data Tables [INTERMEDIATE]
+    - Advanced Tabular Data [ADVANCED]
+
+CHAPTER 2: Bar Graphs
+  Clubbed with: Ratios, comparisons, growth
+  Data presentation: Grouped or stacked bars, legends and axes
+  Hidden condition / trap: Check scale and stacked segments
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Bar Graphs [BASIC]
+    - Multiple Bar Graphs [INTERMEDIATE]
+    - Stacked Bar Graphs [INTERMEDIATE]
+    - Advanced Bar Graphs [ADVANCED]
+
+CHAPTER 3: Line Graphs
+  Clubbed with: Growth, averages, time series
+  Data presentation: Line plots across dates or categories
+  Hidden condition / trap: Distinguish absolute change and rate
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Line Graphs [BASIC]
+    - Growth and Trend Analysis [INTERMEDIATE]
+    - Multiple-Line Comparisons [INTERMEDIATE]
+    - Advanced Line Graphs [ADVANCED]
+
+CHAPTER 4: Pie Charts
+  Clubbed with: Percentages, ratios, totals
+  Data presentation: Sector angles or shares, multiple pies
+  Hidden condition / trap: Different pies may have different totals
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Pie Charts [BASIC]
+    - Multiple Pie Charts [INTERMEDIATE]
+    - Advanced Pie Charts [ADVANCED]
+
+CHAPTER 5: Caselet Data Interpretation
+  Clubbed with: Allocation, ratios, equations
+  Data presentation: Narrative with scattered figures and conditions
+  Hidden condition / trap: Build a table; avoid double counting
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Caselets [BASIC]
+    - Arithmetic-Based Caselets [INTERMEDIATE]
+    - Business Caselets [INTERMEDIATE]
+    - Logical Caselets [INTERMEDIATE]
+    - Advanced Caselets [ADVANCED]
+
+CHAPTER 6: Mixed Charts and Graphs
+  Clubbed with: Tables, bars, lines, pies
+  Data presentation: Multiple linked figures with shared variables
+  Hidden condition / trap: Reconcile units, populations and years
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Mixed Data [BASIC]
+    - Interconnected Data [INTERMEDIATE]
+    - Advanced Mixed Charts [ADVANCED]
+
+CHAPTER 7: Unconventional Charts and Data Representation
+  Clubbed with: Networks, statistics, geometry
+  Data presentation: Heatmaps, scatterplots, bubbles or custom charts
+  Hidden condition / trap: Decode legend and visual encodings first
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Statistical Charts [INTERMEDIATE]
+    - Special Data Representations [INTERMEDIATE]
+    - Advanced Unconventional DI [ADVANCED]
+
+CHAPTER 8: Missing Data and Data Reconstruction
+  Clubbed with: Tables, equations, constraints
+  Data presentation: Partial entries, totals and bounds
+  Hidden condition / trap: Check whether missing entries are uniquely determined
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Missing Data [BASIC]
+    - Constraint-Based Reconstruction [INTERMEDIATE]
+    - Advanced Data Reconstruction [ADVANCED]
+
+CHAPTER 9: Mathematical and Statistical DI
+  Clubbed with: Averages, weighted means, ratios
+  Data presentation: Frequency tables, summaries and numerical rules
+  Hidden condition / trap: Use correct weights and denominator
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Averages and Distribution [INTERMEDIATE]
+    - Growth and Comparison [INTERMEDIATE]
+    - Advanced Mathematical DI [ADVANCED]
+
+CHAPTER 10: Linear Arrangements
+  Clubbed with: Ranking, matching, conditional logic
+  Data presentation: People or objects in a row with relative positions
+  Hidden condition / trap: Adjacent differs from somewhere before
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Linear Arrangements [BASIC]
+    - Relative Position Arrangements [INTERMEDIATE]
+    - Direction-Based Arrangements [INTERMEDIATE]
+    - Multiple-Row Arrangements [INTERMEDIATE]
+    - Advanced Linear Arrangements [ADVANCED]
+
+CHAPTER 11: Circular Arrangements
+  Clubbed with: Grouping, matching, directions
+  Data presentation: Circular seating and relative positions
+  Hidden condition / trap: Fix rotational symmetry; check facing direction
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Circular Arrangements [BASIC]
+    - Intermediate Circular Arrangements [INTERMEDIATE]
+    - Special Seating Arrangements [INTERMEDIATE]
+    - Advanced Circular Arrangements [ADVANCED]
+
+CHAPTER 12: Ordering, Ranking and Sequencing
+  Clubbed with: Arrangements, scores, scheduling
+  Data presentation: Rank lists, ties, comparisons and order clues
+  Hidden condition / trap: Strict and weak inequalities differ
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Ranking [BASIC]
+    - Relative Ranking [INTERMEDIATE]
+    - Multiple Rankings [INTERMEDIATE]
+    - Sequencing Problems [INTERMEDIATE]
+    - Advanced Ranking and Sequencing [ADVANCED]
+
+CHAPTER 13: Grouping and Selection
+  Clubbed with: Selection, sets, conditional logic
+  Data presentation: Teams, membership constraints and quotas
+  Hidden condition / trap: Exactly versus at least; overlapping groups
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Grouping [BASIC]
+    - Basic Selection [BASIC]
+    - Conditional Grouping [INTERMEDIATE]
+    - Capacity and Category Constraints [INTERMEDIATE]
+    - Advanced Grouping and Selection [ADVANCED]
+
+CHAPTER 14: Distribution and Allocation
+  Clubbed with: Integer puzzles, grouping, optimisation
+  Data presentation: Items distributed across recipients
+  Hidden condition / trap: Conserve totals; allow zero only if permitted
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Distribution [BASIC]
+    - Numerical Distribution [INTERMEDIATE]
+    - Conditional Distribution [INTERMEDIATE]
+    - Multiple-Dimensional Distribution [INTERMEDIATE]
+    - Advanced Allocation [ADVANCED]
+
+CHAPTER 15: Assignment and Matching Puzzles
+  Clubbed with: Grid puzzles, grouping, ordering
+  Data presentation: Entities linked to categories by clues
+  Hidden condition / trap: Check whether matching is one-to-one
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Matching [BASIC]
+    - Multiple-Attribute Matching [INTERMEDIATE]
+    - Conditional Matching [INTERMEDIATE]
+    - Advanced Assignment Puzzles [ADVANCED]
+
+CHAPTER 16: Scheduling and Timetables
+  Clubbed with: Ordering, allocation, resource limits
+  Data presentation: Time slots, tasks, rooms and availability
+  Hidden condition / trap: Check overlaps and durations
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Scheduling [BASIC]
+    - Time-Slot Scheduling [INTERMEDIATE]
+    - Dependency-Based Scheduling [INTERMEDIATE]
+    - Multiple-Resource Scheduling [INTERMEDIATE]
+    - Advanced Scheduling [ADVANCED]
+
+CHAPTER 17: Floor, Building and Spatial Arrangements
+  Clubbed with: Ordering, matching, directions
+  Data presentation: Floors, rooms or spatial layouts
+  Hidden condition / trap: Define numbering and adjacency
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Floor Arrangements [BASIC]
+    - Building Arrangements [INTERMEDIATE]
+    - Advanced Spatial Arrangements [ADVANCED]
+
+CHAPTER 18: Matrix and Grid Puzzles
+  Clubbed with: Matching, allocation, arithmetic
+  Data presentation: Grid cells with row/column conditions
+  Hidden condition / trap: Track totals and excluded cells
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Matrix Puzzles [BASIC]
+    - Numerical Grid Puzzles [INTERMEDIATE]
+    - Logical Grid Puzzles [INTERMEDIATE]
+    - Advanced Matrix Puzzles [ADVANCED]
+
+CHAPTER 19: Binary Logic and Truth-Teller Puzzles
+  Clubbed with: Conditional logic, matching
+  Data presentation: Statements by truth tellers or liars
+  Hidden condition / trap: Evaluate consistency of whole statements
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Binary Logic [BASIC]
+    - Truth-Teller and Liar Puzzles [INTERMEDIATE]
+    - Alternator Puzzles [INTERMEDIATE]
+    - Advanced Binary Logic [ADVANCED]
+
+CHAPTER 20: Games and Tournaments
+  Clubbed with: Scores, ranking, combinatorics
+  Data presentation: Fixtures, wins, losses and points table
+  Hidden condition / trap: Account for draws and tie-break rules
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Tournament Concepts [BASIC]
+    - Round-Robin Tournaments [INTERMEDIATE]
+    - Knockout Tournaments [INTERMEDIATE]
+    - Points Table Problems [INTERMEDIATE]
+    - Sports-Based Tournament Sets [INTERMEDIATE]
+    - Advanced Tournament Problems [ADVANCED]
+
+CHAPTER 21: Scores, Marks and Competition-Based Puzzles
+  Clubbed with: Games, averages, ranking
+  Data presentation: Marks, scores, ranks and limits
+  Hidden condition / trap: Separate raw scores from ranks
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Score Problems [BASIC]
+    - Examination-Based Sets [INTERMEDIATE]
+    - Competition-Based Sets [INTERMEDIATE]
+    - Advanced Score Puzzles [ADVANCED]
+
+CHAPTER 22: Routes and Networks
+  Clubbed with: Graphs, movement, optimisation
+  Data presentation: Map, edges, travel times and path constraints
+  Hidden condition / trap: Check directed edges and repeat rules
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Networks [BASIC]
+    - Route Counting [INTERMEDIATE]
+    - Distance and Cost Networks [INTERMEDIATE]
+    - Network Connectivity [INTERMEDIATE]
+    - Advanced Route Problems [ADVANCED]
+
+CHAPTER 23: Direction Sense and Movement
+  Clubbed with: Routes, coordinate reasoning
+  Data presentation: Movement narrative with turns and distances
+  Hidden condition / trap: Maintain orientation and reference frame
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Directions [BASIC]
+    - Multiple Movements [INTERMEDIATE]
+    - Advanced Movement [ADVANCED]
+
+CHAPTER 24: Graph Theory and Relationship Networks
+  Clubbed with: Routes, grouping, graph constraints
+  Data presentation: Nodes, edges and relationships
+  Hidden condition / trap: Distinguish directed and undirected links
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Relationship Networks [BASIC]
+    - Connection Constraints [INTERMEDIATE]
+    - Advanced Relationship Networks [ADVANCED]
+
+CHAPTER 25: Set Theory and Venn Diagrams
+  Clubbed with: Allocation, percentages, counting
+  Data presentation: Overlapping group memberships and totals
+  Hidden condition / trap: Include triple intersections and outside group
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Two-Set Problems [BASIC]
+    - Three-Set Problems [INTERMEDIATE]
+    - Survey-Based Venn Diagrams [INTERMEDIATE]
+    - Maximum and Minimum Problems [INTERMEDIATE]
+    - Advanced Set Theory [ADVANCED]
+
+CHAPTER 26: Maximum and Minimum Logical Reasoning
+  Clubbed with: Integer puzzles, allocation, constraints
+  Data presentation: Feasible arrangements and objective bounds
+  Hidden condition / trap: Construct a witness for each claimed extreme
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Maximum and Minimum [BASIC]
+    - Constraint-Based Optimization [ADVANCED]
+    - Advanced Maximum and Minimum [ADVANCED]
+
+CHAPTER 27: Integer-Based Logical Puzzles
+  Clubbed with: Equations, divisibility, allocation
+  Data presentation: Integer counts and arithmetic constraints
+  Hidden condition / trap: Check integrality and nonnegativity
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Numerical Constraints [BASIC]
+    - Numerical Relationships [INTERMEDIATE]
+    - Advanced Integer Puzzles [ADVANCED]
+
+CHAPTER 28: Conditional Logic and Constraint Satisfaction
+  Clubbed with: Matching, grouping, truth logic
+  Data presentation: If-then rules, exclusions and implications
+  Hidden condition / trap: Do not reverse an implication
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Logical Conditions [BASIC]
+    - Intermediate Constraint Problems [INTERMEDIATE]
+    - Advanced Constraint Satisfaction [ADVANCED]
+
+CHAPTER 29: Resource Allocation and Optimization
+  Clubbed with: Scheduling, integer constraints, finance
+  Data presentation: Capacities, costs and objective
+  Hidden condition / trap: Check all resource limits simultaneously
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Resource Allocation [BASIC]
+    - Capacity-Based Problems [INTERMEDIATE]
+    - Cost and Profit Optimization [ADVANCED]
+    - Advanced Resource Allocation [ADVANCED]
+
+CHAPTER 30: Production, Sales and Inventory
+  Clubbed with: Tables, percentages, allocation
+  Data presentation: Production, sales, stock, inflow/outflow
+  Hidden condition / trap: Opening plus inflow minus outflow equals closing
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Production-Based Sets [INTERMEDIATE]
+    - Sales-Based Sets [INTERMEDIATE]
+    - Inventory-Based Sets [INTERMEDIATE]
+    - Advanced Business Sets [ADVANCED]
+
+CHAPTER 31: Transportation and Logistics
+  Clubbed with: Networks, scheduling, optimisation
+  Data presentation: Routes, capacity, shipments and costs
+  Hidden condition / trap: Check time and capacity constraints
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Transportation [BASIC]
+    - Supply and Demand [INTERMEDIATE]
+    - Advanced Logistics [ADVANCED]
+
+CHAPTER 32: Budgeting, Investment and Financial Distribution
+  Clubbed with: Ratios, percentages, optimisation
+  Data presentation: Budgets, returns and spending categories
+  Hidden condition / trap: Distinguish amounts from returns/rates
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Financial Sets [BASIC]
+    - Intermediate Financial Sets [INTERMEDIATE]
+    - Advanced Financial Sets [ADVANCED]
+
+CHAPTER 33: Decision-Making and Selection Under Constraints
+  Clubbed with: Grouping, matching, optimisation
+  Data presentation: Options with eligibility, priorities and limits
+  Hidden condition / trap: Separate mandatory and preference rules
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Decision Sets [BASIC]
+    - Rule-Based Selection [INTERMEDIATE]
+    - Advanced Decision Sets [ADVANCED]
+
+CHAPTER 34: Cubes, Dice and Three-Dimensional Puzzles
+  Clubbed with: Spatial arrangements, counting
+  Data presentation: Cube nets, rotations and painted surfaces
+  Hidden condition / trap: Track orientation and distinct faces
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Cube Problems [INTERMEDIATE]
+    - Dice Problems [INTERMEDIATE]
+    - Advanced Spatial Puzzles [ADVANCED]
+
+CHAPTER 35: Blood Relations and Family Trees
+  Clubbed with: Matching, relationship networks
+  Data presentation: Family clues, generations and relations
+  Hidden condition / trap: Avoid assuming unstated gender or links
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Family Relationships [BASIC]
+    - Intermediate Family Puzzles [INTERMEDIATE]
+    - Advanced Family Puzzles [ADVANCED]
+
+CHAPTER 36: Calendars, Clocks and Time-Based Logic
+  Clubbed with: Scheduling, modular arithmetic
+  Data presentation: Dates, recurring events and clocks
+  Hidden condition / trap: Count inclusive/exclusive endpoints
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Calendar Problems [INTERMEDIATE]
+    - Clock Problems [INTERMEDIATE]
+    - Advanced Time-Based Logic [ADVANCED]
+
+CHAPTER 37: Coding, Decoding and Pattern Recognition
+  Clubbed with: Number patterns, logic, mapping
+  Data presentation: Symbol transformations and examples
+  Hidden condition / trap: Rule must fit every example
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Coding and Decoding [INTERMEDIATE]
+    - Pattern Recognition [INTERMEDIATE]
+    - Advanced Pattern Sets [ADVANCED]
+
+CHAPTER 38: Input-Output and Machine-Based Puzzles
+  Clubbed with: Sequences, conditional logic
+  Data presentation: Inputs, outputs and stepwise machine rules
+  Hidden condition / trap: Apply operations in stated order
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Input-Output [BASIC]
+    - Intermediate Input-Output [INTERMEDIATE]
+    - Advanced Rule-Based Systems [ADVANCED]
+
+CHAPTER 39: Flowcharts and Process-Based Puzzles
+  Clubbed with: Networks, conditional logic
+  Data presentation: Process diagrams and branches
+  Hidden condition / trap: Track branch conditions and loops
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Process Logic [BASIC]
+    - Intermediate Process Logic [INTERMEDIATE]
+    - Advanced Process Sets [ADVANCED]
+
+CHAPTER 40: Auctions, Bidding and Pricing Puzzles
+  Clubbed with: Ranking, budgets, strategy
+  Data presentation: Bids, prices and allocation rules
+  Hidden condition / trap: Check tie and payment rules
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Auction Problems [BASIC]
+    - Conditional Bidding [INTERMEDIATE]
+    - Advanced Auction Sets [ADVANCED]
+
+CHAPTER 41: Voting, Elections and Preference-Based Puzzles
+  Clubbed with: Ranking, percentages, sets
+  Data presentation: Ballots, preferences and vote counts
+  Hidden condition / trap: Distinguish voting rule and majority threshold
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Voting [BASIC]
+    - Preference-Based Voting [INTERMEDIATE]
+    - Advanced Voting Sets [ADVANCED]
+
+CHAPTER 42: Games, Strategy and Rule-Based Puzzles
+  Clubbed with: Games, conditional logic, optimisation
+  Data presentation: Moves, legal states and payoffs
+  Hidden condition / trap: Check order of play and legal actions
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Rule-Based Games [BASIC]
+    - Intermediate Game Logic [INTERMEDIATE]
+    - Advanced Game Logic [ADVANCED]
+
+CHAPTER 43: Data Sufficiency and Information Sufficiency
+  Clubbed with: Equations, constraints, matching
+  Data presentation: Question plus separate information statements
+  Hidden condition / trap: Test sufficiency rather than mere usefulness
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Basic Sufficiency [BASIC]
+    - Logical Sufficiency [INTERMEDIATE]
+    - Advanced Sufficiency [ADVANCED]
+
+CHAPTER 44: Mixed-concept DILR sets
+  Clubbed with: DI, arrangements, allocation, networks
+  Data presentation: Multiple representations with linked constraints
+  Hidden condition / trap: Build one consistent model before answering
+  Common asks: Determine a cell or assignment, count feasible outcomes, identify what must/could be true, or find a feasible minimum/maximum.
+  Existing sub-topics to practise using these variations:
+    - Mixed-concept patterns [ADVANCED]
+
+==============================================================================
+VARC / VLRC
+==============================================================================
+
+CHAPTER 1: Basic Reading Comprehension
+  Clubbed with: Main idea, detail, inference
+  Data presentation: Passage followed by questions and options
+  Hidden condition / trap: Separate author claims from examples
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Understanding Sentences [INTERMEDIATE]
+    - Understanding Paragraphs [INTERMEDIATE]
+    - Understanding Complete Passages [INTERMEDIATE]
+
+CHAPTER 2: Main Idea and Central Theme Questions
+  Clubbed with: Summary, purpose, structure
+  Data presentation: Whole passage or paragraph and competing themes
+  Hidden condition / trap: Avoid overly broad or narrow options
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Main Idea Questions [BASIC]
+    - Intermediate Main Idea Questions [INTERMEDIATE]
+    - Advanced Main Idea Questions [ADVANCED]
+
+CHAPTER 3: Author's Purpose and Objective
+  Clubbed with: Main idea, tone, structure
+  Data presentation: Passage with rhetorical objective or quoted argument
+  Hidden condition / trap: Distinguish topic from purpose
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Purpose Questions [BASIC]
+    - Intermediate Purpose Questions [INTERMEDIATE]
+    - Advanced Purpose Questions [ADVANCED]
+
+CHAPTER 4: Factual and Direct Information Questions
+  Clubbed with: EXCEPT, paraphrase, vocabulary
+  Data presentation: Question points to a stated detail
+  Hidden condition / trap: Match meaning rather than copied words
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Factual Questions [BASIC]
+    - Intermediate Factual Questions [INTERMEDIATE]
+    - Advanced Factual Questions [ADVANCED]
+
+CHAPTER 5: Inference-Based Questions
+  Clubbed with: Assumption, scope, author agreement
+  Data presentation: Evidence and implied conclusion
+  Hidden condition / trap: Inference must be supported, not merely plausible
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Inference Questions [BASIC]
+    - Intermediate Inference Questions [INTERMEDIATE]
+    - Advanced Inference Questions [ADVANCED]
+
+CHAPTER 6: Author's Tone and Attitude
+  Clubbed with: Purpose, rhetoric, vocabulary
+  Data presentation: Evaluative words and contrast in passage
+  Hidden condition / trap: Distinguish author tone from quoted speaker
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Neutral and Analytical Tones [INTERMEDIATE]
+    - Positive Tones [INTERMEDIATE]
+    - Negative Tones [INTERMEDIATE]
+    - Complex and Nuanced Tones [ADVANCED]
+    - Advanced Tone Questions [ADVANCED]
+
+CHAPTER 7: Vocabulary in Context
+  Clubbed with: Inference, sentence function
+  Data presentation: Word or phrase embedded in a sentence
+  Hidden condition / trap: Use contextual sense, not default dictionary sense
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Vocabulary Questions [BASIC]
+    - Context Clue Techniques [INTERMEDIATE]
+    - Advanced Contextual Vocabulary [ADVANCED]
+
+CHAPTER 8: Passage Structure and Organisation
+  Clubbed with: Purpose, paragraph function
+  Data presentation: Multi-paragraph argument with transitions
+  Hidden condition / trap: Track relationship between paragraphs
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Passage Structures [BASIC]
+    - Intermediate Passage Structures [INTERMEDIATE]
+    - Advanced Passage Structure Questions [ADVANCED]
+
+CHAPTER 9: Paragraph and Sentence Function Questions
+  Clubbed with: Structure, rhetoric, purpose
+  Data presentation: Highlighted sentence or paragraph
+  Hidden condition / trap: Explain its role rather than restating it
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Function Questions [BASIC]
+    - Intermediate Function Questions [INTERMEDIATE]
+    - Advanced Function Questions [ADVANCED]
+
+CHAPTER 10: True, False and EXCEPT Questions
+  Clubbed with: Detail, inference, author agreement
+  Data presentation: Negative stem and competing assertions
+  Hidden condition / trap: Read EXCEPT carefully; distinguish false from unstated
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Questions [BASIC]
+    - Intermediate Questions [INTERMEDIATE]
+    - Advanced Questions [ADVANCED]
+
+CHAPTER 11: Author Agreement and Disagreement Questions
+  Clubbed with: Inference, tone, scope
+  Data presentation: Statements attributed to author
+  Hidden condition / trap: Avoid importing outside beliefs
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Questions [BASIC]
+    - Intermediate Questions [INTERMEDIATE]
+    - Advanced Questions [ADVANCED]
+
+CHAPTER 12: Application-Based RC Questions
+  Clubbed with: Inference, analogy, argument
+  Data presentation: Novel scenario applying passage principle
+  Hidden condition / trap: Preserve original conditions and scope
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Application Questions [BASIC]
+    - Intermediate Application Questions [INTERMEDIATE]
+    - Advanced Application Questions [ADVANCED]
+
+CHAPTER 13: Analogy and Parallel Reasoning
+  Clubbed with: Application, argument structure
+  Data presentation: New situation with parallel relationship
+  Hidden condition / trap: Match logical structure, not surface topic
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Analogy Questions [BASIC]
+    - Intermediate Parallel Reasoning [INTERMEDIATE]
+    - Advanced Analogy Questions [ADVANCED]
+
+CHAPTER 14: Hypothetical and What-If Questions
+  Clubbed with: Inference, cause-effect
+  Data presentation: Changed premise or hypothetical scenario
+  Hidden condition / trap: Hold unchanged premises fixed
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Hypothetical Questions [BASIC]
+    - Intermediate Hypothetical Questions [INTERMEDIATE]
+    - Advanced Hypothetical Questions [ADVANCED]
+
+CHAPTER 15: Argument Structure
+  Clubbed with: Assumption, conclusion, evidence
+  Data presentation: Argument with premises and claim
+  Hidden condition / trap: Separate evidence from conclusion
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Argument Components [BASIC]
+    - Intermediate Argument Analysis [INTERMEDIATE]
+    - Advanced Argument Analysis [ADVANCED]
+
+CHAPTER 16: Assumption-Based Questions
+  Clubbed with: Argument, weaken, strengthen
+  Data presentation: Missing link between evidence and claim
+  Hidden condition / trap: Test whether negation undermines argument
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Assumptions [BASIC]
+    - Intermediate Assumptions [INTERMEDIATE]
+    - Advanced Assumptions [ADVANCED]
+
+CHAPTER 17: Strengthen the Argument
+  Clubbed with: Assumption, causal reasoning
+  Data presentation: New fact supporting conclusion
+  Hidden condition / trap: Support need not prove conclusion
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Strengthening [BASIC]
+    - Intermediate Strengthening [INTERMEDIATE]
+    - Advanced Strengthening [ADVANCED]
+
+CHAPTER 18: Weaken the Argument
+  Clubbed with: Assumption, causal reasoning
+  Data presentation: Counterexample or alternative explanation
+  Hidden condition / trap: Attack inference, not unrelated detail
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Weakening [BASIC]
+    - Intermediate Weakening [INTERMEDIATE]
+    - Advanced Weakening [ADVANCED]
+
+CHAPTER 19: Conclusion-Based Questions
+  Clubbed with: Argument structure, inference
+  Data presentation: Premises followed by possible conclusions
+  Hidden condition / trap: Choose supported conclusion, not stronger claim
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Conclusions [BASIC]
+    - Intermediate Conclusions [INTERMEDIATE]
+    - Advanced Conclusions [ADVANCED]
+
+CHAPTER 20: Cause-and-Effect Reasoning
+  Clubbed with: Strengthen, weaken, fallacies
+  Data presentation: Correlation, mechanism or causal claim
+  Hidden condition / trap: Check reverse causation and confounders
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Causal Reasoning [BASIC]
+    - Intermediate Causal Reasoning [INTERMEDIATE]
+    - Advanced Causal Reasoning [ADVANCED]
+
+CHAPTER 21: Paradox and Resolve-the-Contradiction Questions
+  Clubbed with: Cause-effect, inference
+  Data presentation: Two apparently conflicting facts
+  Hidden condition / trap: Explain both without denying either
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Paradox Questions [BASIC]
+    - Intermediate Paradox Questions [INTERMEDIATE]
+    - Advanced Paradox Questions [ADVANCED]
+
+CHAPTER 22: Logical Fallacies and Flawed Arguments
+  Clubbed with: Argument, assumption, evaluation
+  Data presentation: Flawed inference and answer options
+  Hidden condition / trap: Name actual reasoning error
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Common Logical Fallacies [INTERMEDIATE]
+    - Statistical Reasoning Flaws [INTERMEDIATE]
+    - Advanced Logical Flaws [ADVANCED]
+
+CHAPTER 23: Evaluate the Argument
+  Clubbed with: Assumption, strengthen, weaken
+  Data presentation: Question asks what information matters
+  Hidden condition / trap: Test whether different answers change conclusion
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Evaluation [BASIC]
+    - Intermediate Evaluation [INTERMEDIATE]
+    - Advanced Evaluation [ADVANCED]
+
+CHAPTER 24: Para Jumbles
+  Clubbed with: Connectors, pronouns, structure
+  Data presentation: Scrambled numbered sentences
+  Hidden condition / trap: Use antecedents, transitions and chronology
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Para Jumbles [BASIC]
+    - Pronoun-Based Para Jumbles [INTERMEDIATE]
+    - Connector-Based Para Jumbles [INTERMEDIATE]
+    - Structure-Based Para Jumbles [INTERMEDIATE]
+    - Intermediate Para Jumbles [INTERMEDIATE]
+    - Advanced Para Jumbles [ADVANCED]
+
+CHAPTER 25: Para Summary
+  Clubbed with: Main idea, scope, purpose
+  Data presentation: Paragraph followed by summaries
+  Hidden condition / trap: Retain central claim and qualifiers
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Para Summary [BASIC]
+    - Structure-Based Para Summary [INTERMEDIATE]
+    - Incorrect Summary Types [INTERMEDIATE]
+    - Advanced Para Summary [ADVANCED]
+
+CHAPTER 26: Odd Sentence Out
+  Clubbed with: Para jumbles, coherence
+  Data presentation: Sentences with one thematic outsider
+  Hidden condition / trap: Find coherent group, not merely shared keywords
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Odd Sentence Questions [BASIC]
+    - Intermediate Odd Sentence Questions [INTERMEDIATE]
+    - Advanced Odd Sentence Questions [ADVANCED]
+
+CHAPTER 27: Para Completion and Sentence Placement
+  Clubbed with: Connectors, paragraph structure
+  Data presentation: Missing sentence and numbered slots
+  Hidden condition / trap: Check links on both sides
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Para Completion [BASIC]
+    - Connector-Based Completion [INTERMEDIATE]
+    - Sentence Placement [INTERMEDIATE]
+    - Advanced Para Completion [ADVANCED]
+
+CHAPTER 28: Sentence Completion
+  Clubbed with: Vocabulary, grammar, connectors
+  Data presentation: Sentence with blank or missing phrase
+  Hidden condition / trap: Match logic and syntax
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Sentence Completion [BASIC]
+    - Intermediate Sentence Completion [INTERMEDIATE]
+    - Advanced Sentence Completion [ADVANCED]
+
+CHAPTER 29: Sentence Correction and Grammar
+  Clubbed with: Syntax, meaning, connectors
+  Data presentation: Alternative sentence forms
+  Hidden condition / trap: Preserve meaning while checking grammar
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Parts of Speech [INTERMEDIATE]
+    - Sentence Construction [INTERMEDIATE]
+    - Tenses and Verb Forms [INTERMEDIATE]
+    - Common Grammatical Errors [INTERMEDIATE]
+    - Advanced Grammar for Comprehension [ADVANCED]
+
+CHAPTER 30: Logical Connectors and Transition Words
+  Clubbed with: Para jumbles, sentence placement
+  Data presentation: Contrast, addition, cause or concession markers
+  Hidden condition / trap: Connectors signal relationships, not automatic order
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Addition [INTERMEDIATE]
+    - Contrast [INTERMEDIATE]
+    - Cause and Effect [INTERMEDIATE]
+    - Concession [INTERMEDIATE]
+    - Examples and Explanations [INTERMEDIATE]
+    - Conditions [INTERMEDIATE]
+    - Sequence and Conclusion [INTERMEDIATE]
+    - Advanced Connector Skills [ADVANCED]
+
+CHAPTER 31: Vocabulary Building
+  Clubbed with: Vocabulary in context, reading
+  Data presentation: Unfamiliar terms in passages
+  Hidden condition / trap: Infer meaning using surrounding claims
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Word Formation [INTERMEDIATE]
+    - Word Relationships [INTERMEDIATE]
+    - Meaning and Nuance [INTERMEDIATE]
+    - Advanced Vocabulary [ADVANCED]
+
+CHAPTER 32: Figurative Language and Rhetorical Devices
+  Clubbed with: Tone, purpose, analogy
+  Data presentation: Metaphor, irony, rhetorical language
+  Hidden condition / trap: Avoid literal interpretation when figurative
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Figurative Language [BASIC]
+    - Rhetorical Devices [INTERMEDIATE]
+    - Advanced Rhetorical Interpretation [ADVANCED]
+
+CHAPTER 33: Complex Sentence Deconstruction
+  Clubbed with: Syntax, inference, scope
+  Data presentation: Long sentences with subordinate clauses
+  Hidden condition / trap: Identify main clause and modifiers
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Sentence Deconstruction [BASIC]
+    - Intermediate Sentence Deconstruction [INTERMEDIATE]
+    - Advanced Sentence Deconstruction [ADVANCED]
+
+CHAPTER 34: Logical Language, Scope and Qualification
+  Clubbed with: Inference, traps, argument
+  Data presentation: Quantifiers, negation, modal verbs
+  Hidden condition / trap: Some differs from all; may differs from must
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Quantifiers [INTERMEDIATE]
+    - Certainty and Possibility [INTERMEDIATE]
+    - Extreme and Qualified Language [INTERMEDIATE]
+    - Advanced Scope Interpretation [ADVANCED]
+
+CHAPTER 35: Philosophy and Ethics
+  Clubbed with: Ethics, argument, inference
+  Data presentation: Abstract philosophical claims and counterclaims
+  Hidden condition / trap: Track definitions and competing positions
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Philosophy [BASIC]
+    - Philosophical Schools [INTERMEDIATE]
+    - Ethics [INTERMEDIATE]
+    - Advanced Philosophy [ADVANCED]
+
+CHAPTER 36: Psychology and Human Behaviour
+  Clubbed with: Cause-effect, inference, study evidence
+  Data presentation: Behavioural findings and explanations
+  Hidden condition / trap: Distinguish correlation and causation
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Psychology [BASIC]
+    - Cognitive Psychology [INTERMEDIATE]
+    - Social Psychology [INTERMEDIATE]
+    - Advanced Psychology [ADVANCED]
+
+CHAPTER 37: Sociology, Anthropology and Society
+  Clubbed with: Author perspective, inference, structure
+  Data presentation: Social practices, institutions and theories
+  Hidden condition / trap: Separate described belief from endorsed claim
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Sociology [INTERMEDIATE]
+    - Anthropology [INTERMEDIATE]
+    - Advanced Social Issues [ADVANCED]
+
+CHAPTER 38: Economics, Business and Finance
+  Clubbed with: Cause-effect, argument, detail
+  Data presentation: Economic mechanisms, policy or business examples
+  Hidden condition / trap: Use passage assumptions rather than outside economics
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Economics [BASIC]
+    - Economic Systems [INTERMEDIATE]
+    - Business and Management [INTERMEDIATE]
+    - Advanced Economics [ADVANCED]
+
+CHAPTER 39: Science and Scientific Reasoning
+  Clubbed with: Evidence, inference, cause-effect
+  Data presentation: Scientific hypotheses, experiments and findings
+  Hidden condition / trap: Distinguish evidence from speculation
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Scientific Foundations [INTERMEDIATE]
+    - Physics and Astronomy [INTERMEDIATE]
+    - Biology and Evolution [INTERMEDIATE]
+    - Advanced Scientific Themes [ADVANCED]
+
+CHAPTER 40: Technology and Artificial Intelligence
+  Clubbed with: Ethics, argument, inference
+  Data presentation: Technology impacts, models and competing claims
+  Hidden condition / trap: Track qualifications and hypothetical outcomes
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Technology [BASIC]
+    - Artificial Intelligence [INTERMEDIATE]
+    - Technology and Society [INTERMEDIATE]
+    - Advanced Technology Themes [ADVANCED]
+
+CHAPTER 41: History and Civilisation
+  Clubbed with: Chronology, structure, inference
+  Data presentation: Historical narrative or interpretation
+  Hidden condition / trap: Distinguish sequence from causation
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Historical Themes [BASIC]
+    - Historical Developments [INTERMEDIATE]
+    - Advanced Historical Themes [ADVANCED]
+
+CHAPTER 42: Politics, Governance and International Relations
+  Clubbed with: Argument, tone, author agreement
+  Data presentation: Policy debates and competing viewpoints
+  Hidden condition / trap: Identify speaker and scope of claims
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Political Concepts [INTERMEDIATE]
+    - Governance [INTERMEDIATE]
+    - International Relations [INTERMEDIATE]
+    - Advanced Political Themes [ADVANCED]
+
+CHAPTER 43: Environment, Ecology and Climate
+  Clubbed with: Cause-effect, evidence, inference
+  Data presentation: Ecological systems, climate or conservation
+  Hidden condition / trap: Distinguish mechanism from policy preference
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Environmental Foundations [INTERMEDIATE]
+    - Sustainability [INTERMEDIATE]
+    - Advanced Environmental Themes [ADVANCED]
+
+CHAPTER 44: Literature, Art and Aesthetics
+  Clubbed with: Tone, rhetoric, main idea
+  Data presentation: Critical essay, artistic interpretation
+  Hidden condition / trap: Separate artistic example from thesis
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Literary Themes [INTERMEDIATE]
+    - Art and Aesthetics [INTERMEDIATE]
+    - Advanced Literary Themes [ADVANCED]
+
+CHAPTER 45: Language, Linguistics and Communication
+  Clubbed with: Vocabulary, structure, argument
+  Data presentation: Language theory or communication examples
+  Hidden condition / trap: Follow author-defined terms
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Language Themes [BASIC]
+    - Linguistic Concepts [INTERMEDIATE]
+    - Advanced Linguistic Themes [ADVANCED]
+
+CHAPTER 46: Education, Knowledge and Learning
+  Clubbed with: Evidence, argument, purpose
+  Data presentation: Learning theories and education debates
+  Hidden condition / trap: Check population and context of evidence
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Education Themes [BASIC]
+    - Intermediate Education Themes [INTERMEDIATE]
+    - Advanced Education Themes [ADVANCED]
+
+CHAPTER 47: Media, Culture and Information
+  Clubbed with: Tone, argument, cause-effect
+  Data presentation: Media effects, cultural criticism or information systems
+  Hidden condition / trap: Distinguish description from evaluation
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Media Themes [BASIC]
+    - Intermediate Media Themes [INTERMEDIATE]
+    - Advanced Media Themes [ADVANCED]
+
+CHAPTER 48: Passage Types Based on Writing Style
+  Clubbed with: Structure, tone, main idea
+  Data presentation: Narrative, expository, argumentative or comparative prose
+  Hidden condition / trap: Match reading strategy to purpose
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Passage Types Based on Writing Style [INTERMEDIATE]
+
+CHAPTER 49: RC Difficulty Patterns
+  Clubbed with: Inference, vocabulary, structure
+  Data presentation: Dense abstract prose or competing viewpoints
+  Hidden condition / trap: Track references and qualifiers
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Beginner-Level Passages [BASIC]
+    - Intermediate-Level Passages [INTERMEDIATE]
+    - Advanced CAT-Level Passages [ADVANCED]
+
+CHAPTER 50: Answer Option Traps
+  Clubbed with: Scope, inference, summary
+  Data presentation: Plausible distractors with changed meaning
+  Hidden condition / trap: Reject extreme, reversed and unsupported claims
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Scope-Based Traps [INTERMEDIATE]
+    - Meaning-Based Traps [INTERMEDIATE]
+    - Logical Traps [INTERMEDIATE]
+    - Author-Related Traps [INTERMEDIATE]
+    - Extreme Language Traps [INTERMEDIATE]
+    - Advanced Option Traps [ADVANCED]
+
+CHAPTER 51: Reading Comprehension Techniques
+  Clubbed with: Structure, main idea, detail
+  Data presentation: Passage read with paragraph mapping
+  Hidden condition / trap: Technique is supporting skill, not question format
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Reading Techniques [BASIC]
+    - Intermediate Reading Techniques [INTERMEDIATE]
+    - Advanced Reading Techniques [ADVANCED]
+
+CHAPTER 52: Answer Option Elimination Techniques
+  Clubbed with: Inference, scope, traps
+  Data presentation: Compare answer options against passage evidence
+  Hidden condition / trap: Reject by specific contradiction or unsupported leap
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Basic Elimination [BASIC]
+    - Intermediate Elimination [INTERMEDIATE]
+    - Advanced Elimination [ADVANCED]
+
+CHAPTER 53: Reading Speed and Comprehension Development
+  Clubbed with: Sentence deconstruction, reading techniques
+  Data presentation: Timed reading of dense or long passages
+  Hidden condition / trap: Balance speed with comprehension
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Foundation [INTERMEDIATE]
+    - Intermediate Development [INTERMEDIATE]
+    - Advanced Development [ADVANCED]
+
+CHAPTER 54: Mixed-concept VARC question patterns
+  Clubbed with: RC, argument, verbal coherence
+  Data presentation: Passage with multiple question families or integrated reasoning
+  Hidden condition / trap: Keep each answer grounded in its own evidence
+  Common asks: Identify the supported interpretation, select a coherent sentence/summary, or evaluate an argument, as appropriate to this chapter.
+  Existing sub-topics to practise using these variations:
+    - Mixed-concept VARC question patterns [ADVANCED]

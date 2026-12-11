@@ -1,0 +1,7 @@
+Velocity v4.26–v4.28
+
+v4.26: Question Types chapter Categories and Exam Mode; spaced master practice prompt; Concept Connections Copy.
+v4.27: Calendar first; Dashboard Syllabus Progress and Error Log Copy; Todo Copy beside heading, WhatsApp bold numbering; eleven optional mistake-classification dropdowns.
+v4.28: Error Log Dashboard third tab, section and date filters, mistake and category rankings, classified/unclassified counts and copy report.
+
+Existing application ID and native code preserved. JavaScript syntax and ZIP integrity checked; Android build and device behaviour not tested.

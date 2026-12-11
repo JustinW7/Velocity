@@ -1,0 +1,77 @@
+10-19 12:51:33.107 14907 14907 I auditd  : type=1400 audit(0.0:836094): avc: denied { write } for comm="ThreadPoolForeg" name="traced_producer" dev="tmpfs" ino=413 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+10-19 12:51:33.451 21953 21953 I auditd  : type=1400 audit(0.0:836095): avc: denied { write } for comm="ThreadPoolForeg" name="traced_producer" dev="tmpfs" ino=413 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+10-19 12:51:53.293   868  1112 I am_create_service: [0,36767006,.GmsIntentOperationService,10138,21953]
+10-19 12:51:54.375   868   893 I am_uid_idle: 99448
+10-19 12:51:54.375   868   893 I am_uid_idle: 10098
+10-19 12:52:00.328   868  3440 I am_destroy_service: [0,36767006,21953]
+10-19 12:52:03.147 14907 14907 I auditd  : type=1400 audit(0.0:836096): avc: denied { write } for comm="ThreadPoolForeg" name="traced_producer" dev="tmpfs" ino=413 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+10-19 12:52:03.459 21953 21953 I auditd  : type=1400 audit(0.0:836097): avc: denied { write } for comm="ThreadPoolForeg" name="traced_producer" dev="tmpfs" ino=413 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+10-19 12:52:33.175 14907 14907 I auditd  : type=1400 audit(0.0:836098): avc: denied { write } for comm="ThreadPoolForeg" name="traced_producer" dev="tmpfs" ino=413 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+10-19 12:52:33.475 21953 21953 I auditd  : type=1400 audit(0.0:836099): avc: denied { write } for comm="ThreadPoolForeg" name="traced_producer" dev="tmpfs" ino=413 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+10-19 12:53:03.215 14907 14907 I auditd  : type=1400 audit(0.0:836100): avc: denied { write } for comm="ThreadPoolForeg" name="traced_producer" dev="tmpfs" ino=413 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+10-19 12:53:03.487 21953 21953 I auditd  : type=1400 audit(0.0:836101): avc: denied { write } for comm="ThreadPoolForeg" name="traced_producer" dev="tmpfs" ino=413 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+10-19 12:53:13.568   868   892 I am_pss  : [13540,10236,com.musicfolderalarm.app,64086016,15847424,34234368,121008128,0,4,17]
+10-19 12:53:13.580 21953 16764 I c2dm    : [-7,,4,3]
+10-19 12:53:14.138   868  1682 I am_create_service: [0,89877880,.PushMessagingRegistrarProxy,10138,21953]
+10-19 12:53:14.145   868  1682 I am_create_service: [0,227928356,.BackgroundTaskJobService,10165,10884]
+10-19 12:53:14.186   868  3517 I am_destroy_service: [0,89877880,21953]
+10-19 12:53:14.204   868  1682 I am_uid_running: 90000
+10-19 12:53:14.208   868  1682 I am_destroy_service: [0,227928356,10884]
+10-19 12:53:14.338   868   894 I am_proc_start: [0,16956,90000,com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5,,{com.android.chrome/org.chromium.content.app.SandboxedProcessService0:5}]
+10-19 12:53:14.366   868  3517 I am_proc_bound: [0,16956,com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5]
+10-19 12:53:14.373   868  3517 I am_create_service: [0,60504252,.SandboxedProcessService0:5,90000,16956]
+10-19 12:53:14.693   868   868 I notification_enqueue: [10165,10884,com.android.chrome,-1,p#https://www.pw.live/#010840,0,Notification(channel=web:https://www.pw.live;13425201447326271 shortcut=null contentView=null vibrate=null sound=null tick defaults=0x0 flags=0x8 color=0x00000000 groupKey=Web:www.pw.live actions=1 vis=PRIVATE publicVersion=Notification(channel=web:https://www.pw.live;13425201447326271 shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0x00000000 vis=PRIVATE)),0]
+10-19 12:53:14.806   868   868 I notification_enqueue: [10165,10884,com.android.chrome,-1,p#https://www.pw.live/#010841,0,Notification(channel=web:https://www.pw.live;13425201447326271 shortcut=null contentView=null vibrate=null sound=null tick defaults=0x0 flags=0x8 color=0x00000000 groupKey=Web:www.pw.live actions=3 vis=PRIVATE publicVersion=Notification(channel=web:https://www.pw.live;13425201447326271 shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0x00000000 vis=PRIVATE)),0]
+10-19 12:53:14.895   868   868 I sysui_multi_action: [757,1501,758,1,793,204,794,0,795,204,796,-1,797,p#https://www.pw.live/#010840,806,com.android.chrome,857,web:https://www.pw.live;134-e22c5b5a,858,3,946,Web:www.pw.live,947,0,1500,0,1688,1,1745,2098068913]
+--
+10-19 13:00:45.772   868   892 I am_pss  : [17102,10137,com.google.android.apps.searchlite:search,62478336,28368896,466944,169803776,2,19,18]
+10-19 13:00:45.799   868   892 I am_pss  : [17145,10137,com.google.android.apps.searchlite:googleapp,89579520,48873472,434176,237486080,2,19,24]
+10-19 13:00:45.811   868   892 I am_pss  : [10240,10138,com.google.process.gservices,7909376,1183744,3466240,69423104,2,15,10]
+10-19 13:00:45.830   868   892 I am_pss  : [10884,10165,com.android.chrome,77881344,31404032,33226752,134127616,2,19,17]
+10-19 13:00:45.849   868   892 I am_pss  : [11899,10098,com.glance.lockscreenRealmeLite,31460352,12820480,7093248,142438400,2,19,17]
+10-19 13:00:45.864   868   892 I am_pss  : [13216,10165,com.android.chrome:privileged_process2,32524288,5038080,16002048,89448448,2,19,13]
+10-19 13:00:45.875   868   892 I am_pss  : [12045,99448,com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0,6529024,1507328,2057216,65257472,2,19,10]
+10-19 13:00:45.884   868   892 I am_pss  : [3019,1000,com.nearme.statistics.rom,11729920,5959680,3425280,58073088,2,5,8]
+10-19 13:00:45.898   868   892 I am_pss  : [15627,10133,com.google.android.apps.wellbeing,32261120,25882624,2546688,102854656,2,19,13]
+10-19 13:00:45.918   868   892 I am_pss  : [14907,10138,com.google.android.gms.unstable,40097792,7442432,6270976,159498240,2,19,18]
+10-19 13:00:45.930   868   892 I am_pss  : [16637,10138,com.google.process.gapps,9902080,3256320,3098624,70873088,2,19,10]
+10-19 13:00:45.941   868   892 I am_pss  : [16599,10082,android.process.media,9647104,3768320,3135488,65245184,2,19,10]
+10-19 13:00:45.959   868   892 I am_pss  : [13540,10236,com.musicfolderalarm.app,62994432,11366400,38518784,116436992,2,4,17]
+10-19 13:00:45.971   868   892 I am_pss  : [16327,10174,com.android.cellbroadcastreceiver,9477120,3936256,2764800,65245184,2,19,11]
+10-19 13:00:45.979   868   892 I am_pss  : [20297,1000,com.heytap.openid,7981056,1441792,5611520,27672576,2,5,7]
+10-19 13:00:45.987   868   892 I am_pss  : [2212,10200,com.android.providers.media.module,16305152,421888,14901248,27418624,2,0,7]
+10-19 13:00:45.995   868   892 I am_pss  : [11920,1000,com.oplus.lfeh,4746240,561152,3051520,30138368,2,10,7]
+10-19 13:00:46.002   868   892 I am_pss  : [2338,10128,com.android.modemnotifier,4275200,204800,3535872,19345408,2,0,5]
+10-19 13:00:46.008   868   892 I am_pss  : [2314,1001,com.wing.wtsarcontrol,5758976,978944,3937280,22396928,2,0,5]
+10-19 13:00:46.015   868   892 I am_pss  : [2275,10112,com.coloros.weather.service,6128640,372736,5006336,23515136,2,0,6]
+10-19 13:00:46.021   868   892 I am_pss  : [2257,1000,com.oplus.silentreboot,4926464,1957888,2268160,23588864,2,0,6]
+10-19 13:00:46.028   868   892 I am_pss  : [1920,10105,com.oplus.multimedia.dirac,6195200,221184,5355520,21151744,2,0,6]
+10-19 13:00:46.037   868   892 I am_pss  : [1465,1000,com.heytap.mcs,19888128,14159872,4194304,45891584,2,0,8]
+10-19 13:00:46.043   868   892 I am_pss  : [1445,1001,com.spreadtrum.vce,4221952,200704,3595264,16252928,2,0,5]
+10-19 13:00:46.049   868   892 I am_pss  : [1421,1068,com.android.se,4413440,208896,3776512,16306176,2,0,5]
+--
+10-19 13:00:56.598   868  2319 I am_create_service: [0,190098120,.JibeService,10156,17609]
+10-19 13:00:56.710 17609 17609 I am_app_pub_providers: 1
+10-19 13:00:56.871   868  6610 I am_destroy_service: [0,190098120,17609]
+10-19 13:00:56.881   868   883 I am_create_service: [0,265830888,.PermissionControllerServiceImpl,10196,16490]
+10-19 13:00:57.317   868   868 I job_deferred_execution: 8451556
+10-19 13:00:57.318   868   868 I am_uid_running: 10162
+10-19 13:00:57.335   868   894 I am_proc_start: [0,17672,10162,com.google.android.videos,service,{com.google.android.videos/androidx.work.impl.background.systemjob.SystemJobService}]
+10-19 13:00:57.360   868  1284 I am_proc_bound: [0,17672,com.google.android.videos]
+10-19 13:00:57.361   868  1133 I netstats_mobile_sample: [0,0,0,0,0,0,0,0,0,0,0,0,1792395058196]
+10-19 13:00:57.365   868  1284 I am_create_service: [0,32959460,.SystemJobService,10162,17672]
+10-19 13:00:57.366   868  1133 I netstats_wifi_sample: [1153194955,1103018,125907024,509940,1153194955,1103018,125907024,509940,1151898729,1091230,122921325,478067,1792395058196]
+10-19 13:00:57.369   868  2283 I am_uid_active: 10156
+10-19 13:00:57.370   868  2283 I am_create_service: [0,173145858,.InternalForegroundService,10156,17267]
+10-19 13:00:57.405   868   868 I notification_enqueue: [10156,17267,com.google.android.apps.messaging,174344743,NULL,0,Notification(channel=bugle_broadcast_receiver_channel shortcut=null contentView=null vibrate=null sound=null tick defaults=0x0 flags=0x162 color=0xff8ab4f8 category=service vis=PRIVATE),0]
+10-19 13:00:57.459   868  1097 I am_uid_active: 10083
+10-19 13:00:57.461   868  1284 I am_destroy_service: [0,173145858,17267]
+10-19 13:00:57.500   868   885 I commit_sys_config_file: [notification-policy,4]
+10-19 13:00:57.508   868   885 I commit_sys_config_file: [notification-policy,9]
+10-19 13:00:57.512   868   885 I commit_sys_config_file: [notification-policy,4]
+10-19 13:00:57.518   868   885 I commit_sys_config_file: [notification-policy,4]
+10-19 13:00:57.582 17672 17672 I am_app_pub_providers: 8
+10-19 13:00:57.606   868   868 I sysui_multi_action: [757,1501,758,1,793,220,794,0,795,220,796,174344743,806,com.google.android.apps.messaging,857,bugle_broadcast_receiver_channel,858,2,947,0,1500,0,1641,service,1688,1,1745,2098068913]
+10-19 13:00:57.607   868   868 I sysui_multi_action: [757,804,799,note_interruptive,801,0,802,1]
+10-19 13:00:57.615   868   868 I sysui_multi_action: [757,128,758,5,759,8,793,229,794,0,795,229,796,174344743,806,com.google.android.apps.messaging,857,bugle_broadcast_receiver_channel,858,2,947,0,1500,9,1641,service,1688,1,1745,2098068913]
+10-19 13:00:57.615   868   868 I notification_canceled: [0|com.google.android.apps.messaging|174344743|null|10156,8,229,229,0,-1,-1,NULL]

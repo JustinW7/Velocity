@@ -1,0 +1,1496 @@
+SOCRATES — COMPLETE FEATURE INVENTORY & DEEP FUNCTIONAL REQUIREMENTS
+Version covered: V10.6 interactive HTML (30 October 2026)
+Artifact type: Plain-text functional requirements / developer handoff
+Scope: Every visible main tab, its nested views, dialogs, controls, behaviour,
+       stored state, user journeys, diagnostics, edge cases, and Android needs.
+
+==========================================================================
+READ THIS FIRST — ACCURACY AND STATUS LABELS
+==========================================================================
+[UI]       Visible or wired in the reviewed V10.6 HTML prototype.
+[DEMO]     Browser-only behavior or sample data; not real Android execution.
+[REQUIRED] Requested product behavior / acceptance requirement, even if not
+           fully implemented in the reviewed HTML.
+[NATIVE]   Must be implemented or verified in the actual Android app.
+[OPEN]     A mismatch, unresolved policy, or detail needing product decision.
+
+The V10.6 file is a standalone HTML/CSS/JavaScript prototype. It has seeded
+alarms, recordings and History examples. Importing real audio enables browser
+playback, but it does NOT schedule native Android alarms, prove long-idle
+reliability, or create real receiver/foreground-service events. The actual
+V9.6.x and native-integration source projects are separate artifacts.
+
+This inventory is based on the reviewed V10.6 HTML, the most recent approved
+UI changes, and earlier Socrates requirements. Behavior marked [REQUIRED]
+is a product specification, NOT a claim that it already works in the APK.
+
+CONTENTS
+  00. App map, navigation and shared design
+  01. Alarms tab / dashboard / individual alarm cards
+  02. Add Alarm & Edit Alarm / every field and conditional sub-screen
+  03. Alarm execution, conflicts, repeat, shuffle, timers and recovery
+  04. Player / Now Playing / audio controls / queue
+  05. Player / Parts / Parts Player / Part List / settings / queue
+  06. Player / Parts / Listening Insights
+  07. Player / Folders / import / three folder actions
+  08. Player / Recents / Parts Recents / Normal Listening Recents
+  09. History / summary / daily ledger / detailed diagnostics / feedback
+  10. History / copyable reports / timestamps / error taxonomy
+  11. Global top Search / Play / Split / Favourite / Info
+  12. Settings / permissions / About / Contact
+  13. Modals / pickers / confirmations / accessibility
+  14. Local data schema / persistence / media and library performance
+  15. Android integration and long-idle reliability requirements
+  16. Cross-feature rules and edge-case test cases
+  17. Source discrepancies, outstanding decisions and acceptance checklist
+  18. Prototype action and control coverage index
+
+==========================================================================
+00. APP MAP, NAVIGATION, AND SHARED DESIGN
+==========================================================================
+00.01. APP IDENTITY
+  00.01.01 [UI] Display the Socrates app name and recognizable icon at top left.
+  00.01.02 [UI] Dark navy, violet and purple theme with softly rounded cards.
+  00.01.03 [REQUIRED] Maintain consistent styling across every tab and dialog.
+  00.01.04 [UI] Preserve full-width available text space for long track titles.
+  00.01.05 [UI] Animate overflowing song titles horizontally (marquee).
+  00.01.06 [UI] Keep track title above Favourite and Info action buttons.
+  00.01.07 [UI] Compact plus/minus Music Volume design in player views only.
+  00.01.08 [UI] Avoid redundant hero headings such as “Your alarms”, “Player”,
+             or “Every expected alarm, actual…” above main content.
+  00.01.09 [UI] Main content scrolls within a mobile-size viewport.
+  00.01.10 [UI] Small toast notices confirm operations, warnings or failure.
+
+00.02. TOP HEADER
+  00.02.01 [UI] Socrates logo/image and app name.
+  00.02.02 [UI] Search icon opens global audio search dialog.
+  00.02.03 [UI] Settings gear sits beside Search, not at bottom.
+  00.02.04 [UI] Search remains accessible from all main tabs.
+  00.02.05 [UI] Settings remains accessible from all main tabs.
+  00.02.06 [UI] Search dialog supports close icon, backdrop, Escape key.
+  00.02.07 [REQUIRED] Preserve active player session when navigating screens.
+
+00.03. BOTTOM NAVIGATION (EXACTLY THREE TABS)
+  00.03.01 [UI] Alarms — scheduling and alarm configuration.
+  00.03.02 [UI] Player — Now Playing, Parts, Folders, Recents.
+  00.03.03 [UI] History — daily alarm status and detailed reports.
+  00.03.04 [UI] Highlight the selected tab.
+  00.03.05 [UI] Navigating a main tab resets its screen scroll to top.
+  00.03.06 [UI] Settings is a separate header-accessed view, not a fourth tab.
+
+00.04. PLAYER SUB-NAVIGATION
+  00.04.01 [UI] Now Playing.
+  00.04.02 [UI] Parts.
+  00.04.03 [UI] Folders.
+  00.04.04 [UI] Recents.
+  00.04.05 [UI] Highlight current Player section.
+  00.04.06 [UI] Parts sub-navigation: Parts Player / Listening Insights.
+  00.04.07 [UI] Recents sub-navigation: Parts / Normal Listening Audios.
+
+00.05. TEXT, NUMBERS AND TIME FORMATTING
+  00.05.01 [UI] Display alarm wall-clock times as 12-hour with AM/PM.
+  00.05.02 [UI] Display ALL History wall-clock times as 12-hour with AM/PM.
+  00.05.03 [UI] Display History event times with seconds when recorded.
+  00.05.04 [UI] Display History created/edited timestamps with date and AM/PM.
+  00.05.05 [UI] Copy reports retain 12-hour AM/PM clock formatting.
+  00.05.06 [UI] Do not convert durations into AM/PM; use m:ss/h:mm:ss.
+  00.05.07 [UI] Show current volume as n / 16.
+  00.05.08 [REQUIRED] Avoid treating the calendar date or a duration as a clock.
+  00.05.09 [NATIVE] Persist machine timestamps unambiguously; format on display.
+  00.05.10 [NATIVE] Handle timezone change, DST where relevant, and clock edits.
+
+==========================================================================
+01. ALARMS TAB — DASHBOARD AND ALARM CARDS
+==========================================================================
+01.01. ALARM DASHBOARD ENTRY
+  01.01.01 [UI] “Add Alarm” primary button at top of Alarm screen.
+  01.01.02 [UI] Tap button opens Add Alarm editor modal.
+  01.01.03 [UI] “Active alarms” summary count.
+  01.01.04 [UI] Show active/total counts as e.g. 2 / 3.
+  01.01.05 [UI] “Up next” summary with next upcoming enabled alarm.
+  01.01.06 [UI] Show next scheduled time and day/date.
+  01.01.07 [UI] “Not scheduled” if none are eligible.
+  01.01.08 [UI] Compute next occurrence from date, weekdays, master and enabled.
+  01.01.09 [UI] “Scheduled alarms” master toggle row.
+  01.01.10 [UI] Show total number of saved alarms.
+  01.01.11 [UI] Search Alarms input (name, time, folder, recording).
+  01.01.12 [UI] Filter saved cards as the user types.
+  01.01.13 [UI] Empty-state text when search matches nothing.
+  01.01.14 [UI] Keep disabled alarms visible in the list.
+
+01.02. MASTER SCHEDULE SWITCH
+  01.02.01 [UI] Master ON enables the schedule concept for eligible alarms.
+  01.02.02 [UI] Master OFF makes active count zero in the prototype.
+  01.02.03 [UI] Show a toast for ON / OFF changes.
+  01.02.04 [UI] Record MASTER_ON / MASTER_OFF in change audit.
+  01.02.05 [NATIVE] OFF must cancel or suspend actual pending Android triggers.
+  01.02.06 [NATIVE] ON must re-register all eligible alarms, not just update UI.
+  01.02.07 [REQUIRED] ON again must not accidentally trigger past missed alarms.
+  01.02.08 [REQUIRED] Existing per-alarm enabled states must be preserved.
+  01.02.09 [REQUIRED] Distinguish master OFF from manually disabled alarm.
+
+01.03. INDIVIDUAL ALARM CARD
+  01.03.01 [UI] Time at prominent size (AM or PM).
+  01.03.02 [UI] Individual ON/OFF switch at top right.
+  01.03.03 [UI] Alarm name.
+  01.03.04 [UI] Repeat text: Every day, weekday names, or One-time.
+  01.03.05 [UI] Selected music folder name with folder icon.
+  01.03.06 [UI] Selected audio file name when a file is explicitly chosen.
+  01.03.07 [UI] Smart Shuffle badge when configured.
+  01.03.08 [UI] Parts badge when Play in Parts enabled.
+  01.03.09 [UI] Parts badge can show duration and repetition count.
+  01.03.10 [UI] Auto-stop duration badge when Auto-stop ON.
+  01.03.11 [UI] “No Auto-stop” badge when OFF.
+  01.03.12 [UI] Disabled card uses dimmed/off styling.
+  01.03.13 [UI] “Test” action.
+  01.03.14 [UI] “Report” action.
+  01.03.15 [UI] “Edit” action.
+
+01.04. CARD ACTIONS
+  01.04.01 [UI] Toggle ON enables the alarm in saved browser state.
+  01.04.02 [UI] Toggle OFF disables it in saved browser state.
+  01.04.03 [UI] Toggle logs ALARM_ENABLED / ALARM_DISABLED.
+  01.04.04 [UI] Toggle increments alarm configuration version.
+  01.04.05 [UI] Turning ON checks for another enabled alarm at same time.
+  01.04.06 [UI] An older conflicting alarm is switched OFF.
+  01.04.07 [UI] Display “Alarm overridden” toast with old alarm name.
+  01.04.08 [UI] “Test” runs browser alarm preview (NOT Android scheduler).
+  01.04.09 [UI] “Report” shows per-alarm diagnostic report dialog.
+  01.04.10 [UI] “Edit” opens current settings for that alarm.
+  01.04.11 [NATIVE] Test must actually exercise native receiver/playback if
+             a later release advertises a real Android test.
+  01.04.12 [NATIVE] A cancelled/overridden alarm should have its pending
+             Android PendingIntent cancelled and change logged.
+
+==========================================================================
+02. ADD ALARM / EDIT ALARM — EVERY FIELD, OPTION, AND DIALOG
+==========================================================================
+02.01. EDITOR FRAME
+  02.01.01 [UI] “Add Alarm” / “Edit Alarm” title.
+  02.01.02 [UI] Close (X) icon.
+  02.01.03 [UI] Scrollable field area.
+  02.01.04 [UI] Bottom Cancel button discards editor changes.
+  02.01.05 [UI] Bottom Save Alarm button saves data.
+  02.01.06 [UI] In edit mode, Delete Alarm may replace Save label.
+  02.01.07 [UI] Keep editor populated while briefly entering file picker.
+
+02.02. ALARM NAME
+  02.02.01 [UI] Free-text alarm name input.
+  02.02.02 [UI] Placeholder: “e.g. Morning Learning”.
+  02.02.03 [UI] If blank at save, use “Alarm at [time]”.
+  02.02.04 [REQUIRED] Trim surrounding whitespace.
+  02.02.05 [REQUIRED] Keep name in card, search and History snapshots.
+
+02.03. ALARM TIME
+  02.03.01 [UI] Time input to select hour and minute.
+  02.03.02 [UI] Card displays time with AM/PM, internal value 24-hour.
+  02.03.03 [UI] New alarm default 07:00 (7:00 AM).
+  02.03.04 [REQUIRED] Time must use the phone's local scheduling timezone.
+  02.03.05 [REQUIRED] Avoid double scheduling for the same occurrence.
+  02.03.06 [REQUIRED] Persist exact due timestamp, not only a formatted label.
+
+02.04. REPEAT DAYS
+  02.04.01 [UI] Seven selectable day circles: Sun Mon Tue Wed Thu Fri Sat.
+  02.04.02 [UI] Highlight selected days.
+  02.04.03 [UI] Multiple selections allowed.
+  02.04.04 [UI] Default: every day selected for a new alarm.
+  02.04.05 [UI] Deselect all days to create a one-time alarm.
+  02.04.06 [UI] For one-time alarm, choose today if future, else tomorrow.
+  02.04.07 [UI] For repeat alarm, clear one-time date on save.
+  02.04.08 [REQUIRED] One-time alarm should not be replayed on the next day.
+  02.04.09 [REQUIRED] Keep completed one-time alarms visible but appropriately
+             marked disabled or completed according to final product policy.
+
+02.05. MUSIC FOLDER (REQUIRED)
+  02.05.01 [UI] Music Folder dropdown.
+  02.05.02 [UI] Show saved folders by display name.
+  02.05.03 [UI] Folder is mandatory at save.
+  02.05.04 [UI] Saving without a folder shows an error toast.
+  02.05.05 [UI] Changing folder clears previously selected individual file.
+  02.05.06 [UI] Changing folder resets folder shuffle ON in editor.
+  02.05.07 [REQUIRED] If folder disappears, show missing-folder error.
+  02.05.08 [NATIVE] Save persisted Android storage URI/permission.
+  02.05.09 [NATIVE] Do not transfer huge audio track arrays through intents.
+
+02.06. AUDIO FILE (OPTIONAL)
+  02.06.01 [UI] Current file label or “Shuffle audio from folder”.
+  02.06.02 [UI] Search button opens file selection dialog.
+  02.06.03 [UI] Clear (X) available after selecting a file.
+  02.06.04 [UI] Picker shows only files in the selected folder.
+  02.06.05 [UI] Picker search matches filenames.
+  02.06.06 [UI] Each candidate shows filename, duration and Select action.
+  02.06.07 [UI] Picker Back returns to Add/Edit without discarding fields.
+  02.06.08 [UI] “Use folder shuffle” clears explicit file selection.
+  02.06.09 [UI] Selecting an individual file turns Smart Shuffle OFF.
+  02.06.10 [UI] Empty picker advises importing files in Player > Folders.
+  02.06.11 [REQUIRED] Picked file must belong to the saved folder.
+  02.06.12 [REQUIRED] File replacement must not silently rewrite previous
+             alarm execution snapshots.
+
+02.07. SMART SHUFFLE
+  02.07.01 [UI] ON/OFF switch; new alarm default ON.
+  02.07.02 [UI] Description: select a different recording from folder.
+  02.07.03 [UI] Switch disabled when one file is explicitly chosen.
+  02.07.04 [UI] Enabling shuffle clears explicit file choice.
+  02.07.05 [UI] Smart Shuffle can operate with normal or Parts playback.
+  02.07.06 [REQUIRED] Try to avoid previous day's chosen recording.
+  02.07.07 [REQUIRED] Reuse the same selected recording on repeated trigger
+             on the SAME calendar day for that alarm when appropriate.
+  02.07.08 [REQUIRED] If only one track exists, allow repeat rather than fail.
+  02.07.09 [REQUIRED] Persist shuffle selection across process restart.
+  02.07.10 [REQUIRED] Log chosen file and prior day's file in History.
+
+02.08. REPEAT TRACK (NORMAL PLAYBACK ONLY)
+  02.08.01 [UI] ON/OFF toggle, default OFF.
+  02.08.02 [UI] Description: repeat current normal recording.
+  02.08.03 [UI] Disabled when Play in Parts is ON.
+  02.08.04 [UI] Enabling Parts clears Repeat Track state.
+  02.08.05 [REQUIRED] Repeat Track ON repeats current recording at end.
+  02.08.06 [REQUIRED] Repeat Track OFF allows normal queue progression.
+  02.08.07 [REQUIRED] If Stop After ON, repeat must end when timer expires.
+  02.08.08 [REQUIRED] Repeat Track must not cause an alarm to be skipped.
+
+02.09. PLAY IN PARTS
+  02.09.01 [UI] ON/OFF toggle, default OFF.
+  02.09.02 [UI] Description: play audio in timed smaller sections.
+  02.09.03 [UI] When ON, show all conditional Parts settings.
+  02.09.04 [UI] When OFF, hide Parts-only settings.
+  02.09.05 [UI] When ON, Repeat Track is disabled.
+  02.09.06 [REQUIRED] Parts split by timestamps; original file is unchanged.
+  02.09.07 [REQUIRED] A shuffled Parts alarm chooses one file and finishes its
+             part sequence before selecting the next shuffled file.
+
+02.10. PARTS-ONLY: PART DURATION
+  02.10.01 [UI] Current ALARM EDITOR choices: 1, 2, 3, 4 minutes.
+  02.10.02 [UI] Current ALARM EDITOR default: 1 minute.
+  02.10.03 [OPEN] Parts Player choices are DIFFERENT: 15, 30, 45 seconds,
+             1, 2, 3 minutes. Standardize the editor with the Parts Player.
+  02.10.04 [REQUIRED] Recompute part boundaries when setting changes.
+  02.10.05 [REQUIRED] Saved resume timestamp must remain exact.
+
+02.11. PARTS-ONLY: PLAY EACH PART
+  02.11.01 [UI] Choices 1x, 2x, 5x, 10x.
+  02.11.02 [UI] New alarm default 1x.
+  02.11.03 [REQUIRED] Count represents total plays, not extra repeats.
+  02.11.04 [REQUIRED] Log current repetition and configured repetition count.
+
+02.12. PARTS-ONLY: AFTER REPETITIONS
+  02.12.01 [UI] “Play Next Part” selection.
+  02.12.02 [UI] “Loop Entire Audio” selection.
+  02.12.03 [UI] Default Play Next Part.
+  02.12.04 [REQUIRED] Finish all repeats of each part before advancing.
+  02.12.05 [REQUIRED] Loop Entire Audio only after final part completes.
+  02.12.06 [REQUIRED] Stop/replacement must take priority over looping.
+
+02.13. PARTS-ONLY: PLAYBACK SPEED
+  02.13.01 [UI] Choices 0.75x, 1x, 1.25x, 1.5x, 2x.
+  02.13.02 [UI] Default 1x.
+  02.13.03 [REQUIRED] Speed affects audio playback, not part timestamps.
+  02.13.04 [REQUIRED] Speed must be retained per alarm configuration.
+  02.13.05 [REQUIRED] Log configured and effective speed.
+
+02.14. PARTS-ONLY: START FROM
+  02.14.01 [UI] Beginning.
+  02.14.02 [UI] Latest Manually Selected Part.
+  02.14.03 [UI] Last Listening Position.
+  02.14.04 [UI] 10% into recording.
+  02.14.05 [UI] 25% into recording.
+  02.14.06 [UI] 50% into recording.
+  02.14.07 [UI] 80% into recording.
+  02.14.08 [UI] 90% into recording.
+  02.14.09 [UI] Default Beginning.
+  02.14.10 [UI] Manual uses latest deliberately tapped part.
+  02.14.11 [UI] Resume uses saved exact playback position.
+  02.14.12 [UI] If saved data unavailable, fall back to Beginning.
+  02.14.13 [REQUIRED] Resolve Start From at alarm FIRE time, not at editor save.
+  02.14.14 [REQUIRED] Keep manual selection and automatic listening position
+             independent where necessary.
+  02.14.15 [REQUIRED] Store part number, timestamp and repetition on stop.
+
+02.15. AUTO-STOP AFTER
+  02.15.01 [UI] ON/OFF toggle; new alarm default ON.
+  02.15.02 [UI] Default duration 30 minutes.
+  02.15.03 [UI] Options 10 minutes, 20 minutes, 30 minutes, 1 hour.
+  02.15.04 [UI] Duration controls only visible while switch ON.
+  02.15.05 [UI] OFF shows message: playback may continue until manually stopped.
+  02.15.06 [REQUIRED] Timer countdown begins when the alarm playback session
+             begins (define exact reference event at native implementation).
+  02.15.07 [REQUIRED] Timer works while screen is locked or app not visible.
+  02.15.08 [REQUIRED] Timer expiry stops only its own playback session.
+  02.15.09 [REQUIRED] New alarm must not inherit old timer accidentally.
+  02.15.10 [REQUIRED] If timer expires during Parts playback, save the exact
+             part, second and repetition before stopping.
+  02.15.11 [REQUIRED] Auto-stop OFF should not schedule a stop timer.
+  02.15.12 [REQUIRED] History logs timer armed, deadline, fired, cancelled and
+             actual stop reason, if available.
+
+02.16. LOCK STARTING VOLUME
+  02.16.01 [UI] Slider range 1 to 16.
+  02.16.02 [UI] New alarm default 13/16.
+  02.16.03 [UI] Show selected number beside field label.
+  02.16.04 [UI] Description: applies to session at playback start.
+  02.16.05 [REQUIRED] Starting volume must be applied at alarm trigger time.
+  02.16.06 [REQUIRED] Manual volume changes after start remain allowed.
+  02.16.07 [REQUIRED] Record configured vs actual volume when measurable.
+
+02.17. ALARM ENABLED AND DELETION
+  02.17.01 [UI] Alarm Enabled toggle in current V10.6 editor.
+  02.17.02 [UI] ON/OFF state is saved per alarm.
+  02.17.03 [UI] Delete Alarm toggle appears in Edit, not Add.
+  02.17.04 [UI] New editor starts with Delete Alarm OFF.
+  02.17.05 [UI] Deletion requires Confirm/Cancel modal.
+  02.17.06 [UI] Confirm removes card from active alarms.
+  02.17.07 [UI] Preserve deleted-alarm configuration snapshot in audit.
+  02.17.08 [REQUIRED] Cancel all future Android occurrences of deleted alarm.
+  02.17.09 [REQUIRED] Do not erase old diagnostic occurrences on deletion.
+  02.17.10 [OPEN] An earlier UI request replaced Alarm Enabled in editor with
+             Delete Alarm; V10.6 currently displays BOTH. Confirm intended UI.
+
+02.18. SAVE, VALIDATION AND HISTORY SNAPSHOT
+  02.18.01 [UI] Save creates/updates alarm object.
+  02.18.02 [UI] Assign unique ID to new alarm.
+  02.18.03 [UI] Store creation timestamp.
+  02.18.04 [UI] Update modification timestamp on save.
+  02.18.05 [UI] Increment configuration version.
+  02.18.06 [UI] Append ALARM_CREATED / ALARM_EDITED audit record.
+  02.18.07 [UI] Preserve full configuration snapshot in audit.
+  02.18.08 [UI] Resolve same-time enabled-alarm conflicts.
+  02.18.09 [UI] Show successful save/override toast.
+  02.18.10 [DEMO] Save in HTML DOES NOT schedule an Android alarm.
+  02.18.11 [NATIVE] Native save must atomically store data and schedule the
+             correct PendingIntent; report partial failures honestly.
+
+==========================================================================
+03. ALARM EXECUTION AND SCHEDULING RULES
+==========================================================================
+03.01. SCHEDULING MODEL
+  03.01.01 [UI] Browser calculates a next eligible occurrence.
+  03.01.02 [UI] Skip disabled alarms/master OFF.
+  03.01.03 [UI] Check repeat days or stored one-time date.
+  03.01.04 [UI] Choose the nearest future valid clock time.
+  03.01.05 [DEMO] No AlarmManager call is made by the V10.6 HTML.
+  03.01.06 [NATIVE] Use platform-supported exact alarm APIs and appropriate
+             permissions for the actual Android application.
+  03.01.07 [NATIVE] Store absolute next occurrence, request identity, timezone.
+  03.01.08 [NATIVE] Verify scheduling outcome and record exceptions.
+  03.01.09 [NATIVE] Reconcile saved schedule with OS schedule after boot or
+             system changes when possible.
+  03.01.10 [NATIVE] Make alarm IDs distinct and avoid PendingIntent collisions.
+
+03.02. SAME-TIME CONFLICT RESOLUTION
+  03.02.01 [UI] Newly enabled alarm takes priority at identical time.
+  03.02.02 [UI] Previous enabled alarm is switched OFF, kept as visible card.
+  03.02.03 [UI] Append OVERRIDDEN_BY entry with winner ID.
+  03.02.04 [UI] Increment overridden alarm version.
+  03.02.05 [UI] Show a toast to explain the override.
+  03.02.06 [REQUIRED] Apply conflict logic on Add, Edit and toggle ON.
+  03.02.07 [OPEN] Current prototype compares only hour/minute, not overlapping
+             repeat weekdays. This is the established simple override rule.
+  03.02.08 [NATIVE] Cancel old schedule, register winner, record both outcomes.
+
+03.03. ALARM SESSION START
+  03.03.01 [REQUIRED] Read saved alarm configuration at trigger time.
+  03.03.02 [REQUIRED] Validate master switch and enabled alarm state.
+  03.03.03 [REQUIRED] Resolve folder and saved file.
+  03.03.04 [REQUIRED] If folder shuffle, pick and record selected track.
+  03.03.05 [REQUIRED] Choose Now Playing or Parts service appropriately.
+  03.03.06 [REQUIRED] Apply starting volume.
+  03.03.07 [REQUIRED] Apply Repeat Track only in normal mode.
+  03.03.08 [REQUIRED] Apply Part Duration, repetitions, speed and Start From
+             only in Parts mode.
+  03.03.09 [REQUIRED] Apply Stop After when ON.
+  03.03.10 [REQUIRED] New scheduled alarm overrides current scheduled session.
+  03.03.11 [REQUIRED] Do not let a manual mode switch rewrite saved alarms.
+  03.03.12 [NATIVE] Record receipt before any early-return/rejection condition.
+
+03.04. DEMO ALARM TEST
+  03.04.01 [UI] Test is available on each alarm card.
+  03.04.02 [UI] Reject test for master OFF or alarm OFF.
+  03.04.03 [UI] Reject when folder contains no recordings.
+  03.04.04 [UI] Choose designated track or folder track.
+  03.04.05 [UI] Stop both active browser player sessions before switching.
+  03.04.06 [UI] Apply alarm's saved options to player preview.
+  03.04.07 [UI] Open relevant Player screen.
+  03.04.08 [UI] Add occurrence marked BROWSER TEST / simulation.
+  03.04.09 [UI] Store a snapshot of configuration in test record.
+  03.04.10 [UI] Store selected track and previous shuffle ID when known.
+  03.04.11 [UI] Log test requested and UI prepared.
+  03.04.12 [UI] Only mark browser playback started after media play() resolves.
+  03.04.13 [DEMO] No real Android receiver or native alarm is exercised.
+
+03.05. LONG-IDLE AND RECOVERY [NATIVE]
+  03.05.01 Alarm fires when app UI is foreground.
+  03.05.02 Alarm fires when phone is locked.
+  03.05.03 Alarm fires after app is swiped from Recents, where OS permits.
+  03.05.04 Alarm reliability tested after several hours of idle.
+  03.05.05 Alarm reliability tested overnight.
+  03.05.06 Alarm restores after device reboot and first unlock.
+  03.05.07 Handle Doze, standby buckets, OEM background restrictions.
+  03.05.08 Handle exact-alarm permission revoked after scheduling.
+  03.05.09 Handle notifications disabled and foreground-service restrictions.
+  03.05.10 Handle media folder permission lost or file removed.
+  03.05.11 Handle simultaneous/near-simultaneous scheduled alarms.
+  03.05.12 If a backup trigger exists, de-duplicate by occurrence/session ID.
+  03.05.13 Backup must not replay an alarm that already audibly started.
+  03.05.14 Persist event evidence BEFORE auto-rescheduling on app reopen.
+  03.05.15 Avoid labelling OS restrictions as proven root cause without logs.
+
+==========================================================================
+04. PLAYER > NOW PLAYING
+==========================================================================
+04.01. NOW PLAYING DISPLAY
+  04.01.01 [UI] Album/artwork block with Socrates fallback graphic.
+  04.01.02 [UI] Full filename as title.
+  04.01.03 [UI] Long name scrolls/animates horizontally rather than truncates.
+  04.01.04 [UI] Folder/source name beneath title.
+  04.01.05 [UI] Playback-state text: Playing, Paused, Starting, Demo preview.
+  04.01.06 [UI] Favourite heart button below title.
+  04.01.07 [UI] Info button below title.
+  04.01.08 [UI] Parts shortcut beside metadata controls.
+  04.01.09 [UI] Position progress bar and elapsed time.
+  04.01.10 [UI] Total track duration.
+  04.01.11 [UI] Empty track state: choose a recording.
+
+04.02. NOW PLAYING TRANSPORT
+  04.02.01 [UI] Previous shuffled recording button.
+  04.02.02 [UI] Large Play/Pause button.
+  04.02.03 [UI] Next shuffled recording button.
+  04.02.04 [UI] Shuffle-now action.
+  04.02.05 [UI] Repeat-current-recording toggle.
+  04.02.06 [UI] Active Shuffle/Repeat controls show visual selected state.
+  04.02.07 [UI] When Now Previous/Next used, start the chosen recording.
+  04.02.08 [UI] Previous steps backward through shuffle navigation history.
+  04.02.09 [UI] Next may step forward through existing navigation trail.
+  04.02.10 [UI] Otherwise choose a new shuffled track from same folder.
+  04.02.11 [UI] Avoid current recording and recent shuffle-trail entries
+             when other choices exist.
+  04.02.12 [UI] One-recording folder shows no-alternative notice.
+  04.02.13 [UI] Play/Pause updates playback state and progress.
+  04.02.14 [UI] Repeat ON restarts same recording after reaching end.
+  04.02.15 [UI] Repeat OFF follows available queue-completion logic.
+  04.02.16 [UI] Shuffle-now changes track immediately.
+  04.02.17 [REQUIRED] Playback must persist while browsing other app tabs.
+  04.02.18 [REQUIRED] New scheduled alarm overrides older scheduled playback.
+  04.02.19 [OPEN] Folder “Play” starts ordered playback, while manual
+             Previous/Next always shuffles. Keep as specified or revisit.
+
+04.03. MUSIC VOLUME — COMPACT REUSABLE COMPONENT
+  04.03.01 [UI] Left label “Music volume”.
+  04.03.02 [UI] Helper text “1 Min · 16 Max”.
+  04.03.03 [UI] Minus button decreases volume one step.
+  04.03.04 [UI] Center display n / 16.
+  04.03.05 [UI] Plus button increases volume one step.
+  04.03.06 [UI] Shared styling also used inside Parts Player.
+  04.03.07 [UI] Not shown in Parts Listening Insights, Folders or Recents.
+  04.03.08 [UI] Prototype maps step n to audio.volume = n/16.
+  04.03.09 [OPEN] Prototype internal min is 0, but displayed min is 1.
+  04.03.10 [NATIVE] Set actual media stream volume within device constraints.
+  04.03.11 [NATIVE] Keep alarm starting volume separate from manual changes.
+
+04.04. NOW PLAYING > YOUR QUEUE
+  04.04.01 [UI] “Your queue” header.
+  04.04.02 [UI] Count of all tracks in current track's folder.
+  04.04.03 [UI] Shuffle button in queue header.
+  04.04.04 [UI] Search tracks in folder input.
+  04.04.05 [UI] Search uses filename matching, case-insensitive.
+  04.04.06 [UI] Each result shows play icon/action.
+  04.04.07 [UI] Each result shows complete filename as selectable text.
+  04.04.08 [UI] Each result shows duration.
+  04.04.09 [UI] Each result shows Info icon.
+  04.04.10 [UI] Current track has highlighted row.
+  04.04.11 [UI] Tap row filename or Play selects and starts that track.
+  04.04.12 [UI] Show initial 70 matching queue entries.
+  04.04.13 [UI] “Show more” appends 70 entries per tap.
+  04.04.14 [UI] Show visible/total count in queue footer.
+  04.04.15 [UI] Empty-folder text guides user to import/select audio.
+  04.04.16 [UI] No-result state for search with zero matches.
+  04.04.17 [REQUIRED] Queue must reflect folder of CURRENT recording, not a
+             stale earlier folder.
+  04.04.18 [REQUIRED] Handle 1,000+ files without blocking UI.
+
+04.05. AUDIO SOURCE AND MANUAL PLAYBACK
+  04.05.01 [UI] Browser has separate Now audio element.
+  04.05.02 [UI] Imported audio can actually play in the browser.
+  04.05.03 [UI] Seeded example track without imported file is simulation.
+  04.05.04 [UI] Distinguish “starting”, “playing”, “paused”, “error”, “simulated”.
+  04.05.05 [UI] Failure from HTMLAudioElement.play() is shown and logged.
+  04.05.06 [UI] Manual playback is recorded under Normal Listening Recents.
+  04.05.07 [UI] Track changes clear stale alarm-specific Now session flags.
+  04.05.08 [REQUIRED] Manual selection never modifies future saved alarms.
+  04.05.09 [NATIVE] Integrate Android media session and optional system player.
+
+==========================================================================
+05. PLAYER > PARTS > PARTS PLAYER
+==========================================================================
+05.01. TWO PARTS SUBTABS
+  05.01.01 [UI] Parts Player (default).
+  05.01.02 [UI] Listening Insights.
+  05.01.03 [UI] Switching tabs should preserve current Parts state.
+
+05.02. PARTS PLAYER TOP SECTION
+  05.02.01 [UI] Artwork/fallback visual.
+  05.02.02 [UI] Selected recording full filename, marquee on overflow.
+  05.02.03 [UI] Source folder name.
+  05.02.04 [UI] Current Part n / total parts.
+  05.02.05 [UI] Playback state indicator.
+  05.02.06 [UI] Favourite heart button below title.
+  05.02.07 [UI] Info button below title.
+  05.02.08 [UI] Recording progress bar.
+  05.02.09 [UI] Current timestamp and total duration.
+  05.02.10 [UI] Previous Part button.
+  05.02.11 [UI] Large Play/Pause button.
+  05.02.12 [UI] Next Part button.
+  05.02.13 [UI] Helper shows repetition x/y, speed, and part-navigation rule.
+  05.02.14 [UI] Same compact Music Volume component as Now Playing.
+
+05.03. PARTS PREVIOUS / NEXT (NOT TRACK NAVIGATION)
+  05.03.01 [UI] Previous moves to immediately preceding part of same track.
+  05.03.02 [UI] Next moves to immediately following part of same track.
+  05.03.03 [UI] Playback jumps to target part's start timestamp.
+  05.03.04 [UI] Part navigation resets repeat counter to first play.
+  05.03.05 [UI] Current part number updates.
+  05.03.06 [UI] Manual part selection is updated.
+  05.03.07 [UI] First-part boundary shows “Already at the first part”.
+  05.03.08 [UI] Last-part boundary shows “Already at the last part”.
+  05.03.09 [UI] Previous/Next never changes track ID.
+  05.03.10 [UI] Keeps current repetition setting, speed and session timer.
+  05.03.11 [REQUIRED] Do not accidentally skip directly to next recording.
+
+05.04. PART LIST PANEL (BEFORE SETTINGS)
+  05.04.01 [UI] Header “Part list”.
+  05.04.02 [UI] Show total number of parts.
+  05.04.03 [UI] Shortcut “Last listening”.
+  05.04.04 [UI] Last listening shows Part number and exact position.
+  05.04.05 [UI] Disable Last listening when no saved position.
+  05.04.06 [UI] Last listening Play resumes saved position/repetition.
+  05.04.07 [UI] Shortcut “Manually selected”.
+  05.04.08 [UI] Manually selected displays saved part and start timestamp.
+  05.04.09 [UI] Manually selected Play jumps to that part.
+  05.04.10 [UI] Search field “Find a part number…”.
+  05.04.11 [UI] Search filters visible part numbers.
+  05.04.12 [UI] Each Part row displays “Part N”.
+  05.04.13 [UI] Each row displays start – end timestamps.
+  05.04.14 [UI] Each row has an individual Play icon.
+  05.04.15 [UI] Tapping row text also plays selected part.
+  05.04.16 [UI] Current part row is highlighted.
+  05.04.17 [UI] A row can be marked Last listening.
+  05.04.18 [UI] A row can be marked Selected.
+  05.04.19 [UI] Each row has a Bookmark icon.
+  05.04.20 [UI] Saved bookmark icon has active appearance.
+  05.04.21 [UI] Empty part-search results show a message.
+  05.04.22 [UI] Prototype displays at most 1,500 Part rows.
+  05.04.23 [NATIVE] Virtualize/paginate beyond UI row cap.
+  05.04.24 [REQUIRED] Final part ends at original track duration.
+
+05.05. PARTS SETTINGS (BELOW PART LIST, ABOVE QUEUE)
+  05.05.01 [UI] Group order: Part Duration -> Play Each Part ->
+             After Repetitions -> Playback Speed -> Your Queue.
+  05.05.02 [UI] Part Duration: 15 seconds.
+  05.05.03 [UI] Part Duration: 30 seconds.
+  05.05.04 [UI] Part Duration: 45 seconds.
+  05.05.05 [UI] Part Duration: 1 minute.
+  05.05.06 [UI] Part Duration: 2 minutes.
+  05.05.07 [UI] Part Duration: 3 minutes.
+  05.05.08 [UI] Highlight active duration chip.
+  05.05.09 [UI] Recompute current part based on unchanged exact position.
+  05.05.10 [UI] Reset repetition to first play on part-duration change.
+  05.05.11 [UI] “Play each part”: 1x, 2x, 5x, 10x.
+  05.05.12 [UI] Selected repeat chip stays highlighted.
+  05.05.13 [UI] “After repetitions”: Play Next Part.
+  05.05.14 [UI] “After repetitions”: Loop Entire Audio.
+  05.05.15 [UI] Selected after-repetitions option highlighted.
+  05.05.16 [UI] “Playback speed”: 0.75x, 1x, 1.25x, 1.5x, 2x.
+  05.05.17 [UI] Browser changes audio.playbackRate when speed changes.
+  05.05.18 [REQUIRED] All settings persist for current Parts session.
+  05.05.19 [REQUIRED] Alarm-specific settings remain separate from manual
+             settings; an edit must not rewrite previously saved alarm rules.
+
+05.06. AUTO-ADVANCE AND REPETITION ENGINE
+  05.06.01 [UI] Detect end boundary for current part.
+  05.06.02 [UI] If plays remaining, restart same part and increment rep.
+  05.06.03 [UI] After last repetition, advance one part.
+  05.06.04 [UI] After final part, Loop Entire Audio restarts Part 1 if set.
+  05.06.05 [UI] If mode is folder-shuffle session and end is reached, choose
+             another recording in that folder when available.
+  05.06.06 [UI] If no next recording, finish session and stop.
+  05.06.07 [UI] Log Part Repetition / Next Part / Loop / next shuffled file
+             when a tracked browser alarm preview is active.
+  05.06.08 [UI] Preserve auto-stop deadline when changing track in an alarm
+             Parts folder-shuffle preview.
+  05.06.09 [UI] Guard against duplicate boundary transitions.
+  05.06.10 [REQUIRED] Save timestamp and repetition on interruption.
+  05.06.11 [REQUIRED] A Stop After timer may interrupt in middle of part.
+  05.06.12 [REQUIRED] At completion, keep last saved position recoverable.
+
+05.07. PARTS > YOUR QUEUE
+  05.07.01 [UI] Queue belongs to selected track's own folder.
+  05.07.02 [UI] Show every track in that folder, not only a recent subset.
+  05.07.03 [UI] Display folder name badge and total track count.
+  05.07.04 [UI] Search all folder filenames.
+  05.07.05 [UI] Play icon + visible “Play” label on each row.
+  05.07.06 [UI] Tap Play loads selected recording into Parts Player.
+  05.07.07 [UI] Tap recording name also selects and plays it.
+  05.07.08 [UI] Show duration and Info action on each recording row.
+  05.07.09 [UI] Highlight selected recording.
+  05.07.10 [UI] After selection, navigate to top of Parts Player.
+  05.07.11 [UI] Queue search handles empty/missing results.
+  05.07.12 [UI] Prototype renders all matching Parts queue rows directly.
+  05.07.13 [NATIVE] Use recycling/virtualization for 1,000+ items.
+  05.07.14 [REQUIRED] Selecting another queue recording is an explicit file
+             change; Previous/Next transport remains part-only navigation.
+
+05.08. BOOKMARK PART
+  05.08.01 [UI] Add bookmark to selected part.
+  05.08.02 [UI] Bookmark stores recording ID, part number, part duration,
+             original timestamp, label and creation time.
+  05.08.03 [UI] Tapping saved bookmark toggles it OFF/removes it.
+  05.08.04 [UI] Saved bookmarked position is associated with original audio.
+  05.08.05 [REQUIRED] Bookmark timestamp survives future Part Duration changes.
+  05.08.06 [REQUIRED] Bookmark removal never deletes original recording.
+
+05.09. SESSION RESUME AND POSITION MODEL
+  05.09.01 [UI] Save exact second at pause/stop.
+  05.09.02 [UI] Save Part Duration, repetition, reason and timestamp.
+  05.09.03 [UI] Save latest manually selected part separately.
+  05.09.04 [UI] Last Listening shortcut restores last position.
+  05.09.05 [UI] Manually Selected shortcut restores chosen part.
+  05.09.06 [REQUIRED] Unrelated normal playback must not erase Parts resume.
+  05.09.07 [REQUIRED] Restarting phone/app should not erase stored resume data.
+  05.09.08 [REQUIRED] Handle stale file/URI gracefully.
+
+==========================================================================
+06. PLAYER > PARTS > LISTENING INSIGHTS
+==========================================================================
+06.01. LISTENING INSIGHTS VIEW
+  06.01.01 [UI] Has its own “Listening Insights” section heading.
+  06.01.02 [UI] No Music Volume UI here.
+  06.01.03 [UI] Today's recorded listening minutes.
+  06.01.04 [UI] Unique parts heard for current selected recording.
+  06.01.05 [UI] Recorded coverage percentage.
+  06.01.06 [UI] Total number of bookmarks.
+  06.01.07 [UI] Selected recording name and coverage progress bar.
+  06.01.08 [UI] Note: seeking forward does NOT count as heard.
+  06.01.09 [UI] Last 7 Days listening bar chart.
+  06.01.10 [UI] Weekday labels below bars.
+  06.01.11 [UI] “Export report” button for weekly listening.
+  06.01.12 [UI] Saved positions list by recording.
+  06.01.13 [UI] Show saved position and Part number.
+  06.01.14 [UI] “Open” action for saved position.
+  06.01.15 [UI] Explain browser-only analytics limitations.
+
+06.02. LISTENING ANALYTICS LOGIC
+  06.02.01 [UI] Count recorded real browser media playback only.
+  06.02.02 [UI] Keep demo-recording playback out of measured insights.
+  06.02.03 [UI] Accumulate listening segments by day, file, player, range.
+  06.02.04 [UI] Use listening elapsed time instead of mere seek position.
+  06.02.05 [UI] Sum repeated listening in total listening time.
+  06.02.06 [UI] Merge overlapping timestamp ranges for unique coverage.
+  06.02.07 [UI] Calculate unique part counts from covered original ranges.
+  06.02.08 [UI] Limit stored listening slices to avoid unlimited growth.
+  06.02.09 [UI] Export Day,Listening Minutes as a TXT report.
+  06.02.10 [REQUIRED] Report must distinguish alarm listening from manual
+             listening in production analytics.
+  06.02.11 [REQUIRED] Listening metrics do not prove learning/comprehension.
+
+==========================================================================
+07. PLAYER > FOLDERS
+==========================================================================
+07.01. FOLDER LIST SCREEN
+  07.01.01 [UI] Section title “Folders” inside view (not a large hero tagline).
+  07.01.02 [UI] Import Audio button.
+  07.01.03 [UI] Search Folders field.
+  07.01.04 [UI] Search matches folder names.
+  07.01.05 [UI] Display a colored folder icon/tile.
+  07.01.06 [UI] Display folder name.
+  07.01.07 [UI] Display audio-file count.
+  07.01.08 [UI] Display 3 actions: Parts, Shuffle, Play.
+  07.01.09 [UI] No View button in visible folder card.
+  07.01.10 [UI] No Music Volume UI in Folders.
+  07.01.11 [UI] Responsive button layout for narrow phone widths.
+  07.01.12 [UI] Empty search shows no-folders-found state.
+
+07.02. FOLDER > PARTS ACTION
+  07.02.01 [UI] Icon is scissors/Parts.
+  07.02.02 [UI] Select the first recording of that folder.
+  07.02.03 [UI] Open Player > Parts > Parts Player.
+  07.02.04 [UI] Reset current part to Part 1 and repetition to 1.
+  07.02.05 [UI] Start playback in Parts mode.
+  07.02.06 [UI] Clear stale Parts queue search.
+  07.02.07 [UI] Show toast naming folder/selected recording.
+  07.02.08 [UI] If folder empty, show error and do not navigate.
+
+07.03. FOLDER > SHUFFLE ACTION
+  07.03.01 [UI] Choose one random recording from folder.
+  07.03.02 [UI] Open Now Playing and start playback.
+  07.03.03 [UI] Enable current Now Playing shuffle session.
+  07.03.04 [UI] Clear current normal Repeat toggle.
+  07.03.05 [UI] If folder empty, do not start playback.
+  07.03.06 [REQUIRED] Smart daily shuffle for ALARMS is a separate rule from
+             manual Shuffle button.
+
+07.04. FOLDER > PLAY ACTION
+  07.04.01 [UI] Select first recording in folder order.
+  07.04.02 [UI] Open Now Playing and start playback.
+  07.04.03 [UI] Start with shuffle OFF and repeat OFF.
+  07.04.04 [UI] If folder empty, show clear error.
+  07.04.05 [OPEN] Next transport in Now Playing shuffles, despite ordered
+             automatic folder playback. Confirm final intended policy.
+
+07.05. IMPORT AUDIO
+  07.05.01 [UI] Native browser file selector for multiple audio files.
+  07.05.02 [UI] Accepted extensions: mp3, m4a, wav, flac, aac, ogg.
+  07.05.03 [UI] Skip unsupported file formats.
+  07.05.04 [UI] Imported recordings go to “My Imported Audio” folder.
+  07.05.05 [UI] Track cards receive unique IDs.
+  07.05.06 [UI] Track durations loaded asynchronously from metadata.
+  07.05.07 [UI] Update track count after import.
+  07.05.08 [UI] Navigate to Folders after import.
+  07.05.09 [UI] Show count of imported files in toast.
+  07.05.10 [UI] No suitable files -> show supported-format message.
+  07.05.11 [DEMO] Local object URLs work only during browser session.
+  07.05.12 [DEMO] Re-import files after browser reload for actual audio.
+  07.05.13 [NATIVE] Android should use persisted SAF folder/file permission,
+             not rely on browser object URLs or reimport every launch.
+  07.05.14 [NATIVE] Scan large folders asynchronously and cache metadata.
+
+==========================================================================
+08. PLAYER > RECENTS
+==========================================================================
+08.01. RECENTS COMMON
+  08.01.01 [UI] Recents section.
+  08.01.02 [UI] Two segmented categories: Parts / Normal Listening Audios.
+  08.01.03 [UI] Keep separate recent-session lists by listening mode.
+  08.01.04 [UI] Search current Recents category.
+  08.01.05 [UI] Show session count for current category.
+  08.01.06 [UI] Show category-specific empty state.
+  08.01.07 [UI] No Music Volume UI here.
+  08.01.08 [UI] Recent-session storage currently keeps up to 80 entries.
+
+08.02. RECENTS > PARTS
+  08.02.01 [UI] Header “Recent Parts Sessions”.
+  08.02.02 [UI] Each session marked Parts.
+  08.02.03 [UI] Show last date/time.
+  08.02.04 [UI] Show recording filename.
+  08.02.05 [UI] Show source such as Manual listening or Parts alarm.
+  08.02.06 [UI] Show saved position.
+  08.02.07 [UI] Show saved Part Duration/divisions.
+  08.02.08 [UI] Resume button opens corresponding recording in Parts Player.
+  08.02.09 [UI] Restore the session's Part Duration when opening.
+  08.02.10 [UI] Info button opens full recording information.
+  08.02.11 [UI] Search includes recording title and session source.
+
+08.03. RECENTS > PARTS > SAVED PARTS BOOKMARKS
+  08.03.01 [UI] “Saved Parts Bookmarks” header and count.
+  08.03.02 [UI] Show bookmark label.
+  08.03.03 [UI] Show original recording name.
+  08.03.04 [UI] Show Part number and timestamp.
+  08.03.05 [UI] Show saved Part Duration/division.
+  08.03.06 [UI] Play bookmark: open source recording at saved position.
+  08.03.07 [UI] Rename bookmark: opens text field dialog.
+  08.03.08 [UI] Bookmark Info: full original filename, label, Part number,
+             saved division, start and end time.
+  08.03.09 [UI] Delete bookmark: confirmation required.
+  08.03.10 [UI] Cancel deletion leaves bookmark intact.
+  08.03.11 [UI] Renaming changes label, not timestamp or recording.
+  08.03.12 [UI] Deleting bookmark does not delete original audio.
+  08.03.13 [UI] Search can match bookmark label or recording filename.
+
+08.04. RECENTS > NORMAL LISTENING AUDIOS
+  08.04.01 [UI] Header “Recent Normal Listening”.
+  08.04.02 [UI] Each session marked Normal.
+  08.04.03 [UI] Show last date/time.
+  08.04.04 [UI] Show recording filename.
+  08.04.05 [UI] Show source (manual/Folder Shuffle/etc.).
+  08.04.06 [UI] Show saved position.
+  08.04.07 [UI] Resume opens Now Playing at the saved timestamp.
+  08.04.08 [UI] Info opens recording metadata.
+  08.04.09 [UI] Search title or session source.
+
+08.05. RECENTS > NORMAL > FAVOURITES
+  08.05.01 [UI] Favourites list header and saved count.
+  08.05.02 [UI] Show full or truncated recording filename.
+  08.05.03 [UI] Show duration.
+  08.05.04 [UI] Show folder name.
+  08.05.05 [UI] Show whether imported browser audio is currently available.
+  08.05.06 [UI] Play button opens Now Playing.
+  08.05.07 [UI] Split/Parts button opens Parts Player.
+  08.05.08 [UI] Heart button toggles Favourite OFF.
+  08.05.09 [UI] Info button opens Audio Details.
+  08.05.10 [UI] Search Favourites by filename.
+  08.05.11 [REQUIRED] Removing Favourite never deletes the recording.
+
+08.06. RECENT SESSION DATA RULES
+  08.06.01 [REQUIRED] Keep Parts and Normal playback position stores separate.
+  08.06.02 [REQUIRED] Log alarm-triggered versus manual source.
+  08.06.03 [REQUIRED] Keep last used file, time, mode and stop reason.
+  08.06.04 [REQUIRED] Updating one saved session must not update all others.
+  08.06.05 [REQUIRED] Handle deleted/moved files without crashing.
+
+==========================================================================
+09. HISTORY TAB — DAILY STATUS, FILTERS, OCCURRENCE DETAIL
+==========================================================================
+09.01. HISTORY TOP AREA
+  09.01.01 [UI] Compact “Daily alarm diagnostics” header (not hero tagline).
+  09.01.02 [UI] Range toggle 7 days / 30 days.
+  09.01.03 [UI] Label says times are 12-hour AM/PM.
+  09.01.04 [UI] Due / observed count.
+  09.01.05 [UI] Browser audio started count.
+  09.01.06 [UI] Unconfirmed count.
+  09.01.07 [UI] Examples / simulations count.
+  09.01.08 [UI] Confirmed-start rate badge.
+  09.01.09 [UI] Exclude sample and inferred scheduled occurrences from rate.
+  09.01.10 [UI] “Not measured” if no verified browser test outcomes.
+  09.01.11 [UI] Explain this is NOT Android alarm success rate.
+  09.01.12 [UI] One-tap Copy Complete Diagnostic Report.
+  09.01.13 [UI] Copy Parts-only report.
+  09.01.14 [UI] Copy Shuffle-only report.
+
+09.02. DAILY ALARM STATUS / CALENDAR
+  09.02.01 [UI] Seven-day selectable day grid in current dashboard.
+  09.02.02 [UI] Show weekday and numeric date.
+  09.02.03 [UI] Show played/total occurrence counter per day.
+  09.02.04 [UI] Visual distinction for success, issue, not due.
+  09.02.05 [UI] Tapping day shows its occurrence records.
+  09.02.06 [UI] Selected day gets active visual style.
+  09.02.07 [UI] Inform user that sample starts are illustrative only.
+  09.02.08 [REQUIRED] Production daily counts must derive from expected
+             occurrences and actual evidence, not solely logged successes.
+  09.02.09 [REQUIRED] Keep past day results even if alarm is edited/deleted.
+
+09.03. ALARM REPORTS FILTERS
+  09.03.01 [UI] Show selected date in Alarm Reports heading.
+  09.03.02 [UI] Show number of matching records.
+  09.03.03 [UI] Type: All Types.
+  09.03.04 [UI] Type: Play in Parts.
+  09.03.05 [UI] Type: Shuffle Folder.
+  09.03.06 [UI] Type: Normal File.
+  09.03.07 [UI] Status: All.
+  09.03.08 [UI] Status: Started.
+  09.03.09 [UI] Status: Issues.
+  09.03.10 [UI] Search by alarm name.
+  09.03.11 [UI] Filter by selected alarm or All alarms.
+  09.03.12 [UI] Combine day, type, status, search and alarm dropdown.
+  09.03.13 [UI] No matches => change date/type guidance.
+  09.03.14 [REQUIRED] History should still be accessible for deleted alarms.
+
+09.04. OCCURRENCE SUMMARY CARD
+  09.04.01 [UI] Display alarm name.
+  09.04.02 [UI] Display expected time with AM/PM and date.
+  09.04.03 [UI] Display outcome pill.
+  09.04.04 [UI] Display type badge: Parts, Parts+Shuffle, Shuffle or Normal.
+  09.04.05 [UI] Mark browser tests clearly.
+  09.04.06 [UI] Show folder name.
+  09.04.07 [UI] Show selected recording or not selected/not logged.
+  09.04.08 [UI] For Parts: Part Duration, repetitions, Start From and after-rule.
+  09.04.09 [UI] For shuffled Parts: flag shuffle ON and prior track if known.
+  09.04.10 [UI] For Shuffle: shuffle state and previously chosen recording.
+  09.04.11 [UI] Show Stop After ON + duration or OFF or Unknown.
+  09.04.12 [UI] Show Repeat Track ON/OFF/Unknown.
+  09.04.13 [UI] Show result summary or “No result recorded”.
+  09.04.14 [UI] Full timeline button expands/collapses details.
+  09.04.15 [UI] Copy button copies this individual occurrence.
+
+09.05. FULL TIMELINE (EXPANDED OCCURRENCE)
+  09.05.01 [UI] Created timestamp with date and AM/PM.
+  09.05.02 [UI] Last modified timestamp and configuration version.
+  09.05.03 [UI] Expected scheduled time with AM/PM.
+  09.05.04 [UI] Locked Starting Volume n/16, if recorded.
+  09.05.05 [UI] Explain whether snapshot is inferred/current/saved/sample.
+  09.05.06 [UI] Chronological event rows.
+  09.05.07 [UI] Each row displays 12-hour timestamp (seconds if available).
+  09.05.08 [UI] Event title (schedule update, receiver, service, playback...).
+  09.05.09 [UI] Status style success/warning/error.
+  09.05.10 [UI] Event description/details.
+  09.05.11 [UI] Diagnostic reason or uncertainty statement.
+  09.05.12 [UI] User feedback: heard audio Yes / No / Uncertain.
+  09.05.13 [UI] Feedback changes report record separately from technical state.
+  09.05.14 [REQUIRED] Never silently turn “user heard yes” into proof of
+             Android scheduler stage or vice versa.
+
+09.06. OCCURRENCE STATUS DEFINITIONS
+  09.06.01 [UI] “Playback started” = browser audio play() confirmation.
+  09.06.02 [UI] “Sample start” = seeded demonstration, not real playback.
+  09.06.03 [UI] “Simulation only” = UI preview without verified media file.
+  09.06.04 [UI] “Failed” = observed browser playback error.
+  09.06.05 [UI] “Unconfirmed” = expected/known without successful evidence.
+  09.06.06 [UI] “Skipped” = intentionally disabled or skipped.
+  09.06.07 [UI] “Not due” = future scheduled occurrence.
+  09.06.08 [REQUIRED] Native implementation should distinguish receiver
+             delivered, service started, audio prepared and music started.
+
+09.07. INFERRED EXPECTED OCCURRENCES
+  09.07.01 [UI] Generate expected ledger entries from CURRENT alarm schedules.
+  09.07.02 [UI] Don't generate entries for disabled alarms or master OFF.
+  09.07.03 [UI] Respect repeat weekdays.
+  09.07.04 [UI] Respect one-time date.
+  09.07.05 [UI] Ignore dates before alarm creation.
+  09.07.06 [UI] Avoid duplicate entries matching an existing record.
+  09.07.07 [UI] Mark inferred entries as source=inferred_from_current_schedule.
+  09.07.08 [UI] Note that past edit/disabled states cannot be proven.
+  09.07.09 [UI] If due but no evidence, mark Unconfirmed, not definitely Failed.
+  09.07.10 [REQUIRED] Native expected ledger should snapshot schedule at each
+             occurrence, not reconstruct history from current settings.
+
+09.08. RECOVERY GUIDE
+  09.08.01 [UI] “How to diagnose a missed alarm” help card.
+  09.08.02 [UI] Recovery Guide button opens help dialog.
+  09.08.03 [UI] If no trigger acknowledged: examine permission, background
+             restrictions, reboot restoration and force-stop conditions.
+  09.08.04 [UI] If service started but no audio: inspect service startup,
+             file permission and media preparation.
+  09.08.05 [UI] If music started but inaudible: inspect volume, output route,
+             headphones and audio focus.
+  09.08.06 [UI] If long-idle missed: compare scheduled/delivered timestamps,
+             device battery restrictions and OEM info.
+  09.08.07 [UI] If backup fired twice: examine occurrence deduplication IDs.
+  09.08.08 [REQUIRED] If exact OS reason unavailable, explicitly say UNKNOWN.
+
+==========================================================================
+10. HISTORY > REPORT COPYING AND DIAGNOSTIC EVENT TAXONOMY
+==========================================================================
+10.01. COPY COMPLETE DIAGNOSTIC REPORT
+  10.01.01 [UI] One tap copies all report sections together.
+  10.01.02 [UI] Includes report-generation date/time with AM/PM.
+  10.01.03 [UI] Includes prototype warning and platform user-agent.
+  10.01.04 [UI] Includes master switch state and enabled/total alarms.
+  10.01.05 [UI] Includes CURRENT alarm configuration snapshots.
+  10.01.06 [UI] Includes SCHEDULE CHANGE AUDIT.
+  10.01.07 [UI] Includes DELETED ALARM SNAPSHOTS.
+  10.01.08 [UI] Includes PLAY IN PARTS ALARMS.
+  10.01.09 [UI] Includes SHUFFLE FOLDER ALARMS.
+  10.01.10 [UI] Includes NORMAL FILE ALARMS.
+  10.01.11 [UI] Includes PARTS LISTENING SESSIONS.
+  10.01.12 [UI] Includes NORMAL LISTENING SESSIONS.
+  10.01.13 [UI] Includes SHUFFLE HISTORY.
+  10.01.14 [UI] Includes LAST SAVED POSITIONS.
+  10.01.15 [UI] Includes ACTUAL BROWSER AUDIO LISTENING slices.
+  10.01.16 [UI] Includes RECOVERY GUIDANCE.
+  10.01.17 [UI] Individual alarm report uses recent 30-day ledger.
+  10.01.18 [UI] Type-specific report uses recent 30-day ledger.
+  10.01.19 [UI] Individual occurrence copy preserves recorded timeline.
+  10.01.20 [UI] Copy button uses navigator.clipboard where permitted.
+  10.01.21 [UI] Fallback to hidden textarea copy.
+  10.01.22 [UI] If clipboard unavailable, offer selectable text + Select All.
+  10.01.23 [REQUIRED] Do not limit full diagnostic copy to the selected UI
+             day/filter when user asked for ALL records.
+  10.01.24 [NATIVE] Copy through Android ClipboardManager rather than relying
+             solely on browser clipboard permissions.
+
+10.02. PER-ALARM CONFIGURATION REPORT FIELDS
+  10.02.01 Alarm ID, name, created and updated time, version.
+  10.02.02 Scheduled time and repeat weekdays.
+  10.02.03 Enabled state; folder name and ID.
+  10.02.04 Chosen file name or folder shuffle state.
+  10.02.05 Smart Shuffle, Repeat Track and Parts state.
+  10.02.06 Part Duration, repetitions and After Repetitions setting.
+  10.02.07 Playback speed and Start From setting.
+  10.02.08 Stop After ON/OFF and duration.
+  10.02.09 Lock Starting Volume.
+
+10.03. PER-OCCURRENCE REPORT FIELDS
+  10.03.01 Occurrence ID, alarm ID, expected date/time, source.
+  10.03.02 Playback classification and result status.
+  10.03.03 Snapshot quality, create/edit timestamps and version.
+  10.03.04 Repeat schedule, folder name/ID and selected file.
+  10.03.05 Smart Shuffle and prior chosen file when known.
+  10.03.06 Parts duration, repetition count, start mode and speed.
+  10.03.07 Auto-stop, Repeat Track, configured volume.
+  10.03.08 Result summary.
+  10.03.09 User “heard audio” feedback.
+  10.03.10 Every recorded event with AM/PM timestamp and details.
+  10.03.11 Diagnostic reason and uncertainty.
+
+10.04. FULL NATIVE DIAGNOSTIC COVERAGE TO IMPLEMENT [NATIVE]
+  10.04.01 Alarm created, edited, enabled, disabled, overridden, deleted.
+  10.04.02 Master switch ON/OFF and reschedule request.
+  10.04.03 Exact schedule requested, accepted, rejected and actual due time.
+  10.04.04 PendingIntent/alarm identity and duplicate guard.
+  10.04.05 Android receiver arrival; late/early delta.
+  10.04.06 Receiver ignored: precise reason (deleted ID, disabled, etc.).
+  10.04.07 Foreground-service start requested, started, denied or timed out.
+  10.04.08 Wake lock/acquisition result when used.
+  10.04.09 Media folder access checked, granted, lost, absent or moved.
+  10.04.10 Audio file resolved, URI opened, decoder prepared or failed.
+  10.04.11 Playback started confirmation and actual start latency.
+  10.04.12 Audio focus requested/granted/denied/lost.
+  10.04.13 Output routing, media-volume state when permitted.
+  10.04.14 Shuffle chosen recording and previous day's choice.
+  10.04.15 Parts selected file, part number, begin/end timestamps.
+  10.04.16 Parts current repeat and configured total repeats.
+  10.04.17 Parts transition, manual skip and previous/next actions.
+  10.04.18 Playback speed configured/applied.
+  10.04.19 Auto-stop armed, deadline, fired, cancelled and stop outcome.
+  10.04.20 Manual stop, pause, foreground/session replacement.
+  10.04.21 Last exact timestamp, part/repetition saved.
+  10.04.22 App rebooted/reopened, Android boot received where available.
+  10.04.23 Daily expected versus delivered/started/failed/unconfirmed.
+  10.04.24 Real device manufacturer, model and Android version.
+  10.04.25 Battery/permission state captured only where API allows.
+  10.04.26 Exceptions, error codes and permission denial details.
+  10.04.27 Note that absence of receiver log does not prove OS root cause.
+  10.04.28 Export/share a useful report from the phone without PC.
+
+10.05. PRODUCTION RETENTION / PRIVACY [REQUIRED]
+  10.05.01 Keep a configurable history retention policy.
+  10.05.02 Bound log size to avoid runaway storage use.
+  10.05.03 Do not silently delete recent failure evidence.
+  10.05.04 Preserve copies of edited/deleted alarm configurations.
+  10.05.05 Report content should not include private file contents.
+  10.05.06 User chooses when to copy/share report; no automatic upload.
+  10.05.07 Record provenance: Android-native, browser test, or sample.
+
+==========================================================================
+11. GLOBAL TOP SEARCH — FOUR ACTIONS PER AUDIO RESULT
+==========================================================================
+11.01. SEARCH DIALOG ENTRY
+  11.01.01 [UI] Top-header Search icon accessible everywhere.
+  11.01.02 [UI] Dialog title “Search Socrates”.
+  11.01.03 [UI] Search text input with auto-focus on opening.
+  11.01.04 [UI] Placeholder asks for audio names or folders.
+  11.01.05 [UI] Search by filename.
+  11.01.06 [UI] Search also matches folder names.
+  11.01.07 [UI] Show matching-recordings count.
+  11.01.08 [UI] Initially render 30 results.
+  11.01.09 [UI] Show More appends 30 additional results.
+  11.01.10 [UI] Clear no-match message.
+  11.01.11 [UI] Search results show filename, duration, folder.
+  11.01.12 [UI] Show browser-audio-ready or demo-metadata distinction.
+
+11.02. RESULT ACTION: PLAY
+  11.02.01 [UI] Play icon and “Play” label for each result.
+  11.02.02 [UI] Select that recording.
+  11.02.03 [UI] Close Search.
+  11.02.04 [UI] Open Player > Now Playing.
+  11.02.05 [UI] Start selected recording.
+
+11.03. RESULT ACTION: SPLIT
+  11.03.01 [UI] Scissors icon and “Split” label.
+  11.03.02 [UI] Select that recording for Parts.
+  11.03.03 [UI] Close Search.
+  11.03.04 [UI] Open Player > Parts > Parts Player.
+  11.03.05 [UI] Start Parts playback.
+
+11.04. RESULT ACTION: FAVOURITE
+  11.04.01 [UI] Heart icon and Favourite label.
+  11.04.02 [UI] Toggle favourite ON/OFF.
+  11.04.03 [UI] Show Saved state when selected.
+  11.04.04 [UI] Keep Search open and preserve query.
+  11.04.05 [UI] Update icon, ARIA pressed state and label immediately.
+  11.04.06 [UI] Favourite becomes available in Recents > Normal > Favourites.
+  11.04.07 [UI] Toast confirms add/remove.
+
+11.05. RESULT ACTION: INFO
+  11.05.01 [UI] Info icon and label on each result.
+  11.05.02 [UI] Show full filename, not truncated.
+  11.05.03 [UI] Show total duration.
+  11.05.04 [UI] Show source folder.
+  11.05.05 [UI] Explain browser playback availability.
+  11.05.06 [UI] Back to Search retains prior search text.
+  11.05.07 [UI] Back to Search retains prior Show More count.
+  11.05.08 [UI] Close exits Info dialog.
+
+==========================================================================
+12. SETTINGS — HEADER-ACCESSIBLE VIEW
+==========================================================================
+12.01. NAVIGATION
+  12.01.01 [UI] Settings gear in top-right header beside Search.
+  12.01.02 [UI] Not included in bottom navigation.
+  12.01.03 [UI] Settings content uses cards consistent with rest of app.
+
+12.02. ALARM HEALTH
+  12.02.01 [UI] Exact Alarm Access row.
+  12.02.02 [UI] Notification Permission row.
+  12.02.03 [UI] Battery Optimization row.
+  12.02.04 [UI] Allowed / Not verified badges.
+  12.02.05 [UI] “App Permissions” help button.
+  12.02.06 [DEMO] Preview statuses are mock; HTML cannot read Android.
+  12.02.07 [NATIVE] Display actual supported Android permission states.
+  12.02.08 [NATIVE] Link to exact-alarm and battery system settings as allowed.
+  12.02.09 [NATIVE] Explain differences among Android/OEM versions.
+
+12.03. PLAYBACK DEFAULTS
+  12.03.01 [UI] Lock Starting Volume label.
+  12.03.02 [UI] Show default 13/16 (informational in current prototype).
+  12.03.03 [UI] Auto-stop After label.
+  12.03.04 [UI] Show default ON, 30 minutes (informational).
+  12.03.05 [REQUIRED] Per-alarm settings can override defaults.
+  12.03.06 [OPEN] Prototype Settings defaults are not editable controls.
+
+12.04. ABOUT US
+  12.04.01 [UI] Socrates V10 version label.
+  12.04.02 [UI] Description: offline-first alarm-driven listening/learning.
+  12.04.03 [UI] Preserve “Made with the grace of God.”
+  12.04.04 [REQUIRED] Real app should expose exact installed version/build.
+
+12.05. CONTACT US
+  12.05.01 [UI] Display contact email justinvarghesew7@gmail.com.
+  12.05.02 [UI] Copy button copies email.
+  12.05.03 [UI] Write Email opens mailto action with Socrates Feedback subject.
+  12.05.04 [REQUIRED] Failure to open email app should be explained clearly.
+
+12.06. PROTOTYPE RESET
+  12.06.01 [UI] “Preview data” section explains stored demo data.
+  12.06.02 [UI] “Reset demo data” button.
+  12.06.03 [UI] Confirm/Cancel reset dialog.
+  12.06.04 [UI] On confirmation, restore seeded alarms/positions/bookmarks.
+  12.06.05 [UI] Stop demo playback and cancel preview timers.
+  12.06.06 [REQUIRED] This reset action must NEVER appear as though it can
+             safely erase a production user's alarm history without warning.
+
+==========================================================================
+13. DIALOGS, PICKERS, AND SHARED INTERACTION DETAILS
+==========================================================================
+13.01. MODAL/POPUP FRAME
+  13.01.01 [UI] Header with title and X close.
+  13.01.02 [UI] Scrollable body.
+  13.01.03 [UI] Optional fixed footer buttons.
+  13.01.04 [UI] Modal has dialog role and aria-modal.
+  13.01.05 [UI] Click outside backdrop to close.
+  13.01.06 [UI] Escape key to close.
+  13.01.07 [UI] Preserve scroll position while updating same modal type.
+  13.01.08 [REQUIRED] Avoid accidental loss of long unsaved alarm edits.
+
+13.02. FILE PICKER DIALOG
+  13.02.01 [UI] Title Select Audio File.
+  13.02.02 [UI] Search filename field.
+  13.02.03 [UI] Candidate name + duration + Select button.
+  13.02.04 [UI] Restrict to editor's folder when used in alarm editor.
+  13.02.05 [UI] Back button returns to previous editor.
+  13.02.06 [UI] Use Folder Shuffle button clears single-file selection.
+  13.02.07 [UI] Empty state guides user to Player > Folders.
+
+13.03. TRACK INFO DIALOG
+  13.03.01 [UI] Audio Details heading.
+  13.03.02 [UI] Full original filename.
+  13.03.03 [UI] Duration.
+  13.03.04 [UI] Folder.
+  13.03.05 [UI] Browser media availability note.
+  13.03.06 [UI] Close button; Back to Search when opened from Search.
+
+13.04. BOOKMARK INFO / EDIT DIALOGS
+  13.04.01 [UI] Label, recording, part, saved division and boundaries.
+  13.04.02 [UI] Rename input max length 90 in prototype.
+  13.04.03 [UI] Save Label and Cancel.
+  13.04.04 [UI] Keep saved source timestamp when label edited.
+
+13.05. CONFIRMATION DIALOGS
+  13.05.01 [UI] Delete Alarm.
+  13.05.02 [UI] Delete Bookmark.
+  13.05.03 [UI] Reset Demo Data.
+  13.05.04 [UI] Confirm and Cancel options.
+  13.05.05 [UI] Meaningful warning copy.
+
+13.06. REPORT DIALOGS
+  13.06.01 [UI] Individual Alarm Report in scrollable monospace region.
+  13.06.02 [UI] Copy Report button.
+  13.06.03 [UI] Clipboard blocked fallback shows selectable textarea.
+  13.06.04 [UI] Select All button in clipboard fallback.
+
+13.07. ACCESSIBILITY AND FEEDBACK
+  13.07.01 [UI] Interactive icons have accessible labels where provided.
+  13.07.02 [UI] Keyboard focus-visible indicator.
+  13.07.03 [UI] Toast region uses assistive live-region role.
+  13.07.04 [UI] Active nav/selection styling.
+  13.07.05 [REQUIRED] Native Android labels/touch targets should be tested
+             for TalkBack and common display sizes.
+
+==========================================================================
+14. LOCAL STATE, DATA MODELS, AND LARGE LIBRARY SUPPORT
+==========================================================================
+14.01. PROTOTYPE PERSISTENCE
+  14.01.01 [UI] Browser localStorage stores model object.
+  14.01.02 [UI] Sample alarms/folders/tracks created on first load.
+  14.01.03 [UI] State persists across HTML refresh for many settings.
+  14.01.04 [DEMO] Imported file object URLs do NOT persist after reload.
+  14.01.05 [DEMO] Browser metadata may persist without playable file bytes.
+  14.01.06 [NATIVE] Replace with durable Android database/serialized store.
+
+14.02. CORE ALARM DATA OBJECT
+  14.02.01 Unique ID, name, 24-hour stored time, day list, enabled.
+  14.02.02 One-time date if applicable.
+  14.02.03 Folder ID, optional Track ID, Shuffle toggle.
+  14.02.04 Parts toggle, Part Duration, Repetition Count.
+  14.02.05 After Repetitions, Playback Speed, Start From.
+  14.02.06 Repeat Track for normal playback.
+  14.02.07 Stop After ON/OFF and duration.
+  14.02.08 Lock Starting Volume.
+  14.02.09 Created, Updated, configuration version.
+
+14.03. TRACK/FOLDER DATA OBJECTS
+  14.03.01 Folder ID, folder name, track count.
+  14.03.02 Track ID, parent folder ID, filename, duration.
+  14.03.03 [NATIVE] Stable identifier/URI, not only in-memory sequence index.
+  14.03.04 [NATIVE] Cache duration and metadata, recover if stale.
+  14.03.05 [NATIVE] Folders with >1,000 tracks must remain responsive.
+
+14.04. NORMAL PLAYER SESSION
+  14.04.01 Track ID, position, playing state, volume, repeat, shuffle.
+  14.04.02 Playback state (starting/playing/paused/error/simulated).
+  14.04.03 Session ID/active alarm occurrence, session-fixed flag.
+  14.04.04 Shuffle navigation trail and cursor in prototype.
+
+14.05. PARTS PLAYER SESSION
+  14.05.01 Track ID, exact position, playing state, volume.
+  14.05.02 Part Duration, repetition total, current repetition.
+  14.05.03 Current Part, After Repetitions setting, speed.
+  14.05.04 Manual selected part and last saved position.
+  14.05.05 Per-recording resume states and source information.
+  14.05.06 Folder Shuffle session flag when applicable.
+
+14.06. PLAYBACK SESSION / TIMER DATA
+  14.06.01 Active session unique ID, track and player type.
+  14.06.02 Alarm ID, occurrence ID, settings snapshot if triggered by alarm.
+  14.06.03 Auto-stop absolute deadline.
+  14.06.04 Dedicated auto-stop timer per player in browser prototype.
+  14.06.05 Timer checks owning session ID before stopping audio.
+  14.06.06 [NATIVE] Persist and restore timer intent where required.
+  14.06.07 [NATIVE] Avoid orphaned service/timer after process death.
+
+14.07. HISTORY DATA
+  14.07.01 Occurrence ID, alarm ID, expected day/time, source and status.
+  14.07.02 Configuration snapshot, selected track, folder name.
+  14.07.03 Timeline entries with event time/type/details.
+  14.07.04 User audible feedback, result and diagnostic reason.
+  14.07.05 Change audit (prototype capped at 300).
+  14.07.06 Deleted-alarm configuration archive.
+  14.07.07 Shuffle selection history by alarm and day.
+
+14.08. RECENTS / BOOKMARKS / INSIGHTS DATA
+  14.08.01 Separate Parts vs Normal recent session entries.
+  14.08.02 Recent session stores position, source, time and optional Part Duration.
+  14.08.03 Favourites are track IDs.
+  14.08.04 Bookmark stores track ID, label, original timestamp,
+             part number, saved division and creation time.
+  14.08.05 Listening slices store date, player, track, from/to and seconds.
+  14.08.06 Deduplicate coverage by merging overlapping time ranges.
+
+14.09. PERFORMANCE REQUIREMENTS [NATIVE]
+  14.09.01 Avoid huge JSON queues in Intent extras/Binder transactions.
+  14.09.02 Keep audio scanning and metadata loading off main thread.
+  14.09.03 Search should not block playback or alarm scheduling.
+  14.09.04 Incrementally load queue and very large Part list.
+  14.09.05 Background playback must not require open WebView.
+  14.09.06 Persist favourites/bookmarks reliably across app upgrades.
+  14.09.07 Handle storage almost full and corrupted metadata gracefully.
+
+==========================================================================
+15. REAL ANDROID APP INTEGRATION / DEVICE RELIABILITY
+==========================================================================
+15.01. REAL APP VERSUS UI PREVIEW
+  15.01.01 [DEMO] V10.6 HTML is NOT a working Android alarm scheduler.
+  15.01.02 [NATIVE] Bind alarm editor to native persistence and scheduling.
+  15.01.03 [NATIVE] Bind Now Playing to real audio engine.
+  15.01.04 [NATIVE] Bind Parts Player to actual segmented audio service.
+  15.01.05 [NATIVE] Bind Folders to persisted Android storage access.
+  15.01.06 [NATIVE] Bind History to real native events, not UI fabrication.
+  15.01.07 [NATIVE] Integrate media notification actions appropriately.
+
+15.02. CORE ANDROID COMPONENTS
+  15.02.01 MainActivity / UI bridge.
+  15.02.02 AlarmScheduler / OS AlarmManager.
+  15.02.03 AlarmReceiver / actual trigger entry.
+  15.02.04 Normal PlaybackService.
+  15.02.05 Parts playback service or unified native player state machine.
+  15.02.06 Media session/notification control integration.
+  15.02.07 Durable database/storage for schedule and diagnostics.
+  15.02.08 Boot/time-change/permission recovery flow.
+  15.02.09 Audio-folder URI and permission persistence.
+
+15.03. INSTALL / MIGRATION
+  15.03.01 [NATIVE] Use original package com.musicfolderalarm.app for the
+             in-place upgrade intended to preserve existing alarms.
+  15.03.02 [NATIVE] Keep signing key compatible with existing installation.
+  15.03.03 [NATIVE] Migrate old alarms to new fields without sample data.
+  15.03.04 [NATIVE] Migrate old music folder references and permissions.
+  15.03.05 [NATIVE] Preserve existing alarm enabled states.
+  15.03.06 [NATIVE] Preserve existing alarms when updating via adb install -r.
+  15.03.07 [NATIVE] Provide backup/export before schema migration.
+  15.03.08 [NATIVE] Do not uninstall/clear old app as a migration strategy.
+
+15.04. OS RELIABILITY AND FOREGROUND PLAYBACK
+  15.04.01 Exact alarms permission/API and target SDK compliance.
+  15.04.02 PendingIntent flags and receiver exported declarations correctly set.
+  15.04.03 Foreground-service startup policy handled for targeted Android SDK.
+  15.04.04 Wakeup/Doze behavior on Pixel, Samsung, Realme/Oppo, Xiaomi, Vivo.
+  15.04.05 Background media access and persistent folder URI permission.
+  15.04.06 App removed from Recents must not be confused with force-stop.
+  15.04.07 Force-stopped apps may require user intervention; report honestly.
+  15.04.08 Reboot scheduling and Direct Boot limitations examined.
+  15.04.09 Logging survives UI closure and process restart.
+  15.04.10 All success claims measured from actual playback, not UI state.
+
+15.05. PLAY STORE READINESS
+  15.05.01 Target SDK and exact-alarm Play eligibility must be verified against
+             current policy at release time.
+  15.05.02 Test release build signing and in-place update.
+  15.05.03 Test permission onboarding, battery guidance and failure states.
+  15.05.04 Run closed multi-device beta before public release.
+  15.05.05 Collect real opt-in diagnostic exports only with user consent.
+
+==========================================================================
+16. CROSS-FEATURE EDGE CASE AND ACCEPTANCE TEST CHECKLIST
+==========================================================================
+16.01. ALARMS
+  16.01.01 Create new repeating alarm and verify saved days/time.
+  16.01.02 Create one-time alarm in future and past-clock cases.
+  16.01.03 Edit time/date while alarm is enabled.
+  16.01.04 Disable and re-enable individual alarm.
+  16.01.05 Master OFF, master ON, confirm reschedule.
+  16.01.06 New same-time alarm overrides old card without deleting it.
+  16.01.07 Edit alarm to conflict with another.
+  16.01.08 Toggle older conflicting alarm ON, verify override rule.
+  16.01.09 Delete alarm, confirm future OS schedule gone but History remains.
+  16.01.10 Choose empty folder, deleted audio file or missing permission.
+  16.01.11 Repeat Track ON/OFF and Stop After ON/OFF combinations.
+  16.01.12 Two alarms close together: new one replaces current audio.
+  16.01.13 Reboot with next alarm pending.
+  16.01.14 Swipe app from Recents and test short/long idle.
+  16.01.15 Alarm after overnight lock, screen OFF and battery saving.
+  16.01.16 Alarm schedule changed while playback still running.
+
+16.02. NOW PLAYING
+  16.02.01 Shuffle Previous/Next with 1, 2, 3 and 1,000 tracks.
+  16.02.02 Previous history after pressing Next multiple times.
+  16.02.03 Move forward after returning backward in shuffle history.
+  16.02.04 Repeat ON at end of current recording.
+  16.02.05 Repeat OFF at end of folder/current recording.
+  16.02.06 Queue search then play file in same/different folder.
+  16.02.07 Show More for large queue.
+  16.02.08 Long filename marquee and Favourite/Info positioning.
+  16.02.09 Volume minimum/maximum and device media route.
+  16.02.10 Playback interrupted by scheduled Parts alarm.
+
+16.03. PARTS PLAYER
+  16.03.01 All six Part Duration selections.
+  16.03.02 Repeat 1x, 2x, 5x, 10x; confirm total plays.
+  16.03.03 Previous/Next across first/last part boundaries.
+  16.03.04 Select Part directly from list.
+  16.03.05 Last Listening resumes exact second/repetition.
+  16.03.06 Manually Selected jumps to latest tapped part.
+  16.03.07 Change duration mid-session, preserve source timestamp.
+  16.03.08 Change playback speed mid-session.
+  16.03.09 Loop Entire Audio only after final part and repetitions.
+  16.03.10 Stop After expires mid-part; resume remains correct.
+  16.03.11 Part list search, play and bookmark actions.
+  16.03.12 Parts queue contains every track from current folder.
+  16.03.13 Select file from queue, return to Parts Player, start.
+  16.03.14 Parts folder-shuffle finishes parts before new file chosen.
+  16.03.15 Multiple files and thousands of Parts; scroll stays smooth.
+
+16.04. FOLDERS AND RECENTS
+  16.04.01 Folder Parts opens first file in Parts Player.
+  16.04.02 Folder Shuffle opens Now Playing.
+  16.04.03 Folder Play opens ordered first recording.
+  16.04.04 Empty folder gracefully rejected.
+  16.04.05 Imported file format, duration, and repeated import tested.
+  16.04.06 Parts Recent Resume restores division/position.
+  16.04.07 Normal Recent Resume restores normal position.
+  16.04.08 Bookmark Rename/Delete and Info correct.
+  16.04.09 Favourite Play/Split/Remove/Info correct.
+  16.04.10 Folders/Recents/Insights contain no volume widget.
+
+16.05. HISTORY AND SEARCH
+  16.05.01 All History clock timestamps use 12-hour AM/PM.
+  16.05.02 Copied report timestamps use 12-hour AM/PM.
+  16.05.03 Playback durations remain duration format, not clock times.
+  16.05.04 Parts and Shuffle reports contain relevant cases.
+  16.05.05 Full report includes all alarm types, despite active UI filters.
+  16.05.06 Every expected alarm counted even without successful trigger log.
+  16.05.07 Sample/test starts excluded from real success metrics.
+  16.05.08 Audible-feedback Yes/No/Unknown separate from actual start proof.
+  16.05.09 Search Play opens Now, Split opens Parts.
+  16.05.10 Search Favourite toggles inline without losing query.
+  16.05.11 Search Info returns to same query and result page.
+  16.05.12 Empty search/no results and Show More tested.
+  16.05.13 Clipboard fail fallback displays copyable text.
+
+==========================================================================
+17. IMPORTANT OPEN ISSUES, DISCREPANCIES AND STATUS NOTES
+==========================================================================
+17.01 [OPEN] V10.6 alarm editor has 1/2/3/4-minute Part Duration choices;
+             Parts Player has 15/30/45 sec and 1/2/3 min. Standardize them.
+17.02 [OPEN] Compact Music Volume says 1–16, but browser setVolume() permits
+             0–16. Choose whether 0 means mute and align widget/logic.
+17.03 [OPEN] Earlier specification requested replacing Alarm Enabled in Edit
+             with Delete Alarm. V10.6 editor shows Alarm Enabled AND Delete.
+17.04 [OPEN] “Folder Play” starts in order, while manual Now Previous/Next
+             shuffles. Define final next/previous behavior.
+17.05 [DEMO] Source includes different internal prototype version strings
+             (for example 10.1/10.2) even though filename is V10.6.
+17.06 [DEMO] Some sample History rows depict Android events but are explicitly
+             seeded examples and are NOT proof of device execution.
+17.07 [DEMO] History's expected ledger derived from the CURRENT schedule
+             cannot fully reconstruct past enable/edit periods.
+17.08 [DEMO] HTML imported audio URLs disappear after browser reload.
+17.09 [DEMO] The default demo data and HTML localStorage are not the existing
+             installed Android app's saved alarms.
+17.10 [NATIVE] Long-idle Realme alarm failures remain an outstanding test
+             problem and cannot be solved by visual UI updates alone.
+17.11 [NATIVE] Real Parts service, alarm receiver, and diagnostics must be
+             validated together on physical Android devices.
+17.12 [NATIVE] Logging must never assert audible music solely from schedule
+             success or UI state. Require media engine evidence and feedback.
+17.13 [REQUIRED] Version 10.6 is a requirements/UI baseline, NOT evidence that
+             every feature has been implemented in a production APK.
+
+==========================================================================
+18. PROTOTYPE ACTION/CONTROL COVERAGE INDEX
+==========================================================================
+The following action names exist in the reviewed browser UI and/or its action
+handler. Included to help developers cross-check even minor controls.
+
+MAIN NAVIGATION / TOP BAR
+  nav, open-settings, open-search, search-more, search-back,
+  player-tab, parts-tab, recent-tab.
+
+ALARMS
+  alarm-new, alarm-edit, alarm-toggle, master, alarm-preview,
+  alarm-report, alarm-save.
+
+ALARM EDITOR / FILE PICKER
+  editor-day, editor-pick-file, editor-clear-file, editor-toggle,
+  editor-option, picker-back, picker-none, pick-track, close-modal.
+
+NOW PLAYING
+  now-toggle, now-next, now-previous, now-repeat, now-shuffle,
+  send-to-parts, favorite, track-info, vol-down, vol-up.
+
+PARTS PLAYER
+  parts-toggle, parts-next, parts-previous, part-duration,
+  parts-reps, parts-after, parts-speed, choose-part, bookmark-part,
+  parts-resume, parts-manual, parts-repeat-info, open-progress.
+
+QUEUES
+  queue-track, queue-more, choose-now, choose-parts.
+
+FOLDERS
+  import-files, folder-parts, folder-shuffle, folder-play,
+  folder-open, folder-to-alarm.
+
+TRACK AND BOOKMARK ACTIONS
+  track-play, track-parts, bookmark-open, bookmark-info,
+  bookmark-edit, bookmark-save-name, bookmark-delete.
+
+HISTORY
+  days-toggle, history-day, history-kind, history-filter,
+  history-expand, copy-full-report, copy-type-report,
+  copy-occurrence, copy-alarm, heard-feedback,
+  recovery-guide, new-test-event.
+
+SETTINGS / GENERAL
+  export-week, reset-data, confirm-yes, permission-guide,
+  copy-email, mail, select-report, recent-open-parts,
+  recent-open-normal.
+
+UI INPUT EVENTS
+  alarmSearch, folderSearch, recentSearch, historySearch,
+  pickerSearch, globalSearch, nowQueueSearch, partsQueueSearch,
+  partSearch, historyAlarm, audioImport, bookmarkLabel,
+  editor fields, volume stepper.
+
+==========================================================================
+END OF SOCRATES V10.6 FEATURE / DEEP REQUIREMENTS SPECIFICATION
+==========================================================================
+Source basis: Socrates-V10.6-Interactive-UI.html reviewed this turn,
+plus the user-approved requirements discussed in the Socrates workflow.
+Prototype-only and native-implementation items are intentionally distinguished.

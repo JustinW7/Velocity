@@ -1,0 +1,12 @@
+Velocity v4.25 — Changes since v4.19
+- Integrate Concept Atlas study features into Library > Question Types; retain Video and Concepts.
+- Rename Dashboard navigation to Plan; retain internal Dashboard and Calendar.
+- Merge Todo and Study Plan; routines automatically included, date ranges, top Copy button.
+- Add Time Left Today Copy; Error Log card below Syllabus Progress, then Daily Study Statistics.
+- Section filters above Chapters, Study, Progress, Saved types.
+- Separate Data presentation, Hidden trap and Common asks practice prompts requesting five questions and separate step-by-step solutions.
+- Improve Add/Edit Question Type popup styling.
+- Daily Practice and Mock copy reports: candidate name only, section progress, marks/max and percentage, overall progress, prior-day comparisons; weekly comparison with previous seven days.
+- Recall report time with AM/PM.
+- Preserve existing 10-second alert, native backup bridge, application ID and data origin.
+Validation: inline JavaScript syntax checked with Node; ZIP integrity checked. No Android build or device testing. These are requested features inherited from v4.25 HTML, not a complete functional audit.

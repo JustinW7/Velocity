@@ -1,14 +1,12 @@
-# Velocity 1.1
-Android WebView project, same application ID com.velocity.study.
+# Velocity 4.28
+Android WebView source based on v4.25 native project and v4.28 HTML. Native vibration remains 10 seconds. See REQUESTED_CHANGES_v4.28.txt for latest requirements. Version code 59; application ID com.velocity.study unchanged.
 
-## Linux Mint build
-Extract ZIP, enter Velocity, set local.properties to your SDK location, then run `gradle assembleDebug`. Requires JDK 17, Gradle 8.9 and Android SDK 35. APK: app/build/outputs/apk/debug/app-debug.apk. No wrapper included.
+Build with JDK 17, Gradle 8.9, Android SDK 35. No Gradle wrapper included.
 
-## Changes
-Dashboard tracks elapsed playback time; 53 CAT topics; full titles; saved default speed; native landscape top button and portrait return control; launcher icon. Existing local storage key and asset origin retained. Existing app data should survive an update signed with the same key. Fresh installations have no sample video.
+```bash
+echo "sdk.dir=$HOME/Android/Sdk" > local.properties
+gradle clean assembleDebug
+```
+APK: app/build/outputs/apk/debug/app-debug.apk
 
-## Test on device
-Check YouTube title import, embedded playback, supported rates, top landscape button, portrait return and Android back, completion ticks, dashboard timing and persistence. YouTube's own fullscreen button is controlled by YouTube; native custom fullscreen is kept in portrait, and a separate portrait control returns to normal layout.
-
-## Limitations
-Android SDK/Gradle unavailable in creation environment: no compilation, APK or device testing. YouTube playback, speed and title lookup depend on network and video permissions. No offline YouTube downloads or background playback.
+Install over the existing app using the same signing key; do not uninstall if preserving data. Export a backup first if possible. Native JSON backup export uses Android document picker; import uses existing file chooser. Native vibration permission added. Foreground WebView timer alerts are not guaranteed when the app is backgrounded, screen locked or killed. Music volume depends on device settings. JavaScript syntax and archive checks only; Android compilation/device tests not performed here. Existing CAT weightages are estimates. YouTube and Excel import may require internet. Ads blocked not tracked.

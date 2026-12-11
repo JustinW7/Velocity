@@ -1,0 +1,1 @@
+Replace native JavaScript prompt for editing calendar todos and study topics with in-app dark dialog. Preserve date, completion and other record fields.

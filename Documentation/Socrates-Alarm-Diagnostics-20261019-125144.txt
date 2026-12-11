@@ -1,0 +1,199 @@
+===== SOCRATES ALARM DIAGNOSTICS =====
+2026-10-19T12:51:44+05:30
+===== PHONE =====
+realme
+RMX3581
+11
+===== INSTALLED PACKAGE / STOPPED STATE =====
+      android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED:
+          Action: "android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"
+          Action: "android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"
+          Action: "android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"
+          Action: "android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"
+          Action: "android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"
+    versionCode=16 minSdk=26 targetSdk=35
+    versionName=9.6.3
+      android.permission.POST_NOTIFICATIONS
+      android.permission.SCHEDULE_EXACT_ALARM
+      android.permission.USE_EXACT_ALARM
+    User 0: ceDataInode=294756 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+===== ALARM PERMISSION =====
+Error: Unknown operation string: SCHEDULE_EXACT_ALARM
+===== SCHEDULED ALARM MANAGER ENTRIES =====
+      operation=PendingIntent{689ee90: PendingIntentRecord{329a733 com.raha.app.mymoney.free broadcastIntent}}
+Batch{fa3ed3 num=1 start=711850970 end=711850970 flgs=0x9}:
+    RTC #0: Alarm{3e33a10 type 1 when 1792454400000 android}
+      tag=*alarm*:GraphicsStatsService
+      type=1 expectedWhenElapsed=+16h38m16s414ms expectedMaxWhenElapsed=+16h38m16s414ms whenElapsed=+16h38m16s414ms maxWhenElapsed=+16h38m16s414ms when=2026-10-20 05:30:00.000
+      window=0 repeatInterval=0 count=0 flags=0x9
+      operation=null
+      listener=android.app.AlarmManager$ListenerWrapper@dbf097
+Batch{bd0c909 num=1 start=717250970 end=717250970 flgs=0x3}:
+    RTC_WAKEUP #0: Alarm{b1c870e type 0 when 1792459800000 com.musicfolderalarm.app}
+      tag=*walarm*:com.musicfolderalarm.app.FIRE
+      type=0 expectedWhenElapsed=+18h8m16s414ms expectedMaxWhenElapsed=+18h8m16s414ms whenElapsed=+18h8m16s414ms maxWhenElapsed=+18h8m16s414ms when=2026-10-20 07:00:00.000
+      window=0 repeatInterval=0 count=0 flags=0x3
+      Alarm clock:
+        triggerTime=2026-10-20 07:00:00.000
+        showIntent=PendingIntent{f1ff52f: PendingIntentRecord{ea9e73c com.musicfolderalarm.app startActivity}}
+      operation=PendingIntent{3792d55: PendingIntentRecord{b26636a com.musicfolderalarm.app broadcastIntent}}
+Batch{733ecc5 num=1 start=721549070 end=721549070 flgs=0x9}:
+    ELAPSED_WAKEUP #0: Alarm{89e061a type 2 when 721549070 com.android.networkstack.inprocess}
+      tag=*walarm*:DhcpClient.wlan0.REBIND
+      type=2 expectedWhenElapsed=+19h19m54s514ms expectedMaxWhenElapsed=+19h19m54s514ms whenElapsed=+19h19m54s514ms maxWhenElapsed=+19h19m54s514ms when=+19h19m54s514ms
+      window=0 repeatInterval=0 count=0 flags=0x9
+      operation=null
+      listener=android.app.AlarmManager$ListenerWrapper@9975d4
+Batch{340b54b num=1 start=732000314 end=732000314 flgs=0x9}:
+    RTC_WAKEUP #0: Alarm{ccc3b28 type 0 when 1792474549344 android}
+      tag=*walarm*:EventConditionProvider.EVALUATE
+      type=0 expectedWhenElapsed=+22h14m5s758ms expectedMaxWhenElapsed=+22h14m5s758ms whenElapsed=+22h14m5s758ms maxWhenElapsed=+22h14m5s758ms when=2026-10-20 11:05:49.344
+      window=0 repeatInterval=0 count=0 flags=0x9
+      operation=PendingIntent{4fbdb6a: PendingIntentRecord{1f61284 android broadcastIntent}}
+Batch{5eb9041 num=1 start=732250970 end=732250970 flgs=0x3}:
+    RTC_WAKEUP #0: Alarm{e8669e6 type 0 when 1792474800000 com.musicfolderalarm.app}
+      tag=*walarm*:com.musicfolderalarm.app.FIRE
+      type=0 expectedWhenElapsed=+22h18m16s414ms expectedMaxWhenElapsed=+22h18m16s414ms whenElapsed=+22h18m16s414ms maxWhenElapsed=+22h18m16s414ms when=2026-10-20 11:10:00.000
+      window=0 repeatInterval=0 count=0 flags=0x3
+      Alarm clock:
+        triggerTime=2026-10-20 11:10:00.000
+        showIntent=PendingIntent{1635b27: PendingIntentRecord{43de1d4 com.musicfolderalarm.app startActivity}}
+      operation=PendingIntent{b7ca0f8: PendingIntentRecord{4ec49d1 com.musicfolderalarm.app broadcastIntent}}
+Batch{71fef7d num=1 start=732349069 end=732349069 flgs=0x9}:
+    ELAPSED_WAKEUP #0: Alarm{b3f3e72 type 2 when 732349069 com.android.networkstack.inprocess}
+      tag=*walarm*:DhcpClient.wlan0.EXPIRY
+      type=2 expectedWhenElapsed=+22h19m54s513ms expectedMaxWhenElapsed=+22h19m54s513ms whenElapsed=+22h19m54s513ms maxWhenElapsed=+22h19m54s513ms when=+22h19m54s513ms
+      window=0 repeatInterval=0 count=0 flags=0x9
+      operation=null
+      listener=android.app.AlarmManager$ListenerWrapper@bd6f272
+Batch{d2082c3 num=4 start=732434068 end=782901440 flgs=0x8}:
+    ELAPSED #3: Alarm{4814740 type 3 when 732434068 com.google.android.gms}
+      tag=*alarm*:com.google.android.gms.auth.authzen.CHECK_REGISTRATION
+      type=3 expectedWhenElapsed=+22h21m19s512ms expectedMaxWhenElapsed=+1d19h12m20s934ms whenElapsed=+22h21m19s512ms maxWhenElapsed=+1d19h12m20s934ms when=+22h21m19s512ms
+      window=+20h51m1s422ms repeatInterval=0 count=0 flags=0x0
+      operation=PendingIntent{fa1944b: PendingIntentRecord{7fe20fb com.google.android.gms/com.google.android.gms.auth_authzen__phone startService}}
+    ELAPSED #2: Alarm{a410679 type 3 when 732348057 android}
+      tag=*alarm*:com.android.server.NetworkTimeUpdateService.action.POLL
+--
+    com.ichi2.anki, u0: -7h11m43s586ms, 
+    com.sarkaripravesh.speed.math, u0: -4d20h51m41s338ms, 
+    com.google.android.apps.messaging, u0: -5h36m43s51ms, 
+    com.google.android.configupdater, u0: -7d12h32m25s110ms, 
+    com.android.vending, u0: -16h31m42s958ms, 
+    com.applovin.array.apphub.vincere, u0: -11h16m43s586ms, 
+    com.raha.app.mymoney.free, u0: -2h26m43s73ms, 
+    com.google.android.deskclock, u0: -4d4h48m42s437ms, 
+    com.google.android.gms, u0: -56s953ms, -2m18s501ms, -4m24s504ms, -4m51s876ms, -5m50s88ms, -7m25s356ms, -11m43s586ms, -31m43s93ms, -51m43s93ms, -56m43s90ms, 
+    com.musicfolderalarm.app, u0: -11h2m1s695ms, 
+    com.google.android.calendar, u0: -11h37m33s162ms, 
+    com.facebook.appmanager, u0: -2h11m43s72ms, -2h21m43s74ms, 
+    com.nearme.romupdate, u0: -12h27m6s488ms, -12h42m6s704ms, 
+
+  Next wake from idle: Alarm{b1c870e type 0 when 1792459800000 com.musicfolderalarm.app}
+    tag=*walarm*:com.musicfolderalarm.app.FIRE
+    type=0 expectedWhenElapsed=+18h8m16s414ms expectedMaxWhenElapsed=+18h8m16s414ms whenElapsed=+18h8m16s414ms maxWhenElapsed=+18h8m16s414ms when=2026-10-20 07:00:00.000
+    window=0 repeatInterval=0 count=0 flags=0x3
+    Alarm clock:
+      triggerTime=2026-10-20 07:00:00.000
+      showIntent=PendingIntent{f1ff52f: PendingIntentRecord{ea9e73c com.musicfolderalarm.app startActivity}}
+    operation=PendingIntent{3792d55: PendingIntentRecord{b26636a com.musicfolderalarm.app broadcastIntent}}
+
+  Past-due non-wakeup alarms: 2
+    ELAPSED #1: Alarm{ea1b39c type 3 when 651913055 com.google.android.gms}
+      tag=*alarm*:com.google.android.gms.auth.authzen.cryptauth.DEVICE_STATE_CHECK_DELAY_COMPLETE
+      type=3 expectedWhenElapsed=-41s501ms expectedMaxWhenElapsed=-30s252ms whenElapsed=-41s501ms maxWhenElapsed=-30s252ms when=-41s501ms
+      window=+11s249ms repeatInterval=0 count=1 flags=0x0
+      operation=PendingIntent{5454a50: PendingIntentRecord{fa52a3e com.google.android.gms/com.google.android.gms.auth_authzen__phone startService}}
+    ELAPSED #0: Alarm{63b31a5 type 3 when 651910970 android}
+      tag=*alarm*:TIME_TICK
+      type=3 expectedWhenElapsed=-43s586ms expectedMaxWhenElapsed=-43s586ms whenElapsed=-43s586ms maxWhenElapsed=-43s586ms when=-43s586ms
+      window=0 repeatInterval=0 count=1 flags=0x1
+      operation=null
+      listener=com.android.server.AlarmManagerService$3@38ba393
+    Number of delayed alarms: 2760, total delay time: +3d10h7m18s314ms
+    Max delay time: +59m58s997ms, max non-interactive time: +9h32m30s670ms
+--
+      *walarm*:android.intent.action.PROVIDER_CHANGED
+    +1m33s766ms 35 wakes 35 alarms, last -1h1m43s86ms:
+      *walarm*:com.android.providers.calendar.intent.CalendarProvider2
+  u0a204:org.telegram.messenger +260ms running, 15 wakeups:
+    +260ms 15 wakes 15 alarms, last -1h51m43s76ms:
+      *walarm*:org.telegram.messenger/.NotificationRepeat
+  u0a227:com.ichi2.anki +668ms running, 3 wakeups:
+    +668ms 3 wakes 3 alarms, last -7h11m43s586ms:
+      *walarm*:com.ichi2.widget.ACTION_ROLLOVER
+  u0a236:com.musicfolderalarm.app +6s410ms running, 63 wakeups:
+    +6s403ms 60 wakes 60 alarms, last -1h41m43s586ms:
+      *walarm*:com.musicfolderalarm.app.FIRE
+    +7ms 3 wakes 3 alarms, last -11h2m1s695ms:
+      *walarm*:com.musicfolderalarm.app.AUTO_STOP
+  u0a244:com.sarkaripravesh.speed.math +18s358ms running, 9 wakeups:
+    +18s358ms 9 wakes 9 alarms, last -4d20h51m41s338ms:
+      *walarm*:com.sarkaripravesh.speed.math/com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver
+  u0a265:com.raha.app.mymoney.free +1s840ms running, 9 wakeups:
+    +1s840ms 9 wakes 9 alarms, last -2h26m43s73ms:
+      *walarm*:com.raha.app.mymoney.free.POST_NOTIFICATION
+
+  Stats:
+    REBATCH_ALL_ALARMS: count=27117, total=2529250.9ms, avg=93.272ms, max calls/s=101 max dur/s=589926.5ms max time=589893.7ms
+    REORDER_ALARMS_FOR_STANDBY: count=7748, total=956.0ms, avg=0.123ms, max calls/s=57 max dur/s=38.1ms max time=37.6ms
+===== DEVICE IDLE STATE =====
+  mForceIdle=false
+  mScreenOn=false
+  mCharging=true
+  mState=ACTIVE mLightState=ACTIVE
+===== BATTERY OPTIMIZATION STATE =====
+===== PLAYBACK SERVICE =====
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{5bd486c u0 com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0}
+    intent={cmp=com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0}
+    packageName=com.musicfolderalarm.app
+    processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+    baseDir=/data/app/~~Im4pr5eDRRTjBvu7NLqvug==/com.google.android.webview-Ni8wpe8W7f0DaN7SSagvJg==/base.apk
+    dataDir=/data/user/0/com.google.android.webview
+    app=ProcessRecord{4c672d4 13574:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a236i454}
+    isolatedProc=ProcessRecord{4c672d4 13574:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a236i454}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.musicfolderalarm.app
+    createTime=-1h40m18s137ms startingBgTimeout=--
+    lastActivity=-31m51s945ms restartTime=-31m52s138ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{e66ddd2 CREATE}:
+      intent={cmp=com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0}
+      binder=android.os.BinderProxy@bce9ea3
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{6165a0 ProcessRecord{fc1b9c8 13540:com.musicfolderalarm.app/u0a236}}
+        Per-process Connections:
+          ConnectionRecord{4f9d500 u0 CR IMP com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0:@68faf83}
+          ConnectionRecord{c7cb772 u0 CR WPRI com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0:@373ac7d}
+    All Connections:
+      ConnectionRecord{c7cb772 u0 CR WPRI com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0:@373ac7d}
+      ConnectionRecord{4f9d500 u0 CR IMP com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0:@68faf83}
+
+  * ServiceRecord{f4428eb u0 com.musicfolderalarm.app/.PlaybackService}
+    intent={act=com.musicfolderalarm.app.RESUME cmp=com.musicfolderalarm.app/.PlaybackService}
+    packageName=com.musicfolderalarm.app
+    processName=com.musicfolderalarm.app
+    baseDir=/data/app/~~DKL9VOJMI-VlkBlmpeF1mQ==/com.musicfolderalarm.app--UHU9SgnUKqlfTY2NgEvuQ==/base.apk
+    dataDir=/data/user/0/com.musicfolderalarm.app
+    app=ProcessRecord{fc1b9c8 13540:com.musicfolderalarm.app/u0a236}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=1
+    recentCallingPackage=com.musicfolderalarm.app
+    isForeground=true foregroundId=3401 foregroundNoti=Notification(channel=musicfolderalarm_media_v9 shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x6a color=0x00000000 category=transport actions=3 vis=PUBLIC)
+    createTime=-1h36m59s889ms startingBgTimeout=--
+    lastActivity=-10m44s868ms restartTime=-28m33s925ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=12
+
+  Connection bindings to services:
+  * ConnectionRecord{c7cb772 u0 CR WPRI com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0:@373ac7d}
+    binding=AppBindRecord{6165a0 com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0:com.musicfolderalarm.app}
+    conn=android.os.BinderProxy@373ac7d flags=0x80000021
+  * ConnectionRecord{4f9d500 u0 CR IMP com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0:@68faf83}
+    binding=AppBindRecord{6165a0 com.musicfolderalarm.app/org.chromium.content.app.SandboxedProcessService0:0:com.musicfolderalarm.app}
+    conn=android.os.BinderProxy@68faf83 flags=0x80000041
+===== APPLICATION LOGCAT (AVAILABLE BUFFER ONLY) =====
+--------- beginning of system
+--------- beginning of main

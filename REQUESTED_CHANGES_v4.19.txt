@@ -1,0 +1,181 @@
+VELOCITY — NEW CHANGE REQUIREMENTS
+Scope: v4.18–v4.19 (since Android source release v4.17)
+Date: 11 December 2026
+============================================================
+
+1. PRACTICE HISTORY — UI FIXES
+[ ] Fix white backgrounds on Edit, Error log and Show buttons.
+[ ] Use dark-theme backgrounds, readable text and matching rounded borders.
+[ ] Apply fixes in both Daily Practice and Mock.
+[ ] Show a green tick and error count when errors have been logged.
+
+2. COPY MARKS — DAILY PRACTICE AND MOCK
+[ ] Candidate name appears once at the top of the report.
+[ ] Include mode and date, then QA, DILR and VLRC in that order.
+[ ] Include timer duration and section-specific completion time in 12-hour format.
+[ ] Include Total Questions, Correct, Negative (with penalty marks), and Marks.
+[ ] Include total marks, improvement and total mark percentage at the bottom.
+[ ] Maintain blank lines between sections and preserve readable WhatsApp formatting.
+[ ] Use actual saved records, not hardcoded example values.
+
+Requested example:
+
+Candidate: Justin
+Daily Practice
+Date: 10-12-2026,
+
+QA
+Timer: 0h 40m 0s ,11:59 PM
+Total Questions: 3
+Correct: 2
+Negative: 1 (−1 marks)
+Marks: 5
+
+DILR
+Timer: 0h 20m 0s ,12:10 PM
+Total Questions: 4
+Correct: 4
+Negative: 0 (−0 marks)
+Marks: 12
+
+VLRC
+Timer: 0h 20m 0s ,11:20 PM
+Total Questions: 4
+Correct: 2
+Negative: 2 (−2 marks)
+Marks: 4
+
+Total marks: 21/33
+Improvement : +2.3 %
+Total mark percentage: 63.6%
+
+3. DAILY IMPROVEMENT
+[ ] Compare the day's total mark percentage with the previous calendar day's percentage.
+[ ] Calculate Daily Practice and Mock separately.
+[ ] Show positive or negative improvement with the appropriate sign.
+[ ] Use percentage-point difference, not relative percentage growth.
+[ ] Show N/A if comparable previous-day results are unavailable.
+
+4. COPY 7-DAY AVERAGE
+[ ] Follow the same detailed report format for every day in the seven-day period.
+[ ] Include every day's date and QA, DILR and VLRC results with proper spacing.
+[ ] Include timer duration, completion time, total questions, correct, negative and marks.
+[ ] Include daily total marks, percentage and daily improvement where available.
+[ ] Include section-wise averages, overall marks, average marks per day and overall mark percentage.
+[ ] Include improvement compared with the immediately preceding seven-day period.
+[ ] Keep Daily Practice and Mock reports independent.
+[ ] Distinguish dates without recorded results from genuine zero-mark results.
+[ ] State the averaging method and show N/A when there is no comparable prior period.
+
+5. TIMER COPY FORMAT
+[ ] Apply the following format to QA, DILR and VLRC timers in Daily Practice and Mock.
+[ ] Date on the first line; section and mode on the second line.
+[ ] Selected timer duration on the third line.
+[ ] Expected finish time in 12-hour AM/PM format on the fourth line.
+
+Example:
+10 Dec 2026
+DILR Daily Practice
+20 min timer
+Timer ends at 12:06 AM
+
+6. FIXED HEADER — TAP TO COPY
+[ ] Keep the fixed Velocity heading and Time Left Today countdown.
+[ ] Display active Daily Practice and Mock timers in the header.
+[ ] Pressing a running timer in the header copies the same details as its timer card Copy button.
+[ ] Use the actual mode, section, duration and expected finishing time.
+[ ] Pressing Time Left Today copies the date, remaining duration and midnight finishing time.
+[ ] Preserve high-visibility header timer text.
+
+7. TIMER COMPLETION ALERT
+[ ] Set the alert duration to 10 seconds for Daily Practice and Mock.
+[ ] Replace all older 20-second and 25-second duration requirements.
+[ ] Retain the positive music or vibration choice in Settings.
+[ ] Retain loud, positive music, Test Alert and Stop Alert controls.
+[ ] Verify native Android vibration and music duration; actual loudness depends on device volume.
+
+8. CAT CALCULATOR
+[ ] Strictly follow the supplied calculator reference image.
+[ ] Blue title bar with Calculator heading and a clearly visible close (X) button.
+[ ] Two white display fields.
+[ ] Memory row: MC, MR, MS, M+, M−.
+[ ] Red Backspace (double width), C and +/− buttons; square root button.
+[ ] Compact grey number and operation buttons.
+[ ] Double-width zero button.
+[ ] Green equals button spanning two rows.
+[ ] Keep percentage, reciprocal and decimal operations functional.
+[ ] Use a UI-friendly contrasting close button color.
+[ ] Preserve timer operation while using the calculator.
+
+9. ERROR LOG
+[ ] Section is mandatory in the classification hierarchy.
+[ ] Chapter is optional.
+[ ] Question Type is optional.
+[ ] Allow logging errors with only a section selected and meaningful error text.
+[ ] Retain session linking, Add next, search, Recall and rating history.
+[ ] Do not force a default chapter or question type when none was selected.
+
+10. DASHBOARD
+[ ] Display number of errors logged separately for QA, DILR and VLRC.
+[ ] Calculate counts from actual saved error records.
+[ ] Move Daily Study Statistics immediately below Syllabus Progress.
+[ ] Retain existing Dashboard functionality and month filters.
+
+11. DASHBOARD > CALENDAR
+[ ] Set Calendar View as the default view.
+[ ] Retain List View as an alternative.
+[ ] Remove Day View from the view dropdown.
+[ ] On selecting a date, display Todo above Daily Marks.
+[ ] Preserve existing study plans and calendar records.
+
+12. CALENDAR > TODO
+[ ] Name the section Todo.
+[ ] Automatically display the numbered routines configured in Settings.
+[ ] Allow routines to be checked off independently for each date.
+[ ] Allow adding extra Todo items for the selected date.
+[ ] Allow editing and deleting custom Todo items.
+[ ] Save completion status and custom tasks locally by date.
+[ ] Provide a Copy button beside the Todo heading.
+[ ] Copy selected date, routines and additional Todo items together.
+[ ] Include completion status in the copied checklist.
+[ ] Preserve previously saved scheduled entries rather than silently deleting them when Day View is removed.
+
+Example:
+11-12-2026
+Todo
+
+1. [✓] Revise formulas
+2. [ ] Daily Practice
+3. [ ] Recall previous errors
+4. [ ] Practise Time and Work
+
+13. SETTINGS > BACKUP & TRANSFER
+[ ] Export all saved Velocity data in a transferable JSON backup.
+[ ] Import the backup on another phone running Velocity and restore progress.
+[ ] Include Dashboard statistics and learning activity.
+[ ] Include syllabus progress and completed concepts.
+[ ] Include all Daily Practice and Mock marks, session history, timer settings and remaining timer data.
+[ ] Include Error Log entries, session links, corrections, feelings and Recall rating history.
+[ ] Include Calendar study plans, routines, custom Todo items and date-specific completion status.
+[ ] Include Video Library details, custom hierarchy, watch history, playback positions, parts and bookmarks.
+[ ] Include Concepts, Question Types, custom entries, edits and stars.
+[ ] Include candidate name, exam date, playback settings, alert preference, timer checklists and other saved preferences.
+[ ] Reconstruct derived Dashboard statistics from restored records without double-counting.
+[ ] Validate backup files and confirm before replacing existing data.
+[ ] Restore active timers in a paused state to prevent unintended expiry during transfer.
+[ ] Retain Delete Imported Data / Reset App functionality and built-in syllabus.
+[ ] Backup stores video details, not downloaded video media; no automatic cloud synchronization is requested.
+
+14. RELEASE AND REGRESSION CHECKLIST
+[ ] Preserve existing application ID, storage keys and user records when updating the Android app.
+[ ] Retain all unrelated v4.17 functionality.
+[ ] Verify dark-theme buttons on a physical Android phone.
+[ ] Verify daily and weekly copied reports, including missing prior-day data and multiple sessions.
+[ ] Verify header copy for both practice modes and midnight countdown.
+[ ] Verify 10-second alerts and calculator controls.
+[ ] Verify optional Error Log classification fields.
+[ ] Verify Todo persistence and Calendar default view.
+[ ] Test complete export/import round trip between two phones, including Dashboard totals, marks and timer state.
+
+SCOPE AND ASSUMPTIONS
+This is a requirements checklist based on the requests since v4.17, not a source-code audit or proof of implementation. Percentage-point improvement, N/A for missing comparisons, paused timer restoration and preserving old calendar entries are implementation conventions carried forward from the HTML previews. The example values are illustrative. Native Android compilation and device testing remain to be verified.

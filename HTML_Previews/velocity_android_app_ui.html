@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0b1020"><title>Velocity — Android UI</title>
+<style>
+:root{--bg:#0b1020;--surface:#121b2e;--surface2:#1a2740;--line:#293954;--text:#f2f5ff;--muted:#91a1bc;--blue:#819cff;--mint:#59e0c3;--pink:#ff8193}
+*{box-sizing:border-box}body{margin:0;background:#070c17;color:var(--text);font:14px/1.4 Inter,Roboto,system-ui,sans-serif;display:flex;justify-content:center;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer;color:inherit;border:0}
+.phone{width:100%;max-width:430px;min-height:100vh;background:var(--bg);position:relative;padding-bottom:86px;overflow:hidden;box-shadow:0 0 70px #0008}
+.status{height:27px;padding:5px 20px 0;display:flex;justify-content:space-between;font-size:11px;color:#c7d2e8}
+.top{padding:15px 20px 13px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px}.logo{width:37px;height:37px;border-radius:12px;background:linear-gradient(135deg,#8aa4ff,#55dfc2);display:grid;place-items:center;color:#081326;font-size:21px;font-weight:900}.brand b{font-size:19px;letter-spacing:.5px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:1.5px}.iconbtn{width:38px;height:38px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:17px}
+.page{display:none;padding:9px 18px 20px;animation:fade .18s ease}.page.active{display:block}@keyframes fade{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}
+.greeting{color:var(--mint);font-size:10px;font-weight:800;letter-spacing:1.5px}.heading{font-size:27px;line-height:1.15;letter-spacing:-.7px;margin:6px 0}.muted{color:var(--muted)}.sub{font-size:12px;color:var(--muted)}
+.search{display:flex;gap:9px;margin:18px 0 20px}.search input{flex:1;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:13px;color:white;outline:none}.search button{width:47px;border-radius:13px;background:var(--blue);color:#091326;font-size:19px;font-weight:700}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:20px 0 11px}.sectionhead b{font-size:15px}.textbtn{background:none;color:var(--blue);font-size:12px;font-weight:700}
+.continue{background:linear-gradient(125deg,#263d69,#182a48 70%);border:1px solid #3b527b;border-radius:18px;padding:15px;position:relative;overflow:hidden}.continue:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:#829cff18;right:-35px;top:-50px}.continue .kicker{color:#a9bcff;font-size:9px;font-weight:800;letter-spacing:1.4px}.continue h3{font-size:16px;margin:8px 0 3px}.continue p{font-size:11px;color:#b5c4df;margin:0}.progress{height:5px;background:#415476;border-radius:8px;margin:14px 0 7px;overflow:hidden}.progress span{display:block;width:64%;height:100%;background:var(--mint);border-radius:8px}.continuefoot{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:#b8c7e0}.resume{background:var(--mint);color:#07162a;border-radius:10px;padding:8px 13px;font-weight:800}
+.deckgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.deck{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:14px;min-height:108px;text-align:left}.deck .emoji{font-size:21px}.deck b{display:block;margin-top:9px;font-size:12px}.deck small{color:var(--muted);font-size:10px}.deck.add{border-style:dashed;background:transparent;color:var(--muted);display:grid;place-items:center;text-align:center}.deck.add strong{font-size:25px;color:var(--blue)}
+.videoitem{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid #202d43}.thumb{width:84px;height:53px;flex-shrink:0;border-radius:9px;background:linear-gradient(135deg,#344b76,#1c2942);display:grid;place-items:center;font-size:20px;color:#c6d5f5;position:relative}.thumb small{position:absolute;bottom:3px;right:5px;background:#050a14cc;padding:1px 4px;border-radius:3px;font-size:8px}.vinfo{flex:1;min-width:0}.vinfo b{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vinfo small{color:var(--muted);font-size:10px}.more{background:none;color:#a4b4d1;font-size:19px;padding:6px}
+.bottom{position:fixed;bottom:0;width:100%;max-width:430px;background:#10192aee;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:9px 8px calc(9px + env(safe-area-inset-bottom));z-index:3}.navitem{background:none;color:#7587a5;display:grid;justify-items:center;gap:3px;font-size:9px}.navitem span{font-size:19px}.navitem.active{color:var(--mint);font-weight:800}
+.decktop{display:flex;align-items:center;gap:10px;margin:8px 0 17px}.back{background:var(--surface2);border:1px solid var(--line);width:36px;height:36px;border-radius:11px}.deckhero{background:linear-gradient(130deg,#24385e,#14233c);border:1px solid #344c72;border-radius:16px;padding:16px;margin-bottom:17px}.deckhero .emoji{font-size:25px}.deckhero h2{font-size:19px;margin:8px 0 2px}.deckhero p{font-size:11px;color:#aabbd8;margin:0}
+.playerpage{padding:0 0 20px}.playerbar{padding:5px 18px 13px;display:flex;align-items:center;gap:12px}.playerbar button{background:var(--surface2);border:1px solid var(--line);width:36px;height:36px;border-radius:11px}.playerbar b{font-size:13px}.screen{margin:0 0 17px;background:#030712;aspect-ratio:16/9;display:grid;place-items:center;position:relative}.screen iframe{width:100%;height:100%;border:0}.screenplaceholder{text-align:center;color:#9aaaca}.bigplay{width:58px;height:58px;border-radius:50%;background:var(--blue);color:#071326;font-size:23px;display:grid;place-items:center;margin:0 auto 10px;box-shadow:0 0 0 9px #819cff22}.playercontent{padding:0 18px}.playercontent h2{font-size:17px;margin:0 0 4px}.playercontent .sub{font-size:11px}.seekline{height:4px;background:#2b3a54;border-radius:5px;margin:18px 0 7px;overflow:hidden}.seekline span{display:block;background:var(--mint);height:100%;width:0%}.time{display:flex;justify-content:space-between;font-size:9px;color:var(--muted)}.transport{display:flex;align-items:center;justify-content:space-between;margin:17px 0 19px;gap:5px}.transport button{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:11px 10px;font-size:11px;min-width:43px}.transport .play{background:var(--blue);color:#071326;font-size:18px;width:53px}.speedtitle{font-size:9px;letter-spacing:1.4px;color:var(--muted);font-weight:800;margin-bottom:9px}.speedlist{display:flex;gap:6px;overflow-x:auto;padding-bottom:7px}.speedlist button{white-space:nowrap;background:var(--surface2);border:1px solid var(--line);border-radius:9px;padding:8px 11px;font-size:11px}.speedlist button.active{background:#344b80;border-color:var(--blue)}.playerextras{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.playerextras button{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:11px 5px;font-size:10px;color:#c8d4e8}.playerextras span{display:block;font-size:16px;margin-bottom:4px}
+.historyrow{background:var(--surface);border:1px solid var(--line);padding:13px;border-radius:13px;margin-bottom:9px;display:flex;gap:10px;align-items:center}.historyrow .hicon{width:38px;height:38px;border-radius:11px;background:#243958;display:grid;place-items:center}.historyrow b{font-size:12px}.historyrow small{display:block;color:var(--muted);font-size:10px}
+.modalshade{position:fixed;inset:0;background:#020611bb;display:none;align-items:flex-end;justify-content:center;z-index:5}.modalshade.show{display:flex}.sheet{background:#15213a;border:1px solid #354969;border-radius:22px 22px 0 0;width:100%;max-width:430px;padding:21px 20px 30px;box-shadow:0 -20px 60px #0008}.sheet h3{margin:0 0 5px;font-size:18px}.sheet p{margin:0 0 17px;color:var(--muted);font-size:11px}.field{margin:12px 0}.field label{display:block;color:#b7c5dc;font-size:11px;margin-bottom:6px}.field input,.field select{width:100%;background:#0b1425;border:1px solid #344765;border-radius:11px;padding:13px;color:white;outline:none}.actions{display:flex;gap:9px;margin-top:17px}.actions button{flex:1;padding:13px;border-radius:11px;font-weight:750}.cancel{background:#24324a}.save{background:var(--blue);color:#081326}.toast{position:fixed;bottom:94px;left:50%;transform:translateX(-50%);background:#e4fff8;color:#071b21;padding:10px 15px;border-radius:12px;font-size:11px;font-weight:750;opacity:0;pointer-events:none;transition:.2s;z-index:9;white-space:nowrap}.toast.show{opacity:1}
+@media(min-width:600px){body{padding:20px 0}.phone{min-height:calc(100vh - 40px);border:1px solid #263752;border-radius:28px}.bottom{bottom:20px;border-radius:0 0 28px 28px}}
+</style>
+</head>
+<body>
+<div class="phone">
+ <div class="status"><span>9:41</span><span>●●● ▰ 100%</span></div>
+ <header class="top"><div class="brand"><div class="logo">V</div><div><b>velocity</b><small>STUDY FASTER</small></div></div><button class="iconbtn" onclick="toast('Settings coming soon')">⚙</button></header>
+
+ <main id="home" class="page active">
+  <div class="greeting">YOUR PERSONAL STUDY SPACE</div><div class="heading">Learn at your<br>own velocity.</div><div class="sub">Pick up where you left off.</div>
+  <div class="search"><input id="search" placeholder="Search videos, decks, topics"><button onclick="openSheet('videoSheet')">＋</button></div>
+  <div class="continue"><div class="kicker">CONTINUE LEARNING</div><h3 id="continueTitle">Start your first study session</h3><p id="continueSub">Your recently played video will appear here.</p><div class="progress"><span id="continueProgress"></span></div><div class="continuefoot"><span id="continueTime">Ready when you are</span><button class="resume" id="resumeBtn">▶ Start</button></div></div>
+  <div class="sectionhead"><b>Your decks</b><button class="textbtn" onclick="openDeckSheet()">＋ New deck</button></div>
+  <div class="deckgrid" id="deckGrid"></div>
+  <div class="sectionhead"><b>Recently added</b><button class="textbtn" onclick="showPage('library')">See all</button></div>
+  <div id="recentList"></div>
+ </main>
+
+ <main id="library" class="page">
+  <div class="greeting">YOUR COLLECTION</div><div class="heading">My library</div><div class="sub">All your study videos, in one place.</div>
+  <div class="search"><input id="librarySearch" placeholder="Search your library"><button onclick="openSheet('videoSheet')">＋</button></div>
+  <div class="sectionhead"><b>All videos</b><span class="sub" id="libraryCount">0 videos</span></div><div id="libraryList"></div>
+ </main>
+
+ <main id="deckPage" class="page">
+  <div class="decktop"><button class="back" onclick="showPage('home')">‹</button><div><div class="greeting">STUDY COLLECTION</div><b id="deckPageName">Deck</b></div><button class="iconbtn" style="margin-left:auto" onclick="openSheet('videoSheet')">＋</button></div>
+  <div class="deckhero"><div class="emoji">📚</div><h2 id="deckHeroName">CAT Preparation</h2><p id="deckHeroCount">0 videos · Organize your learning</p></div>
+  <div class="sectionhead"><b>Sub-decks & videos</b><button class="textbtn" onclick="openDeckSheet(true)">＋ Sub-deck</button></div>
+  <div id="subDeckGrid" class="deckgrid"></div><div id="deckVideoList" style="margin-top:12px"></div>
+ </main>
+
+ <main id="playerPage" class="page playerpage">
+  <div class="playerbar"><button onclick="showPage('home')">‹</button><div style="flex:1"><b>Velocity Player</b><div class="sub">Focused study mode</div></div><button onclick="toast('More player options')">⋮</button></div>
+  <div class="screen" id="videoScreen"><div class="screenplaceholder"><div class="bigplay">▶</div><b>Your focused study space</b><div class="sub">Select a video from your library</div></div></div>
+  <div class="playercontent"><h2 id="playerTitle">No video selected</h2><div class="sub" id="playerMeta">Your study session starts here</div>
+   <div class="seekline"><span id="seekFill"></span></div><div class="time"><span id="elapsed">0:00</span><span id="total">0:00</span></div>
+   <div class="transport"><button onclick="seek(-10)">↶ 10s</button><button onclick="seek(-5)">−5s</button><button class="play" id="playBtn" onclick="togglePlay()">▶</button><button onclick="seek(5)">+5s</button><button onclick="seek(10)">10s ↷</button></div>
+   <div class="speedtitle">PLAYBACK SPEED</div><div class="speedlist" id="speedList"><button data-speed=".5">0.5×</button><button data-speed=".75">0.75×</button><button data-speed="1" class="active">1×</button><button data-speed="1.25">1.25×</button><button data-speed="1.5">1.5×</button><button data-speed="1.75">1.75×</button><button data-speed="2">2×</button></div>
+   <div class="playerextras"><button onclick="bookmark()"><span>🔖</span>Bookmark</button><button onclick="toast('Notes feature planned')"><span>📝</span>Quick notes</button><button onclick="toast('A–B repeat planned')"><span>🔁</span>A–B repeat</button></div>
+   <div class="sectionhead"><b>Up next</b><button class="textbtn" onclick="showPage('library')">Library</button></div><div id="upNext"></div>
+  </div>
+ </main>
+
+ <main id="history" class="page">
+  <div class="greeting">YOUR ACTIVITY</div><div class="heading">Study history</div><div class="sub">Keep track of what you've been learning.</div>
+  <div class="sectionhead"><b>Recently watched</b></div><div id="historyList"><div class="historyrow"><div class="hicon">◷</div><div><b>No study sessions yet</b><small>Your watched videos will appear here.</small></div></div></div>
+ </main>
+
+ <nav class="bottom">
+  <button class="navitem active" data-page="home"><span>⌂</span>Home</button>
+  <button class="navitem" data-page="library"><span>▤</span>Library</button>
+  <button class="navitem" data-page="history"><span>◷</span>History</button>
+  <button class="navitem" onclick="openSheet('videoSheet')"><span>⊕</span>Add video</button>
+ </nav>
+</div>
+
+<div class="modalshade" id="videoSheet"><div class="sheet"><h3>Add a video</h3><p>Save a YouTube link and keep it in the right study deck.</p><div class="field"><label>Video name</label><input id="videoName" placeholder="e.g. Time & Work — Concepts"></div><div class="field"><label>YouTube video link</label><input id="videoUrl" placeholder="Paste YouTube URL"></div><div class="field"><label>Save to deck</label><select id="videoDeck"></select></div><div class="actions"><button class="cancel" onclick="closeSheet('videoSheet')">Cancel</button><button class="save" onclick="saveVideo()">Add to library</button></div></div></div>
+<div class="modalshade" id="deckSheet"><div class="sheet"><h3 id="deckSheetTitle">Create a deck</h3><p>Build a structure that matches the way you study.</p><div class="field"><label>Deck name</label><input id="deckName" placeholder="e.g. Quantitative Aptitude"></div><div class="field" id="parentWrap" style="display:none"><label>Parent deck</label><select id="parentDeck"></select></div><div class="actions"><button class="cancel" onclick="closeSheet('deckSheet')">Cancel</button><button class="save" onclick="saveDeck()">Create deck</button></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+let store=JSON.parse(localStorage.getItem('velocityAndroid')||'null')||{decks:[{id:'cat',name:'CAT Preparation',parent:null,emoji:'🎯'},{id:'quant',name:'Quantitative Aptitude',parent:'cat',emoji:'🔢'},{id:'lrdi',name:'Logical Reasoning & DI',parent:'cat',emoji:'🧩'},{id:'varc',name:'VARC',parent:'cat',emoji:'📖'}],videos:[],history:[]};
+let current=null,ytPlayer=null,ytReady=false,playSpeed=1,deckContext='cat',deckParentMode=false;
+function persist(){localStorage.setItem('velocityAndroid',JSON.stringify(store));renderAll()}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(s){$('toast').textContent=s;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1800)}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.navitem').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='library')renderLibrary();if(id==='history')renderHistory();window.scrollTo(0,0)}
+document.querySelectorAll('.navitem[data-page]').forEach(b=>b.onclick=()=>showPage(b.dataset.page));
+function openSheet(id){$(id).classList.add('show')}function closeSheet(id){$(id).classList.remove('show')}
+function openDeckSheet(sub=false){deckParentMode=sub;$('deckSheetTitle').textContent=sub?'Create a sub-deck':'Create a deck';$('parentWrap').style.display=sub?'block':'none';$('parentDeck').innerHTML=store.decks.map(d=>`<option value="${d.id}">${esc(d.name)}</option>`).join('');$('parentDeck').value=deckContext;openSheet('deckSheet')}
+function saveDeck(){let name=$('deckName').value.trim();if(!name)return toast('Enter a deck name');let parent=deckParentMode?$('parentDeck').value:null;let d={id:'d'+Date.now(),name,parent,emoji:'📁'};store.decks.push(d);deckContext=d.id;$('deckName').value='';closeSheet('deckSheet');persist();toast('Deck created')}
+function extractId(url){try{let u=new URL(url);if(u.hostname.includes('youtu.be'))return u.pathname.slice(1);if(u.searchParams.get('v'))return u.searchParams.get('v');return u.pathname.match(/\/(?:embed|shorts)\/([^/?]+)/)?.[1]||null}catch{return null}}
+function saveVideo(){let name=$('videoName').value.trim(),url=$('videoUrl').value.trim(),yt=extractId(url);if(!name||!yt)return toast('Enter a name and valid YouTube link');store.videos.unshift({id:'v'+Date.now(),name,url,yt,deck:$('videoDeck').value||null,progress:0});$('videoName').value='';$('videoUrl').value='';closeSheet('videoSheet');persist();toast('Video added to your library')}
+function renderAll(){let opts=store.decks.map(d=>`<option value="${d.id}">${esc(d.name)}</option>`).join('');$('videoDeck').innerHTML='<option value="">Unsorted</option>'+opts;$('deckGrid').innerHTML=store.decks.filter(d=>!d.parent).map(d=>`<button class="deck" onclick="openDeck('${d.id}')"><span class="emoji">${d.emoji||'📁'}</span><b>${esc(d.name)}</b><small>${countIn(d.id)} videos · ${store.decks.filter(s=>s.parent===d.id).length} sub-decks</small></button>`).join('')+'<button class="deck add" onclick="openDeckSheet()"><strong>＋</strong><small>Create new deck</small></button>';renderRecent();renderLibrary();if(current){$('continueTitle').textContent=current.name;$('continueSub').textContent=deckName(current.deck)+' · YouTube';$('continueTime').textContent='Ready to continue';$('continueProgress').style.width=(current.progress||0)+'%';$('resumeBtn').textContent='▶ Resume'}else{$('continueTitle').textContent='Start your first study session';$('continueSub').textContent='Your recently played video will appear here.';$('continueTime').textContent='Ready when you are';$('resumeBtn').textContent='▶ Start'}}
+function deckName(id){return store.decks.find(d=>d.id===id)?.name||'Unsorted'}
+function countIn(id){return store.videos.filter(v=>v.deck===id||isChild(v.deck,id)).length}
+function isChild(id,parent){let d=store.decks.find(x=>x.id===id);while(d&&d.parent){if(d.parent===parent)return true;d=store.decks.find(x=>x.id===d.parent)}return false}
+function videoHTML(v){return `<div class="videoitem" onclick="playVideo('${v.id}')"><div class="thumb">▶<small>YT</small></div><div class="vinfo"><b>${esc(v.name)}</b><small>${esc(deckName(v.deck))} · YouTube</small></div><button class="more" onclick="event.stopPropagation();toast('More options coming soon')">⋮</button></div>`}
+function renderRecent(){$('recentList').innerHTML=store.videos.slice(0,3).map(videoHTML).join('')||'<div class="sub" style="padding:12px 0">Your saved videos will appear here.</div>'}
+function renderLibrary(){let q=($('librarySearch')?.value||$('search')?.value||'').toLowerCase();let list=store.videos.filter(v=>(v.name+' '+deckName(v.deck)).toLowerCase().includes(q));$('libraryCount').textContent=list.length+' videos';$('libraryList').innerHTML=list.map(videoHTML).join('')||'<div class="sub" style="padding:20px 0">No videos found. Tap + to add your first video.</div>'}
+function openDeck(id){deckContext=id;let d=store.decks.find(x=>x.id===id);$('deckPageName').textContent=d.name;$('deckHeroName').textContent=d.name;$('deckHeroCount').textContent=countIn(id)+' videos · '+store.decks.filter(s=>s.parent===id).length+' sub-decks';$('subDeckGrid').innerHTML=store.decks.filter(s=>s.parent===id).map(s=>`<button class="deck" onclick="openDeck('${s.id}')"><span class="emoji">${s.emoji||'📁'}</span><b>${esc(s.name)}</b><small>${countIn(s.id)} videos</small></button>`).join('')+'<button class="deck add" onclick="openDeckSheet(true)"><strong>＋</strong><small>New sub-deck</small></button>';$('deckVideoList').innerHTML=store.videos.filter(v=>v.deck===id||isChild(v.deck,id)).map(videoHTML).join('')||'<div class="sub" style="padding:15px 0">No videos in this deck yet. Add a lecture to get started.</div>';showPage('deckPage')}
+function playVideo(id){current=store.videos.find(v=>v.id===id);if(!current)return;current.progress=current.progress||0;store.history.unshift({id:current.id,time:new Date().toLocaleDateString()});store.history=store.history.slice(0,30);persist();$('playerTitle').textContent=current.name;$('playerMeta').textContent=deckName(current.deck)+' · YouTube';$('videoScreen').innerHTML='<div id="ytplayer" style="width:100%;height:100%"></div>';renderUpNext();showPage('playerPage');loadYT(current.yt)}
+function loadYT(vid){if(window.YT&&YT.Player){createPlayer(vid);return}window.onYouTubeIframeAPIReady=()=>createPlayer(vid);if(!document.querySelector('script[data-yt]')){let s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.dataset.yt='1';document.head.appendChild(s)}}
+function createPlayer(vid){if(ytPlayer&&ytPlayer.destroy)try{ytPlayer.destroy()}catch{}ytReady=false;ytPlayer=new YT.Player('ytplayer',{videoId:vid,width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,modestbranding:1},events:{onReady:()=>{ytReady=true;ytPlayer.setPlaybackRate(playSpeed);$('total').textContent=fmt(ytPlayer.getDuration())},onStateChange:e=>$('playBtn').textContent=e.data===1?'Ⅱ':'▶'}})}
+function fmt(t){if(!isFinite(t))return'0:00';t=Math.floor(t);return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+function seek(s){if(ytReady)ytPlayer.seekTo(Math.max(0,Math.min(ytPlayer.getDuration(),ytPlayer.getCurrentTime()+s)),true)}
+function togglePlay(){if(!ytReady)return toast('Player is still loading');ytPlayer.getPlayerState()===1?ytPlayer.pauseVideo():ytPlayer.playVideo()}
+function renderUpNext(){$('upNext').innerHTML=store.videos.filter(v=>v.id!==current?.id).slice(0,3).map(videoHTML).join('')||'<div class="sub">Add more videos to build your queue.</div>'}
+function bookmark(){if(!current)return toast('Select a video first');let t=ytReady?ytPlayer.getCurrentTime():0;current.bookmarks=current.bookmarks||[];current.bookmarks.push({time:t,label:'Bookmark '+(current.bookmarks.length+1)});persist();toast('Saved at '+fmt(t))}
+function renderHistory(){$('historyList').innerHTML=store.history.map(h=>{let v=store.videos.find(x=>x.id===h.id);return v?`<div class="historyrow" onclick="playVideo('${v.id}')"><div class="hicon">▶</div><div><b>${esc(v.name)}</b><small>${h.time} · ${esc(deckName(v.deck))}</small></div></div>`:''}).join('')||'<div class="historyrow"><div class="hicon">◷</div><div><b>No study sessions yet</b><small>Your watched videos will appear here.</small></div></div>'}
+$('speedList').querySelectorAll('[data-speed]').forEach(b=>b.onclick=()=>{playSpeed=Number(b.dataset.speed);if(ytReady)ytPlayer.setPlaybackRate(playSpeed);$('speedList').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b))});
+$('resumeBtn').onclick=()=>current?showPage('playerPage'):showPage('library');
+$('search').oninput=renderLibrary;$('librarySearch').oninput=renderLibrary;
+setInterval(()=>{if(ytReady&&ytPlayer?.getCurrentTime){let t=ytPlayer.getCurrentTime(),d=ytPlayer.getDuration();$('elapsed').textContent=fmt(t);$('total').textContent=fmt(d);$('seekFill').style.width=(d?t/d*100:0)+'%';if(current){current.progress=d?Math.round(t/d*100):0;localStorage.setItem('velocityAndroid',JSON.stringify(store));$('continueProgress').style.width=current.progress+'%'}}},900);
+renderAll();
+</script>
+</body></html>

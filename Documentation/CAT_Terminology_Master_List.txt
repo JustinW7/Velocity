@@ -1,0 +1,501 @@
+CAT EXAM — QUESTION-TYPE TERMINOLOGY MASTER LIST
+QA | DILR | VARC
+Prepared as a study glossary, not an official exhaustive syllabus.
+
+HOW TO USE
+Section > Category > Chapter > Question pattern > Terms and meanings.
+CAT does not prescribe a closed chapter-wise syllabus. The terminology below covers major recurring question families and supporting concepts; not every term is guaranteed to appear in a paper. VARC is the official abbreviation (called VLRC in Velocity). Priority is qualitative, not guaranteed marks. Examples of question wording are illustrative, not quotations from actual papers.
+
+============================================================
+1. COMMON EXAM TERMINOLOGY
+============================================================
+CAT — Common Admission Test.
+QA — Quantitative Aptitude (also called Quantitative Ability in CAT materials).
+DILR — Data Interpretation and Logical Reasoning.
+VARC — Verbal Ability and Reading Comprehension.
+MCQ — multiple-choice question; select an answer from options.
+Non-MCQ / TITA — enter the answer rather than select an option; TITA means Type In The Answer, a common preparation label.
+Question stem — the question or instruction.
+Stimulus — information, passage or scenario on which questions depend.
+Distractor — incorrect answer option designed to seem plausible.
+Set — group of related questions based on one scenario or dataset.
+Slot — examination session; different slots may have different papers.
+Raw score — marks before normalization.
+Scaled score — score adjusted using the examination's normalization procedure.
+Percentile — relative standing among candidates, not percentage marks.
+Sectional percentile — relative standing in a particular section.
+Accuracy — correct answers divided by attempted answers.
+Negative marking — deduction for a wrong answer where applicable.
+Unattempted — question with no submitted answer.
+Mark for review — flag a question for revisiting.
+PYQ — previous-year question.
+
+COMMON QUESTION WORDING (ALL SECTIONS)
+At least / minimum — greater than or equal to a threshold.
+At most / maximum — less than or equal to a threshold.
+Exactly — equal to the specified number.
+More than / fewer than — strict inequality, excluding equality.
+No more than / no fewer than — inclusive upper / lower limit.
+Distinct — different from one another.
+Consecutive — successive with no intervening item in the specified sequence.
+Respectively — correspondence in the same stated order.
+Each / every — applies to all members individually.
+Any — meaning depends on whether possibility or universality is intended.
+Only — restricts the permitted cases.
+Except — excludes the specified case; often asks for the one nonmatching option.
+Unless — introduces an exception or condition.
+If and only if — both directions of implication hold.
+Possible — at least one valid solution exists.
+Must — true in every valid solution.
+Cannot — true in no valid solution.
+Unique — exactly one valid possibility.
+Sufficient — enough to establish the required result.
+Necessary — required for the result to hold.
+Approximately — rounded or estimated result.
+Integral — integer-valued, not fractional.
+Non-negative — zero or positive.
+Positive — strictly greater than zero.
+
+============================================================
+2. QUANTITATIVE APTITUDE (QA)
+============================================================
+
+2.1 ARITHMETIC — major preparation priority
+
+PERCENTAGES
+Direct percentage: percent, fraction, decimal, base value, part, whole, percentage of a quantity.
+Change: original value, revised value, absolute change, relative change, percentage increase/decrease, percentage point (difference between percentages).
+Successive change: growth factor, multiplier, compound growth, net change, repeated increase/decrease.
+Reverse percentage: initial value, final value, restoration percentage, original base.
+Comparison: more than, less than, percentage difference, relative to, share of total.
+Applications: population growth, depreciation, consumption, expenditure, savings, pass percentage, votes, invalid votes, turnout, majority, margin.
+Example wording: By what percentage must consumption decrease to keep expenditure unchanged?
+
+RATIO AND PROPORTION
+Ratio: antecedent (first term), consequent (second term), equivalent ratio, simplest ratio, ratio of quantities.
+Proportion: equality of ratios, cross multiplication, means, extremes, fourth proportional, third proportional, mean proportional.
+Variation: direct proportion, inverse proportion, joint variation, constant of proportionality.
+Distribution: proportional division, combined ratio, continued ratio, sharing in a ratio, change in ratio, common multiplier.
+Applications: ages, mixtures, partnership, work efficiency, speed ratios, scale factor.
+
+AVERAGES
+Basic mean: arithmetic mean, sum, count, observation, deviation from mean.
+Combined average: group size, group mean, aggregate, weighted average, weight.
+Changing average: inclusion, exclusion, replacement, missing observation, incorrect entry, corrected mean.
+Special cases: consecutive numbers, equally spaced values, average age, average marks, average speed (total distance / total time), harmonic mean (useful for equal-distance speed problems).
+
+PROFIT, LOSS AND DISCOUNT
+Transaction: cost price (CP), selling price (SP), marked price (MP), list price, purchase price, profit, loss, break-even.
+Percentages: profit percentage and loss percentage conventionally based on CP; discount percentage based on MP; markup relative to cost; margin relative to selling price.
+Discounts: single discount, successive discount, effective discount, markdown.
+Multiple transactions: combined profit/loss, equal selling price, equal cost price, overall profit, total revenue, total cost.
+Applications: dishonest dealer, false weight, short measure, free items, damaged stock, overhead, commission, inventory, taxes where specified.
+
+SIMPLE AND COMPOUND INTEREST
+Principal (P), interest rate (R), time period (T), interest, amount, simple interest (SI), compound interest (CI).
+Compounding: annual, half-yearly, quarterly, monthly, compounding frequency, periodic rate, effective annual rate, growth factor.
+Question patterns: SI versus CI difference, varying rates, time to double, installment, repayment, outstanding balance, loan, investment, depreciation.
+
+TIME AND WORK
+Individual work: total work, unit work, work rate, productivity, efficiency, time taken.
+Combined work: joint rate, combined efficiency, simultaneous work, remaining work, fraction completed.
+Changing workforce: joining, leaving, replacement, alternate days, cyclic work, scheduled breaks, variable efficiency.
+Workforce: man-days/person-days, worker-hours, work capacity, shifts, proportional workforce.
+Wages: total wages, contribution, payment proportional to work done.
+Pipes and cisterns: inlet, outlet, filling rate, emptying rate, leakage, net rate, tank capacity, overflow.
+
+TIME, SPEED AND DISTANCE
+Distance, displacement (where relevant), speed, time, uniform speed, average speed, relative speed, unit conversion, km/h, m/s.
+Meeting and overtaking: same direction, opposite direction, head start, chase, catch-up, separation, meeting point, overtaking time.
+Journey: onward and return, round trip, stoppage, delay, early arrival, late arrival, scheduled speed, effective speed.
+Trains: train length, platform length, pole, bridge, crossing, completely passing, relative speed.
+Boats and streams: still-water speed, current speed, upstream, downstream, drift, round trip.
+Races and circular tracks: lap, track length, lead, handicap, starting point, first meeting, repeated meeting, clock-wise/anticlockwise motion.
+
+MIXTURES AND ALLIGATION
+Mixture, constituent, concentration, strength, purity, dilution, solution, solvent, solute, ratio of components, weighted mean.
+Alligation: cheaper value, dearer value, mean value, mixing ratio.
+Replacement: withdrawal, replenishment, repeated replacement, residual quantity, evaporation, mixing and separation.
+Applications: milk-water, alcohol-water, alloys, blending prices, average cost.
+
+AGES, PARTNERSHIP AND COMMERCIAL ARITHMETIC
+Ages: present age, past age, future age, age difference, age ratio, average age.
+Partnership: capital, investment duration, capital-time product, working partner, profit-sharing ratio.
+Budget: income, expenditure, savings, fixed cost, variable cost, unit cost, revenue, break-even quantity, installment.
+
+2.2 ALGEBRA — major preparation priority
+
+LINEAR EQUATIONS
+Variable, constant, coefficient, term, expression, equation, identity, solution, root, unknown, linear equation, simultaneous equations, substitution, elimination.
+Patterns: one-variable equation, two-variable system, word problem, integer solution, consistency, dependent/independent equations, unique solution, infinitely many solutions, no solution.
+
+QUADRATIC EQUATIONS AND POLYNOMIALS
+Degree, leading coefficient, monomial, binomial, polynomial, quadratic, cubic, factor, zero, root, factorization, discriminant, real roots, repeated roots, distinct roots, sum/product of roots, Vieta's relations.
+Patterns: parameter-dependent roots, common roots, forming an equation, root transformation, remainder theorem, factor theorem, polynomial division, maximum/minimum of quadratic.
+
+INEQUALITIES AND MODULUS
+Inequality, strict/non-strict, interval, endpoint, open/closed interval, feasible region, bounds, equality case, absolute value/modulus, distance from zero, critical point, sign chart.
+Patterns: linear/quadratic/rational inequality, modulus equation, piecewise cases, range of parameter, integer solutions, AM-GM inequality (arithmetic mean ≥ geometric mean for nonnegative inputs).
+
+INDICES, SURDS AND LOGARITHMS
+Base, exponent, power, index, negative exponent, fractional exponent, radical, radicand, surd, conjugate, rationalization, exponential equation.
+Logarithm: base, argument, logarithmic identity, change of base, domain, characteristic/mantissa (supplementary).
+Patterns: comparing powers, simplifying surds, logarithmic equation, exponential growth, nested logarithms, log inequalities; valid real log requires positive argument and positive base other than 1.
+
+FUNCTIONS AND GRAPHS
+Function, input, output, domain, codomain, range, image, preimage, composite function, inverse function, one-to-one, many-to-one, piecewise function, floor, ceiling, greatest integer function, fractional part.
+Graph: coordinate, intercept, slope, increasing/decreasing, turning point, symmetry, translation, reflection, intersection, maximum/minimum.
+Patterns: evaluate f(x), find domain/range, composition, functional equation, graph intersections, count solutions, optimization.
+
+SEQUENCES AND SERIES
+Sequence, series, term, nth term, first term, common difference, common ratio, arithmetic progression (AP), geometric progression (GP), harmonic progression (HP), finite/infinite series, partial sum, convergence, recurrence.
+Patterns: missing term, sum of n terms, arithmetic/geometric means, common terms, telescoping series, sum of integers/squares/cubes, recurring patterns.
+
+OPTIMIZATION AND MIXED ALGEBRA
+Objective quantity, constraint, feasible values, extremum, upper/lower bound, equality condition, integer restriction, parameter, substitution, symmetric expression, reciprocal expression, case analysis.
+
+2.3 GEOMETRY AND MENSURATION
+
+LINES AND ANGLES
+Point, line, ray, line segment, parallel, perpendicular, transversal, acute/right/obtuse/straight/reflex angle, complementary, supplementary, vertically opposite, corresponding, alternate interior, interior/exterior angle.
+
+TRIANGLES
+Scalene, isosceles, equilateral, right triangle, hypotenuse, legs, base, altitude, median, angle bisector, perpendicular bisector, centroid, orthocenter, circumcenter, incenter, circumradius, inradius, semiperimeter.
+Patterns: angle sum, exterior angle, triangle inequality, Pythagoras, congruence (SSS/SAS/ASA/RHS), similarity (AA/SAS/SSS), proportional sides, area ratio, Heron's formula, special 30-60-90 and 45-45-90 triangles.
+
+QUADRILATERALS AND POLYGONS
+Square, rectangle, parallelogram, rhombus, trapezium/trapezoid (one pair of parallel sides in common school usage), kite, cyclic quadrilateral, diagonal, perimeter, interior/exterior angles, regular polygon, vertex, side, apothem.
+Patterns: area, perimeter, diagonal lengths, angle relationships, polygon angle sum, number of diagonals, inscribed shapes.
+
+CIRCLES
+Center, radius, diameter, circumference, chord, arc, sector, segment, tangent, secant, point of contact, concentric circles, inscribed angle, central angle, cyclic quadrilateral, common tangent.
+Patterns: tangent-radius perpendicularity, equal tangents, intersecting chords, tangent-secant relation, arc length, sector area, shaded region, overlapping circles, circles inscribed/circumscribed around polygons.
+
+COORDINATE GEOMETRY
+Cartesian plane, x/y axes, origin, quadrant, abscissa, ordinate, distance formula, midpoint, section formula, slope, intercept, line equation, parallel/perpendicular lines, collinearity, intersection, locus, circle equation.
+Patterns: triangle area using coordinates, line intersection, distance, geometric constraints.
+
+MENSURATION (2D AND 3D)
+Area, perimeter, volume, capacity, lateral/curved surface area, total surface area, cross section, height, slant height, base area.
+Shapes: cube, cuboid, prism, cylinder, cone, sphere, hemisphere, frustum (supporting).
+Patterns: composite shapes, hollow solids, melting/recasting, scaling, surface area versus volume, painting, fencing, tiling, path around a shape.
+
+2.4 NUMBER SYSTEMS
+
+INTEGER PROPERTIES
+Natural number, whole number, integer, rational, irrational, real, positive/negative, zero, odd/even, parity, prime, composite, co-prime, consecutive integers, perfect square/cube.
+Patterns: prime factorization, integer solutions, parity constraints, number of possible values.
+
+FACTORS, MULTIPLES AND DIVISIBILITY
+Factor/divisor, multiple, common factor, HCF/GCD (highest common factor/greatest common divisor), LCM (least common multiple), divisibility test, prime powers, number/sum of divisors, factorial.
+Patterns: smallest common multiple, largest common divisor, factors of factorials, highest power dividing a number, trailing zeros.
+
+REMAINDERS AND DIGITS
+Dividend, divisor, quotient, remainder, congruence, modular arithmetic, residue, cyclicity, unit digit, last two digits, digit sum, digital root, place value, reversed digits, base/radix.
+Patterns: repeated remainders, remainder of powers, divisibility by digit conditions, forming numbers, digit reversal, number bases, repeating decimals.
+
+2.5 MODERN MATHEMATICS
+
+PERMUTATIONS AND COMBINATIONS
+Counting principle, addition rule, multiplication rule, factorial, permutation (order matters), combination (order does not matter), selection, arrangement, repetition, identical/distinct objects, circular permutation, restriction, complementary counting, distribution.
+Patterns: arrangements with restrictions, selecting teams, forming numbers, identical objects, grouping, allocation, inclusion-exclusion, nonnegative integer distributions (stars and bars as a supporting method).
+
+PROBABILITY
+Experiment, outcome, sample space, event, favourable outcomes, equally likely, complement, mutually exclusive, independent/dependent, conditional probability, joint probability, exhaustive events.
+Patterns: dice/cards/coins, drawing with/without replacement, at least one, exactly k, successive events, counting-based probability, Bayes' theorem (supporting).
+
+SET THEORY
+Set, element, subset, proper subset, universal set, empty set, union, intersection, complement, difference, disjoint sets, cardinality, Venn diagram, inclusion-exclusion.
+Patterns: two/three sets, exactly one/two, at least one, all, none, maximum/minimum overlap.
+
+============================================================
+3. DATA INTERPRETATION AND LOGICAL REASONING (DILR)
+============================================================
+
+3.1 DATA INTERPRETATION
+
+TABLES AND CASELETS
+Table, row, column, cell, header, category, observation, variable, data point, dataset, raw data, missing value, marginal total, grand total, cross-tabulation.
+Patterns: direct lookup, comparison, missing-data reconstruction, row/column totals, conditional counts, ranking, maximum/minimum, average, ratio, percentage, weighted average, constraints from prose (caselet).
+
+BAR CHARTS
+Horizontal/vertical bar, grouped bar, stacked bar, 100% stacked bar, axis, scale, legend, baseline, frequency, category, series.
+Patterns: compare groups, aggregate bars, component share, gap, growth, infer missing bar, compare proportions rather than totals.
+
+LINE GRAPHS AND TIME SERIES
+Time series, trend, data point, interval, slope, peak, trough, fluctuation, plateau, growth rate, decline, cumulative total, year-on-year (YoY), compound annual growth rate (CAGR), base year, index.
+Patterns: largest increase, average rate, intersection, cumulative comparison, percentage versus absolute growth, multi-series trend.
+
+PIE CHARTS
+Sector, slice, central angle, percentage share, proportion, total, distribution, 360 degrees.
+Patterns: convert angle to value, compare two pies with different totals, recover totals, combined share, change in share.
+
+OTHER DATA DISPLAYS (SUPPORTING)
+Histogram, frequency, class interval, bin, frequency density, scatter plot, correlation, bubble chart, radar chart, heatmap, cumulative frequency, distribution, outlier.
+Patterns: interpret axes and units, compare distributions, read multi-variable encodings. These are useful formats, not guaranteed standalone CAT types.
+
+BUSINESS AND STATISTICAL DI
+Revenue, sales volume, market share, profit, margin, expenditure, cost, fixed/variable cost, capacity, utilization, productivity, demand, supply, inventory, opening/closing balance, inflow/outflow, growth rate, weighted mean, median, mode, range, per capita, per unit, rate, index, base period.
+Patterns: financial tables, sales targets, survey data, production schedules, demographic data, comparative performance, percentage-point changes, missing totals.
+
+3.2 LOGICAL REASONING — major set families
+
+GROUPING, SELECTION AND DISTRIBUTION
+Entity, member, group, team, subset, partition, allocation, assignment, resource, capacity, quota, eligibility, mutually exclusive, exhaustive, equal/unequal groups, labelled/unlabelled groups.
+Conditions: together, apart, exactly, at least, at most, mandatory, forbidden, conditional selection, one-to-one, many-to-one.
+Patterns: feasible groups, forced members, minimum/maximum allocation, counting valid assignments, distribution with capacity limits.
+
+ARRANGEMENT, ORDERING AND RANKING
+Linear/circular arrangement, position, seat, adjacent, immediate left/right, opposite, facing inward/outward, clockwise/anticlockwise, end position, intervening persons, relative position, precedence, rank, tie, ordered sequence.
+Patterns: fixed/relative positions, gaps, ordering under constraints, rank reconstruction, possible positions, multiple rows, floor arrangements.
+
+MATCHING AND GRID PUZZLES
+Attribute, entity, category, assignment, mapping, bijection, row/column constraint, exclusion, compatibility, unique match, matrix, grid, cell, candidate value, elimination.
+Patterns: person-product-city matching, multi-attribute association, cross-tabulation, incomplete grids, constraint propagation, Latin-square-like puzzles.
+
+SCHEDULING AND TIMETABLES
+Time slot, duration, start/end time, deadline, earliest/latest, availability, overlap, non-overlap, consecutive slots, precedence, dependency, resource conflict, idle time, shift, schedule, capacity.
+Patterns: exam/event timetable, job scheduling, meeting allocation, ordering tasks, minimum completion time, feasible schedules.
+
+GAMES AND TOURNAMENTS
+Team, player, match, round, fixture, round robin, league, knockout, elimination, bye, seeding, win/loss/draw, points table, tie-breaker, score, goal difference, head-to-head, ranking, unbeaten, win percentage.
+Patterns: number of matches, reconstruct results, qualification conditions, possible standings, minimum/maximum points, bracket constraints, scoring rules.
+
+ROUTES, NETWORKS AND MOVEMENT
+Node/vertex, edge/link, directed/undirected, path, route, cycle, connection, distance, travel time, capacity, flow, source, destination, intermediate stop, shortest path, reachability, bottleneck.
+Patterns: route counting, network connectivity, movement rules, minimum distance/time, transportation allocation, restricted paths.
+
+SETS, VENN DIAGRAMS AND SURVEYS
+Union, intersection, overlap, mutually exclusive, complement, exactly one, exactly two, all, none, respondent, multiple responses, inclusion-exclusion.
+Patterns: survey reconstruction, maximum/minimum overlap, missing group counts, three-set constraints.
+
+CONDITIONAL LOGIC AND TRUTH STATEMENTS
+Proposition, premise, implication, antecedent, consequent, converse, inverse, contrapositive, necessary/sufficient condition, conjunction (AND), disjunction (OR), exclusive OR, negation, contradiction, consistency, truth table.
+Patterns: if-then rules, only if, either-or, exactly one true, truth-teller/liar, statement consistency, infer forced conditions.
+
+MAXIMUM/MINIMUM AND OPTIMIZATION SETS
+Constraint, feasible solution, objective, upper/lower bound, capacity, optimum, allocation, integer restriction, bottleneck, trade-off, exhaustive cases, counterexample.
+Patterns: max/min possible number, best allocation, worst-case guarantee, minimum resources, feasible range, count solutions.
+
+MIXED-CONCEPT SETS
+Caselet, hybrid set, multi-stage process, simulation, rule-based game, state, transition, iteration, feedback, invariant, aggregate constraint.
+Patterns: combine table + ordering, tournament + assignment, network + capacity, grouping + numerical data, scheduling + allocation, puzzle with changing states.
+
+SUPPLEMENTARY LR (NOT GUARANTEED STANDALONE CAT TYPES)
+Blood relations: generation, sibling, parent, spouse, maternal/paternal.
+Direction sense: cardinal directions, turn, displacement, orientation.
+Coding/decoding: substitution, pattern, rule, sequence.
+Clocks/calendars: angle, elapsed time, day of week, leap year.
+Cubes/dice: face, edge, vertex, opposite faces, net, painted faces.
+
+3.3 DILR QUESTION-STEM RECOGNITION
+How many? — count valid items or arrangements.
+Which must be true? — test all feasible solutions.
+Which could be true? — find at least one feasible solution.
+Which cannot be true? — demonstrate impossibility under the constraints.
+What is the maximum/minimum possible? — establish a bound and a feasible case attaining it.
+If an additional condition holds... — narrow the original feasible solution space.
+Which option is uniquely determined? — distinguish fixed information from variable information.
+
+============================================================
+4. VERBAL ABILITY AND READING COMPREHENSION (VARC)
+============================================================
+
+4.1 READING COMPREHENSION — core question families
+
+MAIN IDEA, CENTRAL THEME AND TITLE
+Topic — broad subject discussed.
+Main idea — central point made about the subject.
+Thesis — principal claim or argument.
+Theme — overarching idea connecting the passage.
+Gist — essential meaning in brief.
+Scope — boundaries of what the passage addresses.
+Supporting detail, example, illustration, secondary idea, conclusion, title, summary.
+Question patterns: central idea, primary concern, best title, overall argument, best summary, distinguish topic from thesis.
+
+FACTUAL AND DIRECT INFORMATION
+Explicit — directly stated.
+Implicit — suggested rather than stated outright.
+Fact, claim, evidence, example, definition, stated reason, stated consequence, paraphrase, attribution, qualification.
+Patterns: according to the passage, which statement is stated/supported, identify details, combine information across paragraphs.
+
+INFERENCE AND IMPLICATION
+Inference — conclusion supported by evidence, not necessarily explicitly stated.
+Deduction — conclusion that follows necessarily from premises.
+Induction — general conclusion drawn from evidence, not logically guaranteed.
+Implication — consequence or meaning suggested by a statement.
+Entailment — conclusion necessarily follows from given information.
+Assumption — unstated premise relied on by an argument.
+Speculation — possibility without sufficient support.
+Patterns: what can/cannot be inferred, most reasonably supported, must follow, implied opinion, multi-step inference, hypothetical implications.
+
+AUTHOR'S PURPOSE AND ATTITUDE
+Purpose — what the author aims to achieve; inform, explain, describe, persuade, critique, evaluate, compare, challenge, defend, recommend, question, refute, reconcile.
+Tone — manner of expression or attitude conveyed by language.
+Perspective — viewpoint or interpretive position.
+Stance — position taken on an issue.
+Bias — systematic inclination favoring a view.
+Patterns: author's primary purpose, why an example is used, likely agreement/disagreement, attitude toward a theory, shift in tone.
+
+TONE VOCABULARY
+Objective — evidence-oriented, without overt personal judgment.
+Neutral — not taking sides.
+Analytical — examining components and relationships.
+Expository — explaining information.
+Descriptive — depicting features or events.
+Reflective — thoughtfully considering an issue.
+Critical — evaluating weaknesses or limitations.
+Sceptical — questioning whether claims are justified.
+Cynical — distrustful of motives or sincerity.
+Sarcastic — using mocking or cutting irony.
+Ironic — discrepancy between intended and literal meaning or expected and actual outcome.
+Satirical — using ridicule or humor to criticize.
+Polemical — strongly argumentative or attacking a position.
+Dismissive — treating something as unworthy of attention.
+Indignant — angry at perceived unfairness.
+Derisive — contemptuously mocking.
+Condemnatory — expressing strong disapproval.
+Optimistic — expecting favorable outcomes.
+Pessimistic — expecting unfavorable outcomes.
+Cautious — avoiding overstatement or unwarranted certainty.
+Tentative — provisional or uncertain.
+Speculative — considering possibilities beyond established evidence.
+Ambivalent — having conflicting attitudes.
+Appreciative — recognizing value or merit.
+Sympathetic — showing concern or understanding.
+Empathetic — engaging with another's feelings or perspective.
+Nostalgic — longing for the past.
+Pragmatic — emphasizing practical consequences.
+Contemplative — deeply thoughtful.
+Didactic — intended to teach or instruct.
+Sardonic — grimly or bitterly mocking.
+Wistful — expressing gentle longing.
+Inquisitive — curious and questioning.
+
+PASSAGE STRUCTURE AND PARAGRAPH FUNCTION
+Introduction, background, context, thesis, premise, evidence, illustration, analogy, counterargument, concession, rebuttal, refutation, qualification, exception, transition, synthesis, conclusion.
+Structures: general-to-specific, specific-to-general, chronological, cause-effect, problem-solution, comparison-contrast, claim-evidence, theory-example, argument-counterargument, question-answer.
+Patterns: role of paragraph, function of sentence, reason for example, progression of ideas, rhetorical purpose, structural relationship, logical continuation.
+
+TRUE/FALSE/EXCEPT AND AUTHOR AGREEMENT
+Supported, contradicted, not mentioned, consistent/inconsistent, qualified agreement, partial agreement, explicit denial, exception, least supported, all except, not necessarily true.
+Patterns: identify the statement the author would agree/disagree with; distinguish false from absent information; recognize scope shifts and qualifiers.
+
+APPLICATION, ANALOGY AND HYPOTHETICAL QUESTIONS
+Principle, rule, framework, theory, application, scenario, counterexample, analogy, parallel reasoning, structural similarity, counterfactual, hypothetical, boundary condition, prediction.
+Patterns: apply a stated theory to a new case, identify parallel situation, predict consequences of changed assumptions, identify an exception.
+
+VOCABULARY IN CONTEXT AND RHETORIC
+Literal meaning, figurative meaning, contextual meaning, connotation, denotation, synonym, antonym, polysemy, idiom, metaphor, simile, personification, hyperbole, euphemism, paradox, rhetorical question, allusion, juxtaposition, ambiguity.
+Context clues: definition, example, contrast, cause-effect, synonym, antonym, word root, prefix, suffix.
+Patterns: meaning of word/phrase in passage, why a word was chosen, substitute without changing meaning.
+
+4.2 VERBAL ABILITY — core question formats (presence varies by year)
+
+PARA SUMMARY
+Topic, main claim, supporting detail, essential information, concision, paraphrase, fidelity, scope, qualification, nuance, conclusion.
+Patterns: select the most accurate concise summary; avoid a summary that is too broad/narrow, introduces outside ideas, reverses cause and effect, omits key qualifications or focuses on an example.
+
+PARA JUMBLES / SENTENCE ORDERING
+Coherence — logical unity of ideas.
+Cohesion — linguistic links between sentences.
+Opening sentence, topic sentence, concluding sentence, mandatory pair, pronoun reference, antecedent, connector, chronology, cause-effect, general-specific, lexical chain, given-new information.
+Patterns: arrange sentences, identify first/last, form mandatory pairs, resolve implicit connections; MCQ or typed-order format depending on paper.
+
+ODD SENTENCE OUT
+Intruder, thematic consistency, logical flow, scope, relevance, digression, continuity, cohesive paragraph, shift in perspective.
+Patterns: identify the sentence not belonging to the coherent paragraph, even if it shares subject vocabulary.
+
+PARA COMPLETION / SENTENCE PLACEMENT
+Missing sentence, insertion point, transition, backward reference, forward reference, grammatical fit, semantic fit, thematic fit, bridge sentence, pronoun antecedent, connector.
+Patterns: choose the best location for a given sentence; use the logical relationships on both sides of the gap.
+
+4.3 CRITICAL REASONING — supporting RC skills
+
+ARGUMENT STRUCTURE
+Premise — statement offered in support of a conclusion.
+Conclusion — claim the premises aim to establish.
+Intermediate conclusion — conclusion that supports a further conclusion.
+Evidence — information offered to justify a claim.
+Assumption — premise not explicitly stated.
+Counterargument — argument against a claim.
+Rebuttal — response to a counterargument.
+Concession — acknowledgment of a valid opposing point.
+Qualification — limitation on the scope or strength of a claim.
+Validity — conclusion follows logically if premises are true.
+Soundness — deductive validity plus true premises.
+
+STRENGTHEN, WEAKEN, ASSUMPTION, EVALUATE
+Strengthen — add support to an argument without necessarily proving it.
+Weaken — reduce support for an argument without necessarily disproving it.
+Necessary assumption — must hold for the reasoning to work as intended.
+Sufficient assumption — makes the conclusion follow in conjunction with premises.
+Negation test — negate a proposed necessary assumption to examine whether the argument collapses.
+Evaluation — identify information that affects argument strength.
+Counterexample, alternative explanation, confounding variable, reverse causation, causal mechanism, representative sample, reliability, relevance, sufficiency.
+
+CAUSE AND EFFECT, PARADOX AND FLAWS
+Correlation, causation, coincidence, common cause, confounder, reverse causation, selection bias, sample size, base rate, unintended consequence, causal chain.
+Paradox — apparent conflict between facts or expectations; resolution reconciles them.
+Hasty generalization — broad conclusion from insufficient evidence.
+False dilemma — presents too few alternatives as exhaustive.
+Straw man — misrepresents an argument to attack it.
+Ad hominem — attacks the person rather than the claim.
+Circular reasoning — assumes what is to be proved.
+False cause — unjustified causal inference.
+False analogy — relies on irrelevant similarity.
+Slippery slope — assumes a chain of consequences without sufficient support.
+Cherry-picking — selects favorable evidence and ignores contrary evidence.
+Equivocation — shifts a term's meaning during reasoning.
+Appeal to authority/popularity/emotion — relies on inappropriate authority, popularity or feeling in place of adequate support.
+Confirmation bias — tendency to favor confirming information.
+Survivorship bias — overlooks cases that did not survive a selection process.
+Affirming the consequent / denying the antecedent — invalid conditional inferences.
+
+4.4 ANSWER OPTION ELIMINATION TERMINOLOGY
+Scope shift — changes the population, time period or issue addressed.
+Extreme wording — absolute terms such as always/never/all/none without support.
+Distortion — alters the author's claim.
+Opposite — reverses the passage's meaning.
+Outside information — relies on information not supplied or justified by the passage.
+Partial truth — contains a correct component but fails as a complete answer.
+Half-right option — includes a correct claim and an unsupported one.
+Overgeneralization — applies a limited claim too broadly.
+Understatement/overstatement — changes the strength of a claim.
+Reversed causality — exchanges cause and effect.
+Misattribution — assigns a view to the wrong person or theory.
+Irrelevant truth — true but does not answer the question.
+Lost qualification — removes a condition such as sometimes, may, or in certain cases.
+
+4.5 LOGICAL CONNECTORS AND QUALIFIERS
+Addition: moreover, furthermore, additionally, likewise, also.
+Contrast: however, nevertheless, whereas, conversely, in contrast, yet.
+Concession: although, even though, despite, admittedly, notwithstanding.
+Cause: because, since, owing to, due to.
+Effect/conclusion: therefore, hence, thus, consequently, accordingly.
+Example: for instance, for example, such as, namely.
+Clarification: in other words, that is, specifically.
+Sequence: initially, subsequently, meanwhile, finally.
+Condition: if, unless, provided that, only if.
+Qualification: may, might, often, usually, generally, some, most, necessarily, merely, virtually, ostensibly, arguably.
+Reference: this, that, these, those, former, latter, such, it, they.
+
+4.6 COMMON ACADEMIC PASSAGE VOCABULARY (SUPPORTING)
+Epistemology — study of knowledge; ontology — study of being/existence; ethics — moral principles; empiricism — knowledge grounded in experience; rationalism — emphasis on reason; determinism — events determined by prior conditions; agency — capacity to act; autonomy — self-governance.
+Economics: scarcity, incentive, externality, utility, opportunity cost, market failure, inequality, redistribution, productivity, regulation.
+Society: institution, hierarchy, social norm, identity, discourse, hegemony, marginalization, collective action, ideology.
+Science: hypothesis, theory, empirical evidence, replication, falsifiability, mechanism, causality, paradigm, uncertainty, adaptation, evolution.
+Environment: biodiversity, ecosystem, resilience, sustainability, conservation, resource depletion, mitigation, adaptation.
+History/culture: chronology, historiography, tradition, modernity, colonialism, interpretation, narrative, representation, aesthetic.
+Technology: automation, algorithm, innovation, access, digital divide, privacy, governance, efficiency, unintended consequences.
+These subject-area words help comprehension; there is no fixed official RC vocabulary list.
+
+============================================================
+5. SOURCE AND SCOPE NOTES
+============================================================
+Official CAT website (exam information, FAQs and mock test): https://iimcat.ac.in/
+Topic-wise previous-year question reference: https://online.2iim.com/previous-year-cat-question-by-topic-wise/
+Additional previous-year paper index: https://www.apti4all.com/cat-mba/previous-year-papers/cat
+Topic-wise classification reference: https://prepsoc.com/cat-topics/
+
+The glossary is an independently written preparation taxonomy. The references support the general exam format and recurring topic families, not a claim that each individual term has appeared verbatim in an official exam. No exhaustive question-by-question historical audit was performed. CAT question types and counts can vary by year and slot. Check the official mock for the applicable year's format. Grammar, standalone critical reasoning, specialized mathematical methods and certain puzzle types are included as supporting knowledge rather than promised exam categories.
