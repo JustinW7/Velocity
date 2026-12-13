@@ -1,0 +1,8 @@
+Velocity 4.31
+Screenshot preview with Copy and Share, no file picker. Temporary private cache URI for sharing.
+Search clear and 2-second debounce.
+Separate YouTube and phone media volume controls.
+Visible Portrait control in fullscreen (HTML and native custom view).
+Remove practice history Delete button; zero all numeric fields in Edit to delete a marks session.
+Dark default controls and edit fields, preserve CAT calculator design.
+Android and browser runtime testing pending.

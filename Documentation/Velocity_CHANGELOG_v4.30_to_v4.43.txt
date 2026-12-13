@@ -1,0 +1,84 @@
+VELOCITY — VERSION HISTORY / CHANGELOG
+Range: v4.30–v4.43 | Previous Git backup: v4.29
+Latest source: Velocity_Android_v4.43_Source.zip
+Latest Android versionName: 4.43 | versionCode: 74
+Application ID: com.velocity.study | Java 17 | compile/target SDK 35 | min SDK 23
+
+v4.30 (Android code 61)
+- Player: YouTube API search, four-second debounce, duration, full title, channel, views and upload date, duration-based short/long filters, direct playback and save-to-library action.
+- Watch history includes unsaved videos; screenshot, completion and volume controls.
+- Dashboard: Today/All time activity filters, All time default.
+- Practice history: Today default, detailed marks/progress, edit/delete and zero-value deletion.
+- Section-specific mistake fields; configurable study timer (40 min default).
+- Native study alarms and player screenshot capture added.
+
+v4.31 (Android code 62)
+- In-app screenshot preview with Copy and Share instead of folder selection.
+- Search clear button and two-second debounce.
+- Separate YouTube and phone media volume; fullscreen portrait exit restored.
+- Remove separate practice-history delete button; zero-value edit deletes marks.
+- Dark-theme fixes; CAT calculator appearance retained.
+
+v4.32 (Android code 63)
+- Android Keystore-backed API key persistence, change/remove controls; no key in source or study backup.
+- Default study timer set to 40 min, selected state fixed; preserve running/paused timers.
+
+v4.33 (HTML)
+- Independent Concepts resume for QA, DILR and VLRC.
+- Search results: likes, comment counts and comments viewer.
+- Screenshot capture timing improvements; Recall button replaces completion percentage.
+- Video Recall modal, timestamped notes, history, search and reopen video.
+- Plan Dashboard split into General and Error Log; move error analytics there from Study Mode.
+- Todo copy includes completion count and percentage.
+- Automatic recall checkpoint: 2.5, 5, 10, 20 min; default 5 min.
+
+v4.34 (HTML)
+- Player controls reorganized into action, volume, retry/edit and playback groups.
+- Improved touch targets and speed controls.
+- Separate offline demo for testing manual and timed Recall.
+
+v4.35 (demo only)
+- Automatic screenshot attachment during Recall; timestamped saved screenshot and answer.
+- Screenshot initially collapsed to avoid showing the answer during recall.
+- Native screenshot integration subsequently included in v4.37.
+
+v4.36 (HTML)
+- Prerequisite and Easy Hack cards across 154 chapters in QA/DILR/VLRC.
+- Card-specific copy prompts, master prompt and recall/search integration.
+- Shortcuts intended to improve speed; no guaranteed percentile advantage.
+
+v4.37 (Android code 68)
+- Prerequisite and Easy Hack Copy Practice Prompt: five questions, separate step-by-step solutions.
+- Native automatic recall screenshot capture, saved screenshot/timestamp and resume link.
+- Consolidates v4.33–v4.37 UI changes with v4.32 Android base.
+
+v4.38 (HTML)
+- Reduce screenshot overlays: disable standard embedded controls, capture before pausing.
+- Watch History thumbnails, including unsaved videos.
+- Logical/reasoning mistake field only for DILR; data interpretation only DILR, VARC-specific only VLRC.
+- Video Recall image and timestamped link copy/share UI.
+
+v4.39 (Android code 70)
+- Screenshot viewer: full-screen, pinch, double-tap, pan, fit and +/- zoom up to 600%.
+- Native image/link copy and share; Back closes viewer.
+- Consolidates v4.38 and v4.39.
+
+v4.40 (HTML)
+- Step-by-step YouTube API setup at bottom of Settings, direct Google Cloud links and shortcuts.
+- API quota and security guidance.
+
+v4.41 (HTML)
+- Replace below-player Portrait control with independent Recall Timer; retain fullscreen portrait exit.
+- Default 30 sec; options 10, 20, 30, 60, 120 sec.
+
+v4.42 (HTML)
+- Tap Recall Timer to start, pause and resume; reset restores chosen duration.
+- Running/paused states and completion notification.
+
+v4.43 (Android code 74)
+- Reset control moved inside Recall Timer box; independent click action.
+- Consolidates v4.40–v4.43 with v4.39 native Android source.
+- Existing encrypted API key storage, study alarms, screenshot/recall features and app ID retained.
+
+VALIDATION / LIMITATIONS
+This changelog records requested and reported implementation changes; it is not a full source audit or proof of device functionality. Latest archive version configuration was inspected. Android build and physical device testing are not independently verified. YouTube overlays and protected content can still affect captures; mixed image/text clipboard support depends on recipient app. The short Recall Timer is HTML-based; background operation is not guaranteed. Preserve the signing key separately, never commit API keys, and export study data before updates.

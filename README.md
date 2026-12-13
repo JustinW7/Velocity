@@ -1,12 +1,13 @@
-# Velocity 4.28
-Android WebView source based on v4.25 native project and v4.28 HTML. Native vibration remains 10 seconds. See REQUESTED_CHANGES_v4.28.txt for latest requirements. Version code 59; application ID com.velocity.study unchanged.
+# Velocity 4.43
 
-Build with JDK 17, Gradle 8.9, Android SDK 35. No Gradle wrapper included.
+Velocity 4.43 (version code 74)
+- v4.40: Google Cloud YouTube API setup guide at bottom of Settings.
+- v4.41–4.43: independent Recall Timer with default 30 seconds, selectable 10/20/30/60/120 seconds; tap start/pause/resume, reset inside timer box. Portrait exit retained in fullscreen.
+- Integrates v4.38 and v4.39: embedded YouTube controls disabled, capture before pausing and wait for overlays to fade, watch history thumbnails, logical/reasoning and data interpretation classifications only for DILR, VARC-specific only for VLRC.
+- Video Recall screenshot viewer: tap, pinch, double tap, pan, fit, plus/minus up to 600%; native Back closes dialog.
+- Native screenshot and recall clipboard/share bridge: recall image contains video link and timestamp heading; clipboard includes image URI and text; share includes image and text. Receiving apps may accept only one format. Copy All remains text-only.
+- Uses existing PixelCopy capture (Android 8+); YouTube overlays or protected content may remain or be black.
+- Retains application ID, encryption, alarms and storage origin from v4.37. No credentials or signing keys included.
+- JavaScript syntax and ZIP integrity checked; Android compilation and device testing not performed.
 
-```bash
-echo "sdk.dir=$HOME/Android/Sdk" > local.properties
-gradle clean assembleDebug
-```
-APK: app/build/outputs/apk/debug/app-debug.apk
-
-Install over the existing app using the same signing key; do not uninstall if preserving data. Export a backup first if possible. Native JSON backup export uses Android document picker; import uses existing file chooser. Native vibration permission added. Foreground WebView timer alerts are not guaranteed when the app is backgrounded, screen locked or killed. Music volume depends on device settings. JavaScript syntax and archive checks only; Android compilation/device tests not performed here. Existing CAT weightages are estimates. YouTube and Excel import may require internet. Ads blocked not tracked.
+Build with Java 17, Android SDK 35 and compatible Gradle (AGP 8.7.3). Run gradle assembleDebug from Velocity/ after setting SDK path in local.properties. APK: app/build/outputs/apk/debug/app-debug.apk. Back up study data before upgrading using the same signing key.

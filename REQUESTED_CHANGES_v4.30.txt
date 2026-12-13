@@ -1,0 +1,10 @@
+Velocity v4.30
+- Debounced YouTube search (4 seconds), Data API metadata, duration-based short/long filter, play and save, unsaved video history. API key required; no key bundled.
+- Player completion, volume and screenshot controls. Android PixelCopy visible player capture, save PNG via document picker (Android 8+); protected content may be black.
+- Dashboard Today/All time, All time default.
+- Practice History Today default, detailed marks, Edit/Delete and zero-value deletion.
+- Contextual DILR and VLRC mistake categories.
+- Default timer setting (40 min initially).
+- Native AlarmManager schedules six study timers. Settings: Allow precise background alarms. Without exact-alarm permission alarms are inexact. Android alarm sound or vibration; device settings and battery restrictions apply. No reboot or force-stop restoration.
+- Version code 61; application ID unchanged.
+Validation: JavaScript syntax and ZIP integrity checked; no Android compilation, API or phone testing.

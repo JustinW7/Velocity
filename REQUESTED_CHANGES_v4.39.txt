@@ -1,0 +1,7 @@
+Velocity 4.39 (version code 70)
+- Integrates v4.38 and v4.39: embedded YouTube controls disabled, capture before pausing and wait for overlays to fade, watch history thumbnails, logical/reasoning and data interpretation classifications only for DILR, VARC-specific only for VLRC.
+- Video Recall screenshot viewer: tap, pinch, double tap, pan, fit, plus/minus up to 600%; native Back closes dialog.
+- Native screenshot and recall clipboard/share bridge: recall image contains video link and timestamp heading; clipboard includes image URI and text; share includes image and text. Receiving apps may accept only one format. Copy All remains text-only.
+- Uses existing PixelCopy capture (Android 8+); YouTube overlays or protected content may remain or be black.
+- Retains application ID, encryption, alarms and storage origin from v4.37. No credentials or signing keys included.
+- JavaScript syntax and ZIP integrity checked; Android compilation and device testing not performed.

@@ -1,0 +1,6 @@
+Velocity 4.37 (version code 68)
+- Includes v4.33–4.37 HTML changes: per-section resume, comments and likes, Todo completion report, Video Recall and checkpoint settings, Dashboard reorganization, player controls, prerequisites and easy hacks and their practice prompts.
+- Android Recall now requests a cropped JPEG frame via PixelCopy before showing the recall form; the screenshot is saved with the recall and displayed in history. Android 8+ required, capture may fail or show black protected content or remaining YouTube overlays. Browser preview saves text only; separate offline v4.35 demo is not bundled in the app.
+- Screenshots are stored as compressed data in existing study storage and JSON backup. Large histories may exhaust WebView localStorage; the save reports failure rather than silently losing the note. Export regular backups.
+- Native alarm, encryption and application ID retained from 4.32. No signing key or API credentials bundled.
+- JavaScript syntax and ZIP integrity checked; Android compile and device tests not performed.

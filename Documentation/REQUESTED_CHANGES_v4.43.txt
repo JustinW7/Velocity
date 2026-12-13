@@ -1,0 +1,8 @@
+Velocity v4.40–4.43
+- Add step-by-step YouTube API setup guide to bottom of Settings.
+- Replace player Portrait control with independent Recall Timer; retain fullscreen portrait exit.
+- Default 30 seconds, options 10, 20, 30, 60, 120 seconds.
+- Tap to start, pause, resume; reset button inside timer box stops and restores selected duration.
+- Preserve existing screenshot overlay reduction and recall capture before pause. YouTube overlays cannot be guaranteed absent.
+- Preserve native bridges, package identity, API key encryption and alarms from v4.39.
+- JavaScript syntax and archive checks only; Android compilation/device testing pending.
