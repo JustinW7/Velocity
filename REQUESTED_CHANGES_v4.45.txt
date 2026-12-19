@@ -1,0 +1,18 @@
+Velocity v4.45 — version code 76
+
+Player Screenshot and Video Recall
+- Detect common paused center Play overlay by pixel contrast.
+- On Android, send a targeted touch only after detecting the center Play overlay on a paused video; retry via temporary muted playback, then restore original pause position and mute state.
+- Recheck frames and reject a still-detected overlay instead of saving it. Other YouTube overlays may remain; no universal overlay detector.
+- Screenshot preview: Share left, Copy right, Retake button.
+- Recall stores captured frame timestamp; failed capture can be saved as text only.
+
+Settings
+- Pause timer below Default Recall Timer. OFF by default; 1, 2.5, 5, 10, 20 min (2.5 min initial preference).
+- Opens Recall once per continuous pause while Player is visible, after playback has started. Resets upon playback or leaving foreground.
+
+Todo Copy
+- Bold WhatsApp headings and serial numbers; Done and Not Done groups, count/total and percentage, checked/unchecked boxes. Range reports prefix each task with its date.
+
+Retained: IndexedDB screenshot storage, migration, API key encryption, previous study records, application ID.
+Validation: source-level and JavaScript syntax checks; Android build and physical-device capture behavior not verified.

@@ -1,0 +1,2 @@
+Velocity 4.48 (version code 79)
+Todo Copy: add bold Time left : Xh Ymin Zsec below Todo plan. Calculated at copy time until device local midnight, even for other selected dates. Existing grouped tasks unchanged.

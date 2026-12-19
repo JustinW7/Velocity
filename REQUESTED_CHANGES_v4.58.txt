@@ -1,0 +1,44 @@
+VELOCITY v4.58 — 19 December 2026
+Android versionCode: 89
+Base Android source: v4.53 (versionCode 84)
+
+v4.54 — Practice history graph
+- Graph button in Daily Practice and Mock history.
+- Date axis and mark percentage axis; section and date filters, graph zoom, and date navigation.
+
+v4.55 — Today, Recall and functional graph
+- Today first, Player second; Today opens on startup.
+- Todo completion updates in place rather than rebuilding the screen.
+- Calendar tick when at least one routine, todo or planned topic is completed on a day.
+- Per-day drag ordering of tasks, with keyboard arrow support.
+- Calendar collapsed by default.
+- Mock Mode main Error log renamed Recall; Error log remains accessible as a sub-tab.
+- Recall topics organised by section and chapter, with last-card Resume.
+- Compact two-line question and answer boxes; left/right navigation arrows.
+- Delete moved into Recall card editor; linked Error log entry remains preserved.
+- Explicit Skip action, report totals, timestamp, rating counts, skipped cards and study duration.
+- Graph uses stored practice/mock results, handles negative scores, allows filtering/zoom/panning and point details, and has clearly marked optional sample data.
+
+v4.56 — System in 99.9%+
+- Focus Today, Recall Better, Mock It Real; learning and improvement loop.
+- Complete system guide, daily non-negotiables checklist, compound confidence and mindset.
+- 40-minute study method (2m30s learning + 1m recall, 11 cycles + 1m30s reflection).
+- 20m×3 and 40m×3 practice formats.
+- Copy entire guide or individual sections; expand/collapse; quick links to app features.
+- Daily checklist stored per date (separate from Todo and routine completion).
+- Existing Master tips preserved.
+
+v4.57 — Compact calendar and Recall editor
+- Calendar toggle in Todo Plan header; month, grid, date range and calendar controls all hidden when collapsed.
+- Recall chapter selector uses current Concepts and Question Types chapters filtered by section.
+- Optional custom chapter support and legacy entry preservation.
+- Save Card moved to the editor header with visible validation feedback.
+
+v4.58 — 99.9%+ tab naming and order
+- Master tips is first and selected by default.
+- System renamed Velocity 99.9%.
+- All latest HTML UI integrated as Android asset.
+- Application ID, WebView origin, API key storage and native camera/gallery, capture, timer and clipboard bridges remain unchanged from v4.53.
+
+Validation: ZIP integrity, HTML structure, JS syntax, targeted UI logic tests, and native bridge compatibility checked.
+Android compilation and physical-device tests have not been performed in this environment.

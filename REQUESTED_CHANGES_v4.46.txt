@@ -1,0 +1,8 @@
+Velocity v4.46 (77)
+- Restore Screenshot and Recall capture with best-frame fallback instead of rejecting detected overlays.
+- One bounded touch at left-middle of video, not central Play or bottom/top controls, only when the common Play overlay is detected.
+- Short retries, no forced seek/replay sequence. Restore playback if touch changes state.
+- PixelCopy timeout/failure fallback to cropped WebView draw, which may omit video on some devices.
+- Show warning if overlay remains; retake available.
+- Existing data, API key, screenshot database and app identity retained.
+- Android compilation/device testing pending.

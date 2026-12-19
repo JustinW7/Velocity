@@ -1,0 +1,6 @@
+Velocity v4.47 (version code 78)
+- Full-width Save recall button directly above answer field.
+- Restore most recently selected video and saved position on startup, no autoplay or extra history entry.
+- Fall back to watch history if last selection is missing.
+- Native code and screenshot logic unchanged.
+- Android compilation and device testing pending.

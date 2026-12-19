@@ -1,0 +1,7 @@
+Velocity v4.53 (84)
+v4.49: 99.9%+ master plan, enlarged QA calculator, Video moved into Player.
+v4.50: compact Player tabs, Recall card CRUD, search, attachments and timed stats.
+v4.51: Question Wordings below Data Presentation.
+v4.52: larger Player and Video tabs.
+v4.53: Today, Mock Mode, Study Mode navigation labels.
+Android file chooser updated for camera capture and multiple gallery images. Android build/device testing pending.
