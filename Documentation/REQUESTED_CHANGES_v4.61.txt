@@ -1,0 +1,23 @@
+VELOCITY — v4.60 to v4.61 CHANGELOG
+19 December 2026
+Android version: 4.61 / versionCode 92
+Package ID: com.velocity.study
+Base source: v4.59 (versionCode 90)
+
+v4.60 — Today / Todo
+- Moved the drag/reorder handle to the rightmost side of each Todo row.
+- Checkbox stays on the left; edit control remains before the drag handle.
+- Existing drag and keyboard reordering behavior is retained.
+
+v4.61 — Today / Todo editor
+- Removed direct delete buttons from the Todo list (ordinary tasks and planned topics).
+- Delete Todo is available only inside the in-app Edit Todo dialog.
+- Inline confirmation with Keep Todo and Delete prevents accidental deletion.
+- Removes deleted tasks/topics from the saved per-day ordering list.
+- Rolls back the deletion and ordering changes if saving fails.
+- Routine management remains in Settings.
+- Retains v4.59's portable backup, selective export, import, and native sharing.
+- Backup source version/filename updated to v4.61 (schema format unchanged).
+
+Validation: HTML and JavaScript syntax, targeted deletion/order/rollback logic, and ZIP integrity checked.
+Android compilation and physical-device testing have not been performed in this environment.

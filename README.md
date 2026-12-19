@@ -1,6 +1,6 @@
-# Velocity 4.59
+# Velocity 4.61
 
-Version code 90. Package ID com.velocity.study. Includes the v4.58 UI and the v4.59 Backup & transfer update.
+Version code 92. Package ID com.velocity.study. Includes the v4.59 Backup & transfer update and the v4.60–v4.61 Todo interface improvements.
 
 ## Build on Linux
 
@@ -10,11 +10,11 @@ From the extracted Velocity directory:
 
     bash build-apk.sh
 
-The script uses the configured Android SDK, assembles the debug APK without forcing a clean build, and copies the APK to ~/Downloads/Velocity_v4.59.apk.
+The script uses the configured Android SDK, assembles the debug APK without forcing a clean build, and copies the APK to ~/Downloads/Velocity_v4.61.apk.
 
 ## Transfer between phones
 
-1. Update both phones to Velocity 4.59.
+1. Update both phones to Velocity 4.61 (portable backup format remains compatible with v4.59).
 2. Open Settings > Backup & transfer > Export data.
 3. Pick categories (all selected by default). Include screenshots and photos is ON by default.
 4. Save file or choose Share file and select Mail or Telegram.
@@ -27,4 +27,4 @@ Merge retains unmatched local records and updates matching IDs. Replace affects 
 
 Back up your study data before installing. Use the same signing key to install over your existing app; do not uninstall unless you have a backup. The application ID and asset origin are unchanged. No signing keys, credentials, build artifacts or live user data are included.
 
-See REQUESTED_CHANGES_v4.59.txt for the version changelog. HTML/JavaScript, round-trip logic, rollback, XML/Java syntax and ZIP integrity have been tested. Actual Android compilation and physical-device sharing behavior are not verified in this environment.
+See REQUESTED_CHANGES_v4.61.txt and REQUESTED_CHANGES_v4.59.txt for the version changelogs. HTML/JavaScript, round-trip logic, rollback, XML/Java syntax and ZIP integrity have been tested. Actual Android compilation and physical-device sharing behavior are not verified in this environment.

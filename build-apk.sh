@@ -15,5 +15,5 @@ export ANDROID_SDK_ROOT="$SDK"
 printf 'sdk.dir=%s\n' "$SDK" > local.properties
 gradle assembleDebug
 mkdir -p "$HOME/Downloads"
-cp app/build/outputs/apk/debug/app-debug.apk "$HOME/Downloads/Velocity_v4.59.apk"
-printf '\nAPK ready: %s\n' "$HOME/Downloads/Velocity_v4.59.apk"
+cp app/build/outputs/apk/debug/app-debug.apk "$HOME/Downloads/Velocity_v4.61.apk"
+printf '\nAPK ready: %s\n' "$HOME/Downloads/Velocity_v4.61.apk"
